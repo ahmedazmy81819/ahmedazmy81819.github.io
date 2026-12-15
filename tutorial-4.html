@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorial 4 · FIN211 Study Hub</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📘</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+
+<script>
+(function(){try{var t=localStorage.getItem('theme');
+if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
+</head>
+<body class="">
+<div class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Open menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a class="topbar-brand" href="index.html">FIN211 <span>Study Hub</span></a>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+</div>
+<div class="backdrop" id="backdrop"></div>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">F</span>
+      <span class="brand-text"><strong>FIN211</strong><small>Corporate Finance</small></span>
+    </a>
+    <div class="filter-box">
+      <input id="navFilter" type="search" placeholder="Filter topics…" autocomplete="off">
+    </div>
+    <nav class="nav-root">
+      <div class="nav-group" data-group><h3>Start here</h3><div class="nav">
+<a class="nav-link" href="formulas.html">Formulas</a>
+<a class="nav-link" href="definitions.html">Definitions</a>
+</div></div>
+<div class="nav-group" data-group><h3>Lectures</h3><div class="nav">
+<a class="nav-link" href="handout-1.html">Handout · Introduction</a>
+<a class="nav-link" href="lecture-2-1.html">Lecture 2 · Part 1</a>
+<a class="nav-link" href="lecture-2-2.html">Lecture 2 · Part 2</a>
+<a class="nav-link" href="lecture-2-problems.html">Lecture 2 · Problems</a>
+<a class="nav-link" href="lecture-3.html">Lecture 3 · Ratio Analysis</a>
+<a class="nav-link" href="lecture-4.html">Lecture 4 · Cash Flow</a>
+<a class="nav-link" href="lecture-5-6.html">Lecture 5 & 6 · Stock Valuation</a>
+<a class="nav-link" href="lecture-7.html">Lecture 7 · Bonds & TVM</a>
+<a class="nav-link" href="lecture-8.html">Lecture 8 · Capital Budgeting</a>
+<a class="nav-link" href="lecture-9.html">Lecture 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Tutorials</h3><div class="nav">
+<a class="nav-link" href="tutorial-1.html">Tutorial 1</a>
+<a class="nav-link" href="tutorial-2.html">Tutorial 2</a>
+<a class="nav-link" href="tutorial-3.html">Tutorial 3</a>
+<a class="nav-link active" href="tutorial-4.html">Tutorial 4</a>
+<a class="nav-link" href="tutorial-5.html">Tutorial 5</a>
+<a class="nav-link" href="tutorial-6.html">Tutorial 6</a>
+<a class="nav-link" href="tutorial-7.html">Tutorial 7 · Bonds</a>
+<a class="nav-link" href="tutorial-8.html">Tutorial 8 · Capital Budgeting</a>
+<a class="nav-link" href="tutorial-9.html">Tutorial 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Practice & Answers</h3><div class="nav">
+<a class="nav-link" href="question-1a-answers.html">Question 1A · Answers</a>
+<a class="nav-link" href="quiz-1b-answers.html">Quiz 1B · Answers</a>
+<a class="nav-link" href="revision-questions.html">Revision Questions</a>
+<a class="nav-link" href="formula-sheet.html">Formula Sheet</a>
+</div></div>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" id="themeBtnSide">
+        <span class="dot"></span> Theme
+      </button>
+      <p>Study materials compiled from ECU course files.</p>
+    </div>
+  </aside>
+  <main>
+    <div class="content-toolbar">
+  <nav class="crumbs"><a href="index.html">Hub</a><span>/</span><span>Tutorial 4</span></nav>
+</div>
+    
+<article class="content">
+  <header class="page-head">
+    <h1>Tutorial 4</h1>
+    <p class="page-meta">Source: Tutorial 4.md · 1,687 words · ~8 min read</p>
+  </header>
+  <details class="toc"><summary>On this page · 28 sections</summary><ul><li class="toc-l2"><a href="#question-1-the-three-categories-of-cash-flows-are">Question 1) The three categories of cash flows are:</a></li>
+<li class="toc-l2"><a href="#question-1-the-three-categories-of-cash-flows-are_1">Question 1) The three categories of cash flows are:</a></li>
+<li class="toc-l2"><a href="#question-2-depreciation-is-added-back-in-operating-cash-flow-calculations-because-it-is">Question 2) Depreciation is added back in operating cash flow calculations because it is:</a></li>
+<li class="toc-l2"><a href="#question-2-depreciation-is-added-back-in-operating-cash-flow-calculations-because-it-is_1">Question 2) Depreciation is added back in operating cash flow calculations because it is:</a></li>
+<li class="toc-l2"><a href="#question-3-ebit-is-egp-500000-the-tax-rate-is-30-and-depreciation-is-egp-80000-ocf-is">Question 3) EBIT is EGP 500,000, the tax rate is 30%, and depreciation is EGP 80,000, OCF is:</a></li>
+<li class="toc-l2"><a href="#question-6-ocf-is-egp-1200000-nfai-is-egp-300000-and-ncai-is-egp-120000-fcf-is">Question 6) OCF is EGP 1,200,000, NFAI is EGP 300,000, and NCAI is EGP 120,000. FCF is:</a></li>
+<li class="toc-l2"><a href="#question-7-net-fixed-assets-increase-from-egp-1000000-to-egp-1200000-and-depreciation-is-egp-100000-nfai-is">Question 7) Net fixed assets increase from EGP 1,000,000 to EGP 1,200,000 and depreciation is EGP 100,000. NFAI is:</a></li>
+<li class="toc-l2"><a href="#question-7-net-fixed-assets-increase-from-egp-1000000-to-egp-1200000-and-depreciation-is-egp-100000-nfai-is_1">Question 7) Net fixed assets increase from EGP 1,000,000 to EGP 1,200,000 and depreciation is EGP 100,000. NFAI is:</a></li>
+<li class="toc-l2"><a href="#question-8-current-assets-increase-by-egp-180000-while-accounts-payable-and-accruals-increase-by-egp-70000-ncai-is">Question 8) Current assets increase by EGP 180,000 while accounts payable and accruals increase by EGP 70,000. NCAI is:</a></li>
+<li class="toc-l2"><a href="#question-8-current-assets-increase-by-egp-180000-while-accounts-payable-and-accruals-increase-by-egp-70000-ncai-is_1">Question 8) Current assets increase by EGP 180,000 while accounts payable and accruals increase by EGP 70,000. NCAI is:</a></li>
+<li class="toc-l2"><a href="#question-10-cash-flows-associated-with-the-purchase-and-sale-of-fixed-assets-are-classified-as">Question 10) Cash flows associated with the purchase and sale of fixed assets are classified as:</a></li>
+<li class="toc-l2"><a href="#question-12-ebit-is-egp-650000-tax-rate-is-20-and-depreciation-is-egp-90000-ocf-is">Question 12) EBIT is EGP 650,000, tax rate is 20%, and depreciation is EGP 90,000, OCF is:</a></li>
+<li class="toc-l2"><a href="#question-12-ebit-is-egp-650000-tax-rate-is-20-and-depreciation-is-egp-90000-ocf-is_1">Question 12) EBIT is EGP 650,000, tax rate is 20%, and depreciation is EGP 90,000, OCF is:</a></li>
+<li class="toc-l2"><a href="#question-15-ocf-is-egp-900000-nfai-is-egp-250000-and-ncai-is-egp-150000-fcf-is">Question 15) OCF is EGP 900,000, NFAI is EGP 250,000, and NCAI is EGP 150,000. FCF is:</a></li>
+<li class="toc-l2"><a href="#question-15-ocf-is-egp-900000-nfai-is-egp-250000-and-ncai-is-egp-150000-fcf-is_1">Question 15) OCF is EGP 900,000, NFAI is EGP 250,000, and NCAI is EGP 150,000. FCF is:</a></li>
+<li class="toc-l2"><a href="#question-16-net-fixed-assets-increase-from-egp-1500000-to-egp-1750000-and-depreciation-is-egp-120000-nfai-is">Question 16) Net fixed assets increase from EGP 1,500,000 to EGP 1,750,000 and depreciation is EGP 120,000. NFAI is:</a></li>
+<li class="toc-l2"><a href="#question-16-net-fixed-assets-increase-from-egp-1500000-to-egp-1750000-and-depreciation-is-egp-120000-nfai-is_1">Question 16) Net fixed assets increase from EGP 1,500,000 to EGP 1,750,000 and depreciation is EGP 120,000. NFAI is:</a></li>
+<li class="toc-l2"><a href="#question-17-current-assets-increase-by-egp-240000-while-accounts-payable-and-accruals-increase-by-egp-90000-ncai-is">Question 17) Current assets increase by EGP 240,000 while accounts payable and accruals increase by EGP 90,000. NCAI is:</a></li>
+<li class="toc-l2"><a href="#question-17-current-assets-increase-by-egp-240000-while-accounts-payable-and-accruals-increase-by-egp-90000-ncai-is_1">Question 17) Current assets increase by EGP 240,000 while accounts payable and accruals increase by EGP 90,000. NCAI is:</a></li>
+<li class="toc-l2"><a href="#use-the-given-information-to-solve-the-following-question">Use the given information to solve the following question</a></li>
+<li class="toc-l2"><a href="#what-is-the-beginning-cash-balance-of-jan">What is the beginning cash balance of Jan?</a></li>
+<li class="toc-l2"><a href="#what-is-the-beginning-cash-balance-of-jan_1">What is the beginning cash balance of Jan?</a></li>
+<li class="toc-l3"><a href="#a-25-b-50">a. 25 b. 50</a></li>
+<li class="toc-l2"><a href="#what-is-the-ending-cash-balance-of-jan">What is the ending cash balance of Jan?</a></li>
+<li class="toc-l2"><a href="#what-is-the-ending-cash-balance-of-jan_1">What is the ending cash balance of Jan?</a></li>
+<li class="toc-l3"><a href="#d-none">d. None</a></li>
+<li class="toc-l2"><a href="#what-is-beginning-cash-balance-of-march">What is beginning cash balance of March?</a></li>
+<li class="toc-l2"><a href="#what-is-beginning-cash-balance-of-march_1">What is beginning cash balance of March?</a></li></ul></details>
+  <h1 id="tutorial-f-o-u-r"><strong>Tutorial F o u r</strong></h1>
+<p><strong>Dr./</strong> Abdelrahman Omar <strong>TA./</strong> Aimee Hany </p>
+<h2 id="question-1-the-three-categories-of-cash-flows-are"><strong>Question 1) The three categories of cash flows are:</strong></h2>
+<ul>
+<li>
+<p>a) Operating, investing, and financing b) Current, fixed, and long-term </p>
+</li>
+<li>
+<p>c) Revenue, expense, and profit D) Assets, liabilities, and equity </p>
+</li>
+</ul>
+<h2 id="question-1-the-three-categories-of-cash-flows-are_1"><strong>Question 1) The three categories of cash flows are:</strong></h2>
+<ul>
+<li>
+<p>a) <mark>Operating, investing, and financing</mark> b) Current, fixed, and long-term </p>
+</li>
+<li>
+<p>c) Revenue, expense, and profit D) Assets, liabilities, and equity </p>
+</li>
+</ul>
+<h2 id="question-2-depreciation-is-added-back-in-operating-cash-flow-calculations-because-it-is"><strong>Question 2) Depreciation is added back in operating cash flow calculations because it is:</strong></h2>
+<ul>
+<li>a) A financing inflow b) A non-cash expense c) A current liability d) A dividend </li>
+</ul>
+<h2 id="question-2-depreciation-is-added-back-in-operating-cash-flow-calculations-because-it-is_1"><strong>Question 2) Depreciation is added back in operating cash flow calculations because it is:</strong></h2>
+<ul>
+<li>a) A financing inflow <mark>b) A non-cash expense</mark> c) A current liability d) A dividend </li>
+</ul>
+<h2 id="question-3-ebit-is-egp-500000-the-tax-rate-is-30-and-depreciation-is-egp-80000-ocf-is"><strong>Question 3) EBIT is EGP 500,000, the tax rate is 30%, and depreciation is EGP 80,000, OCF is:</strong></h2>
+<p>a. EGP 350,000 b. EGP 400,000 c. EGP 430,000 d. EGP 580,000 </p>
+<p><strong>Question 3) EBIT is EGP 500,000, the tax rate is 30%, and depreciation is EGP 80,000. Using OCF = EBIT(1-T) + Depreciation, OCF is:</strong> </p>
+<p>a. EGP 350,000 b. EGP 400,000 <mark>c. EGP 430,000</mark> </p>
+<p>d. EGP 580,000 </p>
+<p><strong>Question 4) A company repays EGP 10,000 of long-term debt, pays EGP 2,000 dividends, and issues shares for EGP 14,000. Net cash flow from financing activities is:</strong> </p>
+<p>a. EGP 2,000 inflow b. EGP 2,000 outflow </p>
+<p>c. EGP 12,000 inflow d. EGP 26,000 inflow </p>
+<p><strong>Question 4) A company repays EGP 10,000 of long-term debt, pays EGP 2,000 dividends, and issues shares for EGP 14,000. Net cash flow from financing activities is:</strong> </p>
+<p>a. <mark>EGP 2,000 inflow</mark> b. EGP 2,000 outflow c. EGP 12,000 inflow d. EGP 26,000 inflow </p>
+<p><strong>Question 5) A company purchases a machine for EGP 15,000 and sells old equipment for EGP 10,000. Net cash flow from investing activities is:</strong> </p>
+<p>a. EGP 5,000 inflow b. EGP 5,000 outflow </p>
+<p>c. EGP 15,000 outflow d. EGP 25,000 outflow </p>
+<p><strong>Question 5) A company purchases a machine for EGP 15,000 and sells old equipment for EGP 10,000. Net cash flow from investing activities is:</strong> </p>
+<p>a. EGP 5,000 inflow <mark>b. EGP 5,000 outflow</mark> </p>
+<p>c. EGP 15,000 outflow d. EGP 25,000 outflow </p>
+<h2 id="question-6-ocf-is-egp-1200000-nfai-is-egp-300000-and-ncai-is-egp-120000-fcf-is"><strong>Question 6) OCF is EGP 1,200,000, NFAI is EGP 300,000, and NCAI is EGP 120,000. FCF is:</strong></h2>
+<p>a. . EGP 660,000 b. EGP 720,000 c. EGP 780,000 d. EGP 900,000 </p>
+<p><strong>Question 6) OCF is EGP 1,200,000, NFAI is EGP 300,000, and NCAI is EGP 120,000. FCF is:</strong> </p>
+<p>a. EGP 660,000 b. EGP 720,000 <mark>c. EGP 780,000</mark> d. EGP 900,000 </p>
+<h2 id="question-7-net-fixed-assets-increase-from-egp-1000000-to-egp-1200000-and-depreciation-is-egp-100000-nfai-is"><strong>Question 7) Net fixed assets increase from EGP 1,000,000 to EGP 1,200,000 and depreciation is EGP 100,000. NFAI is:</strong></h2>
+<p>a. EGP 100,000 b. EGP 200,000 c. EGP 300,000 d. EGP 400,000 </p>
+<h2 id="question-7-net-fixed-assets-increase-from-egp-1000000-to-egp-1200000-and-depreciation-is-egp-100000-nfai-is_1"><strong>Question 7) Net fixed assets increase from EGP 1,000,000 to EGP 1,200,000 and depreciation is EGP 100,000. NFAI is:</strong></h2>
+<p>a. EGP 100,000 b. EGP 200,000 <mark>c. EGP 300,000</mark> d. EGP 400,000 </p>
+<h2 id="question-8-current-assets-increase-by-egp-180000-while-accounts-payable-and-accruals-increase-by-egp-70000-ncai-is"><strong>Question 8) Current assets increase by EGP 180,000 while accounts payable and accruals increase by EGP 70,000. NCAI is:</strong></h2>
+<p>a. EGP 70,000 b. EGP 110,000 c. EGP 180,000 d. EGP 250,000 </p>
+<h2 id="question-8-current-assets-increase-by-egp-180000-while-accounts-payable-and-accruals-increase-by-egp-70000-ncai-is_1"><strong>Question 8) Current assets increase by EGP 180,000 while accounts payable and accruals increase by EGP 70,000. NCAI is:</strong></h2>
+<p>a. EGP 70,000 <mark>b. EGP 110,000</mark> </p>
+<p>c. EGP 180,000 d. EGP 250,000 </p>
+<p><strong>Question 9) Net income is EGP 500,000, depreciation is EGP 120,000, interest expense is EGP 100,000, tax rate is 30%, fixed asset investment is EGP 200,000, and working capital investment is EGP 50,000. FCFF is:</strong> </p>
+<p>a. EGP 370,000 </p>
+<p>b. EGP 400,000 c. EGP 440,000 d. EGP 490,000 </p>
+<p><strong>Question 9) Net income is EGP 500,000, depreciation is EGP 120,000, interest expense is EGP 100,000, tax rate is 30%, fixed asset investment is EGP 200,000, and working capital investment is EGP 50,000. FCFF is:</strong> </p>
+<p>a. EGP 370,000 </p>
+<p>b. EGP 400,000 <mark>c. EGP 440,000</mark> </p>
+<p>d. EGP 490,000 </p>
+<h2 id="question-10-cash-flows-associated-with-the-purchase-and-sale-of-fixed-assets-are-classified-as"><strong>Question 10) Cash flows associated with the purchase and sale of fixed assets are classified as:</strong></h2>
+<p>a. Operating flows b. Investing flows c. Financing flows d. Non-cash flows </p>
+<p><strong>Question 10) Cash flows associated with the purchase and sale of fixed assets are classified as:</strong> </p>
+<p>a. Operating flows <mark>b. Investing flows</mark> </p>
+<p>c. Financing flows d. Non-cash flows </p>
+<p><strong>Question 11) Free cash flow is operating cash flow less:</strong> a. Sales and cost of goods sold b. Interest and dividends only c. Investment in fixed assets and working capital d. Taxes only </p>
+<p><strong>Question 11) Free cash flow is operating cash flow less:</strong> a. Sales and cost of goods sold b. Interest and dividends only <mark>c. Investment in fixed assets and working capital</mark> d. Taxes only </p>
+<h2 id="question-12-ebit-is-egp-650000-tax-rate-is-20-and-depreciation-is-egp-90000-ocf-is"><strong>Question 12) EBIT is EGP 650,000, tax rate is 20%, and depreciation is EGP 90,000, OCF is:</strong></h2>
+<p>a. EGP 520,000 b. EGP 560,000 c. EGP 610,000 d. EGP 740,000 </p>
+<h2 id="question-12-ebit-is-egp-650000-tax-rate-is-20-and-depreciation-is-egp-90000-ocf-is_1"><strong>Question 12) EBIT is EGP 650,000, tax rate is 20%, and depreciation is EGP 90,000, OCF is:</strong></h2>
+<p>a. EGP 520,000 b. EGP 560,000 <mark>c. EGP 610,000</mark> d. EGP 740,000 </p>
+<p><strong>Question 13) A company borrows EGP 30,000, pays EGP 8,000 dividends, and repays EGP 12,000 of debt. Net cash flow from financing activities is:</strong> </p>
+<p>a. EGP 10,000 inflow b. EGP 10,000 outflow c. EGP 20,000 inflow d. EGP 50,000 inflow </p>
+<p><strong>Question 13) A company borrows EGP 30,000, pays EGP 8,000 dividends, and repays EGP 12,000 of debt. Net cash flow from financing activities is:</strong> </p>
+<p>a. <mark>EGP 10,000 inflow</mark> </p>
+<p>b. EGP 10,000 outflow c. EGP 20,000 inflow d. EGP 50,000 inflow </p>
+<p><strong>Question 14) A company buys equipment for EGP 40,000 and sells an old machine for EGP 15,000. Net cash flow from investing activities is:</strong> </p>
+<p>a. EGP 25,000 inflow </p>
+<p>b. EGP 25,000 outflow </p>
+<p>c. EGP 40,000 outflow </p>
+<p>d. EGP 55,000 outflow </p>
+<p><strong>Question 14) A company buys equipment for EGP 40,000 and sells an old machine for EGP 15,000. Net cash flow from investing activities is:</strong> </p>
+<p>a. EGP 25,000 inflow <mark>b. EGP 25,000 outflow</mark> </p>
+<p>c. EGP 40,000 outflow d. EGP 55,000 outflow </p>
+<h2 id="question-15-ocf-is-egp-900000-nfai-is-egp-250000-and-ncai-is-egp-150000-fcf-is"><strong>Question 15) OCF is EGP 900,000, NFAI is EGP 250,000, and NCAI is EGP 150,000. FCF is:</strong></h2>
+<p>a. EGP 400,000 b. EGP 500,000 c. EGP 650,000 d. EGP 800,000 </p>
+<h2 id="question-15-ocf-is-egp-900000-nfai-is-egp-250000-and-ncai-is-egp-150000-fcf-is_1"><strong>Question 15) OCF is EGP 900,000, NFAI is EGP 250,000, and NCAI is EGP 150,000. FCF is:</strong></h2>
+<p>a. EGP 400,000 <mark>b. EGP 500,000</mark> </p>
+<p>c. EGP 650,000 d. EGP 800,000 </p>
+<h2 id="question-16-net-fixed-assets-increase-from-egp-1500000-to-egp-1750000-and-depreciation-is-egp-120000-nfai-is"><strong>Question 16) Net fixed assets increase from EGP 1,500,000 to EGP 1,750,000 and depreciation is EGP 120,000. NFAI is:</strong></h2>
+<p>a. EGP 250,000 b. EGP 300,000 c. EGP 370,000 d. EGP 1,870,000 </p>
+<h2 id="question-16-net-fixed-assets-increase-from-egp-1500000-to-egp-1750000-and-depreciation-is-egp-120000-nfai-is_1"><strong>Question 16) Net fixed assets increase from EGP 1,500,000 to EGP 1,750,000 and depreciation is EGP 120,000. NFAI is:</strong></h2>
+<p>a. EGP 250,000 b. EGP 300,000 <mark>c. EGP 370,000</mark> </p>
+<p>d. EGP 1,870,000 </p>
+<h2 id="question-17-current-assets-increase-by-egp-240000-while-accounts-payable-and-accruals-increase-by-egp-90000-ncai-is"><strong>Question 17) Current assets increase by EGP 240,000 while accounts payable and accruals increase by EGP 90,000. NCAI is:</strong></h2>
+<p>a. EGP 90,000 b. EGP 150,000 c. EGP 240,000 d. EGP 330,000 </p>
+<h2 id="question-17-current-assets-increase-by-egp-240000-while-accounts-payable-and-accruals-increase-by-egp-90000-ncai-is_1"><strong>Question 17) Current assets increase by EGP 240,000 while accounts payable and accruals increase by EGP 90,000. NCAI is:</strong></h2>
+<p>a. EGP 90,000 <mark>b. EGP 150,000</mark> </p>
+<p>c. EGP 240,000 d. EGP 330,000 </p>
+<p><strong>Question 18) Net income is EGP 620,000, depreciation is EGP 140,000, interest expense is EGP 80,000, tax rate is 25%, fixed asset investment is EGP 260,000, and working capital investment is EGP 70,000. FCFF is:</strong> </p>
+<p>a. EGP 450,000 </p>
+<p>b. EGP 470,000 </p>
+<p>c. EGP 490,000 d. EGP 550,000 </p>
+<p><strong>Question 18) Net income is EGP 620,000, depreciation is EGP 140,000, interest expense is EGP 80,000, tax rate is 25%, fixed asset investment is EGP 260,000, and working capital investment is EGP 70,000. FCFF is:</strong> </p>
+<p>a. EGP 450,000 b. EGP 470,000 <mark>c. EGP 490,000</mark> </p>
+<p>d. EGP 550,000 </p>
+<h2 id="use-the-given-information-to-solve-the-following-question"><strong>Use the given information to solve the following question</strong></h2>
+<p><strong>Months Cash Receipts Cash Disbursement</strong> Jan 213 $210 Feb 418 $320 March 305 $340 </p>
+<p><strong>Notes: The ending cash balance on Dec 31, 2024 is $50 The deserved minimum cash balance is $25</strong> </p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Jan</strong></th>
+<th><strong>Feb</strong></th>
+<th><strong>March</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cash Receipts</strong></td>
+<td>$210</td>
+<td>320</td>
+<td>340</td>
+</tr>
+<tr>
+<td><strong>Less: Cash Disbursement</strong></td>
+<td>213</td>
+<td>418</td>
+<td>305</td>
+</tr>
+<tr>
+<td><strong>=Net Cash Flow</strong></td>
+<td>(3)</td>
+<td>(98)</td>
+<td>35</td>
+</tr>
+<tr>
+<td><strong>Add: Beginning Cash</strong></td>
+<td>50</td>
+<td>47</td>
+<td>(51)</td>
+</tr>
+<tr>
+<td><strong>=Ending Cash</strong></td>
+<td>47</td>
+<td>(51)</td>
+<td>(16)</td>
+</tr>
+<tr>
+<td><strong>Less: Minimum Cash Balance</strong></td>
+<td>(25)</td>
+<td>(25)</td>
+<td>(25)</td>
+</tr>
+<tr>
+<td><strong>Required Financing</strong></td>
+<td>-</td>
+<td>(76)</td>
+<td>(41)</td>
+</tr>
+<tr>
+<td><strong>Excess Cash</strong></td>
+<td>22</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-the-beginning-cash-balance-of-jan"><strong>What is the beginning cash balance of Jan?</strong></h2>
+<p>a. 25 b. 50 </p>
+<p>c. 47 </p>
+<p>d. None </p>
+<h2 id="what-is-the-beginning-cash-balance-of-jan_1"><strong>What is the beginning cash balance of Jan?</strong></h2>
+<h3 id="a-25-b-50">a. 25 <mark>b. 50</mark></h3>
+<p>c. 47 d. None </p>
+<h2 id="what-is-the-ending-cash-balance-of-jan"><strong>What is the ending cash balance of Jan?</strong></h2>
+<p>a. 25 b. 50 </p>
+<p>c. 47 </p>
+<p>d. None </p>
+<h2 id="what-is-the-ending-cash-balance-of-jan_1"><strong>What is the ending cash balance of Jan?</strong></h2>
+<p>a. 25 b. 50 <mark>c. 47</mark> </p>
+<h3 id="d-none">d. None</h3>
+<h2 id="what-is-beginning-cash-balance-of-march"><strong>What is beginning cash balance of March?</strong></h2>
+<p>a. (51) b. (55) c. 20 d. None </p>
+<h2 id="what-is-beginning-cash-balance-of-march_1"><strong>What is beginning cash balance of March?</strong></h2>
+<p><mark>a. (</mark> 51) b. (55) c. 20 d. None </p>
+<p><strong>THANK YOU</strong> </p>
+  <nav class="pager"><a class="pager-prev" href="tutorial-3.html"><small>Previous</small>Tutorial 3</a><a class="pager-next" href="tutorial-5.html"><small>Next</small>Tutorial 5</a></nav>
+</article>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecture 8 · Capital Budgeting · FIN211 Study Hub</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📘</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+
+<script>
+(function(){try{var t=localStorage.getItem('theme');
+if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
+</head>
+<body class="">
+<div class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Open menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a class="topbar-brand" href="index.html">FIN211 <span>Study Hub</span></a>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+</div>
+<div class="backdrop" id="backdrop"></div>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">F</span>
+      <span class="brand-text"><strong>FIN211</strong><small>Corporate Finance</small></span>
+    </a>
+    <div class="filter-box">
+      <input id="navFilter" type="search" placeholder="Filter topics…" autocomplete="off">
+    </div>
+    <nav class="nav-root">
+      <div class="nav-group" data-group><h3>Start here</h3><div class="nav">
+<a class="nav-link" href="formulas.html">Formulas</a>
+<a class="nav-link" href="definitions.html">Definitions</a>
+</div></div>
+<div class="nav-group" data-group><h3>Lectures</h3><div class="nav">
+<a class="nav-link" href="handout-1.html">Handout · Introduction</a>
+<a class="nav-link" href="lecture-2-1.html">Lecture 2 · Part 1</a>
+<a class="nav-link" href="lecture-2-2.html">Lecture 2 · Part 2</a>
+<a class="nav-link" href="lecture-2-problems.html">Lecture 2 · Problems</a>
+<a class="nav-link" href="lecture-3.html">Lecture 3 · Ratio Analysis</a>
+<a class="nav-link" href="lecture-4.html">Lecture 4 · Cash Flow</a>
+<a class="nav-link" href="lecture-5-6.html">Lecture 5 & 6 · Stock Valuation</a>
+<a class="nav-link" href="lecture-7.html">Lecture 7 · Bonds & TVM</a>
+<a class="nav-link active" href="lecture-8.html">Lecture 8 · Capital Budgeting</a>
+<a class="nav-link" href="lecture-9.html">Lecture 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Tutorials</h3><div class="nav">
+<a class="nav-link" href="tutorial-1.html">Tutorial 1</a>
+<a class="nav-link" href="tutorial-2.html">Tutorial 2</a>
+<a class="nav-link" href="tutorial-3.html">Tutorial 3</a>
+<a class="nav-link" href="tutorial-4.html">Tutorial 4</a>
+<a class="nav-link" href="tutorial-5.html">Tutorial 5</a>
+<a class="nav-link" href="tutorial-6.html">Tutorial 6</a>
+<a class="nav-link" href="tutorial-7.html">Tutorial 7 · Bonds</a>
+<a class="nav-link" href="tutorial-8.html">Tutorial 8 · Capital Budgeting</a>
+<a class="nav-link" href="tutorial-9.html">Tutorial 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Practice & Answers</h3><div class="nav">
+<a class="nav-link" href="question-1a-answers.html">Question 1A · Answers</a>
+<a class="nav-link" href="quiz-1b-answers.html">Quiz 1B · Answers</a>
+<a class="nav-link" href="revision-questions.html">Revision Questions</a>
+<a class="nav-link" href="formula-sheet.html">Formula Sheet</a>
+</div></div>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" id="themeBtnSide">
+        <span class="dot"></span> Theme
+      </button>
+      <p>Study materials compiled from ECU course files.</p>
+    </div>
+  </aside>
+  <main>
+    <div class="content-toolbar">
+  <nav class="crumbs"><a href="index.html">Hub</a><span>/</span><span>Lecture 8 · Capital Budgeting</span></nav>
+</div>
+    
+<article class="content">
+  <header class="page-head">
+    <h1>Lecture 8 · Capital Budgeting</h1>
+    <p class="page-meta">Source: Lecture 8.md · 583 words · ~3 min read</p>
+  </header>
+  <details class="toc" open><summary>On this page · 12 sections</summary><ul><li class="toc-l3"><a href="#outline">Outline</a></li>
+<li class="toc-l3"><a href="#1important-terms">1.Important terms</a></li>
+<li class="toc-l3"><a href="#2-importance-of-capital-budgeting">2. Importance of capital budgeting</a></li>
+<li class="toc-l3"><a href="#3-uses-of-capital-budgeting">3. Uses of capital budgeting</a></li>
+<li class="toc-l3"><a href="#4types-of-capital-budgeting">4.Types of capital budgeting</a></li>
+<li class="toc-l3"><a href="#4-payback-period">4. Payback period</a></li>
+<li class="toc-l3"><a href="#4-average-rate-of-return">4. Average Rate of Return</a></li>
+<li class="toc-l3"><a href="#5-examples">5. Examples</a></li>
+<li class="toc-l3"><a href="#answer">Answer</a></li>
+<li class="toc-l3"><a href="#5examples">5.Examples</a></li>
+<li class="toc-l3"><a href="#answer_1">Answer</a></li>
+<li class="toc-l2"><a href="#example">Example</a></li></ul></details>
+  <h1 id="chapter-6-capital-budgeting"><strong>Chapter 6 Capital Budgeting</strong></h1>
+<p><u>172</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>202</strong> </p>
+<h3 id="outline"><strong>Outline</strong></h3>
+<p><strong>1. Important terms</strong> </p>
+<p><strong>2. Importance of capital budgeting</strong> </p>
+<p><strong>3. Uses of capital budget</strong> </p>
+<p><strong>4. Capital budgeting techniques</strong> </p>
+<p><strong>5. Examples</strong> </p>
+<p><u>173</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>203</strong> </p>
+<h3 id="1important-terms"><strong>1.Important terms</strong></h3>
+<p><strong>Budgeting</strong> is a management tool for planning and controlling future activity. <strong>Budget</strong> is a financial plan and a list of all planned expenses and revenues. <strong>Capital budgeting :</strong> The decision-making process used to analyze the potential investments in fixed assets. </p>
+<p><u>174</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>204</strong> </p>
+<h3 id="2-importance-of-capital-budgeting"><strong>2. Importance of capital budgeting</strong></h3>
+<ul>
+<li>
+<p><strong>Growth</strong> </p>
+</li>
+<li>
+<p><strong>Large Amount</strong> </p>
+</li>
+<li>
+<p>• <strong>Irreversibility</strong> </p>
+</li>
+<li>
+<p><strong>Complexity</strong> </p>
+</li>
+<li>
+<p><strong>Risk</strong> </p>
+</li>
+<li>
+<p><strong>Long-term implications</strong> </p>
+</li>
+</ul>
+<p><u>175</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>205</strong> </p>
+<h3 id="3-uses-of-capital-budgeting"><strong>3. Uses of capital budgeting</strong></h3>
+<ul>
+<li>
+<p>Establishment of a new product or service </p>
+</li>
+<li>
+<p>Replacement of product or service </p>
+</li>
+<li>
+<p>Expansion of existing project </p>
+</li>
+<li>
+<p>Research and development projects </p>
+</li>
+<li>
+<p>Long-term contracts </p>
+</li>
+<li>
+<p>Safety and/or environmental projects </p>
+</li>
+</ul>
+<p><u>176</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>206</strong> </p>
+<h3 id="4types-of-capital-budgeting"><strong>4.Types of capital budgeting</strong></h3>
+<!-- Start of picture text -->
+<p>Capital Budgeting Techniques<br>Discounted Non-discounted<br>Profitability<br>Discounted PBP NPV IRR Payback Period ARR<br>Index<br><!-- End of picture text --></p>
+<p><u>177</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>207</strong> </p>
+<h3 id="4-payback-period"><strong>4. Payback period</strong></h3>
+<p><strong>Pay-back period</strong> </p>
+<p>The number of years required to recover original cost invested in a project and it has two conditions </p>
+<p>= </p>
+<p><strong>Constant Cash Inflow</strong> 𝐼𝑛𝑖𝑡𝑖𝑎𝑙 𝐼𝑛𝑣𝑒𝑠𝑡𝑚𝑒𝑛𝑡 𝐴𝑛𝑛𝑢𝑎𝑙 𝑓𝑖𝑥𝑒𝑑 𝑐𝑎𝑠ℎ 𝑖𝑛𝑓𝑙𝑜𝑤 </p>
+<p><strong>Variable Cash Inflow</strong> 𝑅𝑒𝑚𝑎𝑖𝑛𝑖𝑛𝑔 𝑜𝑢𝑡𝑓𝑙𝑜𝑤 = 𝐶𝑜𝑚𝑝𝑙𝑒𝑡𝑒𝑑 𝑦𝑒𝑎𝑟𝑠+ 𝐶𝑎𝑠ℎ 𝐼𝑛𝑓𝑙𝑜𝑤 𝑦𝑒𝑎𝑟 𝑡 </p>
+<p>= 𝑁𝑢𝑚𝑏𝑒𝑟 𝑜𝑓 𝑦𝑒𝑎𝑟𝑠 𝑛𝑒𝑒𝑑𝑒𝑑 𝑡𝑜 𝑟𝑒𝑐𝑜𝑣𝑒𝑟 𝑡ℎ𝑒 𝑜𝑟𝑖𝑔𝑖𝑛𝑎𝑙 𝑐𝑜𝑠𝑡 </p>
+<p><u>178</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>208</strong> </p>
+<h3 id="4-average-rate-of-return"><strong>4. Average Rate of Return</strong></h3>
+<!-- Start of picture text -->
+<p>Average Rate of<br>Return<br><!-- End of picture text --></p>
+<p>It determines the average annual earning of a project </p>
+<p>Average Investment </p>
+<p>Initial Investment 𝐴𝑣𝑒𝑟𝑎𝑔𝑒 𝑃𝑟𝑜𝑓𝑖𝑡 𝑎𝑓𝑡𝑒𝑟 𝑡𝑎𝑥 = 𝐼𝑛𝑖𝑡𝑖𝑎𝑙 𝐼𝑛𝑣𝑒𝑠𝑡𝑚𝑒𝑛𝑡 </p>
+<ul>
+<li>
+<p>𝐴𝑣𝑒𝑟𝑎𝑔𝑒 𝑃𝑟𝑜𝑓𝑖𝑡 𝑎𝑓𝑡𝑒𝑟 𝑡𝑎𝑥 </p>
+</li>
+<li>
+<p>= 𝐴𝑣𝑒𝑟𝑎𝑔𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑚𝑒𝑛𝑡 </p>
+</li>
+</ul>
+<p><u>179</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>209</strong> </p>
+<h3 id="5-examples"><strong>5. Examples</strong></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><strong>Projects</strong></th>
+<th><strong>Initial Cost(Investment)</strong></th>
+<th><strong>Annual Cash Inflow</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A</strong></td>
+<td><strong>50,000$</strong></td>
+<td><strong>12,000$</strong></td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td><strong>60,000$</strong></td>
+<td><strong>15,000$</strong></td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td><strong>45,000$</strong></td>
+<td><strong>10,000$</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="required"><strong>Required</strong></h4>
+<ul>
+<li>
+<p><strong>Calculate the payback period for each project</strong> </p>
+</li>
+<li>
+<p><strong>Determine the best project</strong> </p>
+</li>
+</ul>
+<p><u>180</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>210</strong> </p>
+<h3 id="answer"><strong>Answer</strong></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><strong>Project</strong></th>
+<th><strong>Initial</strong></th>
+<th><strong>Annual</strong></th>
+<th><strong>PB</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>s</strong></td>
+<td><strong>Cost(Investment)</strong></td>
+<td><strong>Cash Inflow</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>A</strong></td>
+<td><strong>50,000$</strong></td>
+<td><strong>12,000$</strong></td>
+<td><strong>50,000/12,0000= 4.17 Years</strong></td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td><strong>60,000$</strong></td>
+<td><strong>15,000$</strong></td>
+<td><strong>60,000/15,000=4 years</strong></td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td><strong>45,000$</strong></td>
+<td><strong>10,000$</strong></td>
+<td><strong>45,000/10,000= 4.5 years</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><u>181</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>211</strong> </p>
+<h3 id="5examples"><strong>5.Examples</strong></h3>
+<p><strong>Initial Project Year 1 Year 2 Year 3 Year 4 Year 5 Investment A $50,000 $15,000 $15,000 $10,000 $6,000 $5,000 B $60,000 $20,000 $20,000 $10,000 $6,000 $6,000 C $45,000 $12,000 $12,000 $12,000 $6,000 $4,000</strong> </p>
+<h4 id="required_1"><strong>Required</strong></h4>
+<ul>
+<li>
+<p><strong>Calculate the payback period for each project</strong> </p>
+</li>
+<li>
+<p><strong>Determine the best project</strong> </p>
+</li>
+</ul>
+<p><u>182</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>212</strong> </p>
+<h3 id="answer_1"><strong>Answer</strong></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><strong>Project</strong></th>
+<th><strong>A</strong></th>
+<th><strong>PB-A</strong></th>
+<th><strong>B</strong></th>
+<th><strong>PB-B</strong></th>
+<th><strong>C</strong></th>
+<th><strong>PB-C</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Initial</strong><br><strong>Investment</strong></td>
+<td>50000</td>
+<td></td>
+<td>60000</td>
+<td></td>
+<td>45000</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Year 1</strong></td>
+<td>15000</td>
+<td>35000</td>
+<td>20000</td>
+<td>40000</td>
+<td>12000</td>
+<td>33000</td>
+</tr>
+<tr>
+<td><strong>Year 2</strong></td>
+<td>15000</td>
+<td>20000</td>
+<td>20000</td>
+<td>20000</td>
+<td>12000</td>
+<td>21000</td>
+</tr>
+<tr>
+<td><strong>Year3</strong></td>
+<td>10000</td>
+<td>10000</td>
+<td>10000</td>
+<td>10000</td>
+<td>12000</td>
+<td>9000</td>
+</tr>
+<tr>
+<td><strong>Year 4</strong></td>
+<td>6000</td>
+<td>4000</td>
+<td>6000</td>
+<td>4000</td>
+<td>6000</td>
+<td>3000</td>
+</tr>
+<tr>
+<td><strong>Year5</strong></td>
+<td>5000</td>
+<td>0.8</td>
+<td>6000</td>
+<td>0.66</td>
+<td>4000</td>
+<td>0.75</td>
+</tr>
+</tbody>
+</table></div>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<h2 id="example">Example</h2>
+<p>13 </p>
+<p>Answer </p>
+<p>Example </p>
+<p>Answer </p>
+<p>17 </p>
+  <nav class="pager"><a class="pager-prev" href="lecture-7.html"><small>Previous</small>Lecture 7 · Bonds & TVM</a><a class="pager-next" href="lecture-9.html"><small>Next</small>Lecture 9 · International Finance</a></nav>
+</article>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

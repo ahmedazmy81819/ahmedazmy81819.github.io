@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecture 7 · Bonds & TVM · FIN211 Study Hub</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📘</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+
+<script>
+(function(){try{var t=localStorage.getItem('theme');
+if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
+</head>
+<body class="">
+<div class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Open menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a class="topbar-brand" href="index.html">FIN211 <span>Study Hub</span></a>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+</div>
+<div class="backdrop" id="backdrop"></div>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">F</span>
+      <span class="brand-text"><strong>FIN211</strong><small>Corporate Finance</small></span>
+    </a>
+    <div class="filter-box">
+      <input id="navFilter" type="search" placeholder="Filter topics…" autocomplete="off">
+    </div>
+    <nav class="nav-root">
+      <div class="nav-group" data-group><h3>Start here</h3><div class="nav">
+<a class="nav-link" href="formulas.html">Formulas</a>
+<a class="nav-link" href="definitions.html">Definitions</a>
+</div></div>
+<div class="nav-group" data-group><h3>Lectures</h3><div class="nav">
+<a class="nav-link" href="handout-1.html">Handout · Introduction</a>
+<a class="nav-link" href="lecture-2-1.html">Lecture 2 · Part 1</a>
+<a class="nav-link" href="lecture-2-2.html">Lecture 2 · Part 2</a>
+<a class="nav-link" href="lecture-2-problems.html">Lecture 2 · Problems</a>
+<a class="nav-link" href="lecture-3.html">Lecture 3 · Ratio Analysis</a>
+<a class="nav-link" href="lecture-4.html">Lecture 4 · Cash Flow</a>
+<a class="nav-link" href="lecture-5-6.html">Lecture 5 & 6 · Stock Valuation</a>
+<a class="nav-link active" href="lecture-7.html">Lecture 7 · Bonds & TVM</a>
+<a class="nav-link" href="lecture-8.html">Lecture 8 · Capital Budgeting</a>
+<a class="nav-link" href="lecture-9.html">Lecture 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Tutorials</h3><div class="nav">
+<a class="nav-link" href="tutorial-1.html">Tutorial 1</a>
+<a class="nav-link" href="tutorial-2.html">Tutorial 2</a>
+<a class="nav-link" href="tutorial-3.html">Tutorial 3</a>
+<a class="nav-link" href="tutorial-4.html">Tutorial 4</a>
+<a class="nav-link" href="tutorial-5.html">Tutorial 5</a>
+<a class="nav-link" href="tutorial-6.html">Tutorial 6</a>
+<a class="nav-link" href="tutorial-7.html">Tutorial 7 · Bonds</a>
+<a class="nav-link" href="tutorial-8.html">Tutorial 8 · Capital Budgeting</a>
+<a class="nav-link" href="tutorial-9.html">Tutorial 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Practice & Answers</h3><div class="nav">
+<a class="nav-link" href="question-1a-answers.html">Question 1A · Answers</a>
+<a class="nav-link" href="quiz-1b-answers.html">Quiz 1B · Answers</a>
+<a class="nav-link" href="revision-questions.html">Revision Questions</a>
+<a class="nav-link" href="formula-sheet.html">Formula Sheet</a>
+</div></div>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" id="themeBtnSide">
+        <span class="dot"></span> Theme
+      </button>
+      <p>Study materials compiled from ECU course files.</p>
+    </div>
+  </aside>
+  <main>
+    <div class="content-toolbar">
+  <nav class="crumbs"><a href="index.html">Hub</a><span>/</span><span>Lecture 7 · Bonds & TVM</span></nav>
+</div>
+    
+<article class="content">
+  <header class="page-head">
+    <h1>Lecture 7 · Bonds & TVM</h1>
+    <p class="page-meta">Source: Lecture 7.md · 2,256 words · ~11 min read</p>
+  </header>
+  <details class="toc"><summary>On this page · 45 sections</summary><ul><li class="toc-l2"><a href="#outline">Outline</a></li>
+<li class="toc-l2"><a href="#51-important-terms">5.1 Important terms</a></li>
+<li class="toc-l2"><a href="#51-important-terms_1">5.1 Important terms</a></li>
+<li class="toc-l2"><a href="#51-important-terms_2">5.1 Important terms</a></li>
+<li class="toc-l2"><a href="#51-important-terms_3">5.1 Important terms</a></li>
+<li class="toc-l2"><a href="#51-important-terms_4">5.1 Important terms</a></li>
+<li class="toc-l2"><a href="#51-important-terms_5">5.1 Important terms</a></li>
+<li class="toc-l2"><a href="#51-important-terms_6">5.1 Important terms</a></li>
+<li class="toc-l2"><a href="#52-time-value-of-money">5.2 Time Value of Money</a></li>
+<li class="toc-l2"><a href="#52-time-value-of-money_1">5.2 Time Value of Money</a></li>
+<li class="toc-l2"><a href="#52-time-value-of-money_2">5.2 Time Value of Money</a></li>
+<li class="toc-l2"><a href="#52-time-value-of-money_3">5.2 Time Value of Money</a></li>
+<li class="toc-l2"><a href="#52-time-value-of-money_4">5.2 Time Value of Money</a></li>
+<li class="toc-l2"><a href="#52-time-value-of-money_5">5.2 Time Value of Money</a></li>
+<li class="toc-l2"><a href="#52-time-value-of-money_6">5.2 Time Value of Money</a></li>
+<li class="toc-l2"><a href="#52-time-value-of-money_7">5.2 Time Value of Money</a></li>
+<li class="toc-l2"><a href="#52-time-value-of-money_8">5.2 Time Value of Money</a></li>
+<li class="toc-l2"><a href="#52-time-value-of-money_9">5.2 Time Value of Money</a></li>
+<li class="toc-l2"><a href="#52-time-value-of-money_10">5.2 Time Value of Money</a></li>
+<li class="toc-l2"><a href="#52-time-value-of-money_11">5.2 Time Value of Money</a></li>
+<li class="toc-l2"><a href="#53-valuing-corporate-bonds">5.3 Valuing Corporate Bonds</a></li>
+<li class="toc-l2"><a href="#53-valuing-corporate-bonds_1">5.3 Valuing Corporate Bonds</a></li>
+<li class="toc-l2"><a href="#53-valuing-corporate-bonds_2">5.3 Valuing Corporate Bonds</a></li>
+<li class="toc-l2"><a href="#accept-dcf-market-price-undervalued">Accept: DCF &gt; Market Price Undervalued</a></li>
+<li class="toc-l2"><a href="#reject">Reject</a></li>
+<li class="toc-l2"><a href="#example">Example</a></li>
+<li class="toc-l2"><a href="#example_1">Example</a></li>
+<li class="toc-l2"><a href="#example_2">Example</a></li>
+<li class="toc-l2"><a href="#example_3">Example</a></li>
+<li class="toc-l3"><a href="#required-what-is-the-future-value-of-each-investment-using-simple-interest-formula">Required: What is the future value of each investment using simple interest formula</a></li>
+<li class="toc-l2"><a href="#answer">Answer</a></li>
+<li class="toc-l3"><a href="#required">Required:</a></li>
+<li class="toc-l3"><a href="#what-is-the-future-value-of-each-investment-using-simple-interest-formula">What is the future value of each investment using simple interest formula</a></li>
+<li class="toc-l2"><a href="#example_4">Example</a></li>
+<li class="toc-l3"><a href="#required-what-is-the-present-value-of-each-investment-using-simple-interest-formula">Required: What is the present value of each investment using simple interest formula</a></li>
+<li class="toc-l2"><a href="#answer_1">Answer</a></li>
+<li class="toc-l2"><a href="#example_5">Example</a></li>
+<li class="toc-l3"><a href="#required-calculate-the-compound-future-value-of-each-investment">Required: Calculate the compound future value of each investment</a></li>
+<li class="toc-l2"><a href="#answer_2">Answer</a></li>
+<li class="toc-l2"><a href="#example_6">Example</a></li>
+<li class="toc-l3"><a href="#required-calculate-the-present-value-of-each-compound-investment">Required: Calculate the present value of each compound investment</a></li>
+<li class="toc-l2"><a href="#example_7">Example</a></li>
+<li class="toc-l2"><a href="#example_8">Example</a></li>
+<li class="toc-l3"><a href="#required-calculate-the-bond-value-of-each-case">Required: Calculate the bond value of each case</a></li>
+<li class="toc-l2"><a href="#example_9">Example</a></li></ul></details>
+  <h2 id="outline"><strong>Outline</strong></h2>
+<p><strong>1. Important terms</strong> </p>
+<p><strong>2. Time Value of Money</strong> </p>
+<p><strong>3. Valuation of Bonds</strong> </p>
+<p><u>135</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>162</strong> </p>
+<h2 id="51-important-terms"><strong>5.1 Important terms</strong></h2>
+<ul>
+<li>
+<p>When  a company borrow money to finance its operations, it uses loans or bonds. </p>
+</li>
+<li>
+<p><strong>Loans</strong> are private debts (only two parties are involved) obtained from financial institutions. </p>
+</li>
+<li>
+<p><strong>Bonds</strong> refers to public debt because bonds can be traded in the public financial markets (bond markets). </p>
+</li>
+</ul>
+<p><u>136</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>163</strong> </p>
+<h2 id="51-important-terms_1"><strong>5.1 Important terms</strong></h2>
+<!-- Start of picture text -->
+<p>Loans<br>Advantages Disadvantages<br><!-- End of picture text --></p>
+<ul>
+<li>
+<p>Speed </p>
+</li>
+<li>
+<p>Interest costs higher than bonds </p>
+</li>
+<li>
+<p>Reduced Costs </p>
+</li>
+<li>
+<p>Financing Flexibility </p>
+</li>
+<li>
+<p>Restrictive Covenants a firm’s dividend policy may be affected. </p>
+</li>
+<li>
+<p>The Possibility of Future SEC Registration in some cases the issue must be registered with sec </p>
+</li>
+</ul>
+<p><u>137</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>164</strong> </p>
+<h2 id="51-important-terms_2"><strong>5.1 Important terms</strong></h2>
+<ul>
+<li>
+<p><strong>Corporate bonds</strong> issued by corporations and have promised future payments and a maturity date. </p>
+</li>
+<li>
+<p><strong>Bond Indenture</strong> is the legal agreement between the firm issuing bonds and the bond trustee, who represents the bond holder. </p>
+</li>
+<li>
+<p><strong>Priority of claims</strong> on assets and income bond holders receive their claims before common stockholders. </p>
+</li>
+<li>
+<p><strong>Par value</strong> is the face value of the bond that must be repaid to bond holder at maturity. </p>
+</li>
+<li>
+<p><strong>Maturity date</strong> refers to the date of repayment the face value of the bond to the bondholder </p>
+</li>
+<li>
+<p><strong>Coupon interest rate</strong> refers the percentage of par value that must be paid to bond holder each annually (APR). </p>
+</li>
+<li>
+<p><strong>Current yield</strong> on a bond refers to the ratio of the annual interest payment to the bond’s current market price </p>
+</li>
+<li>
+<p><strong>Call provision</strong> provide the issuer of the bond with the right to redeem or retire a bond before it matures. </p>
+</li>
+<li>
+<p><strong>Conversion feature</strong> is the ability of converting the bond amount into number of shares </p>
+</li>
+</ul>
+<p><u>138</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>165</strong> </p>
+<h2 id="51-important-terms_3"><strong>5.1 Important terms</strong></h2>
+<p>If, for example, we have a bond with an 8% coupon interest rate, a par value of $1,000, and a market price of $700, it has a current yield of 11.4% </p>
+<p>𝑨𝒏𝒏𝒖𝒂𝒍 𝑰𝒏𝒕𝒆𝒓𝒆𝒔𝒕 𝑷𝒂𝒚𝒎𝒆𝒏𝒕 𝑪𝒖𝒓𝒓𝒆𝒏𝒕 𝒚𝒊𝒆𝒍𝒅= 𝑪𝒖𝒓𝒓𝒆𝒏𝒕 𝑴𝒂𝒓𝒌𝒆𝒕 𝑷𝒓𝒊𝒄𝒆 𝒐𝒇 𝒕𝒉𝒆 𝒃𝒐𝒏𝒅 </p>
+<p>𝟖𝟎 𝑪𝒖𝒓𝒓𝒆𝒏𝒕 𝒚𝒊𝒆𝒍𝒅= 𝟕𝟎𝟎<sup><strong>= 0.114 or 11.4%</strong></sup> </p>
+<p><u>139</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>166</strong> </p>
+<h2 id="51-important-terms_4"><strong>5.1 Important terms</strong></h2>
+<p>If, for example, we have a bond with an 8% coupon interest rate, a par value of $1,000, and a market price of $700, it has a current yield of 11.4%. Assume that passed 6 months since the last payment. </p>
+<p>𝟔 𝑨𝒄𝒄𝒓𝒖𝒆𝒅 𝑰𝒏𝒕𝒆𝒓𝒆𝒔𝒕= 𝟏𝟐<sup><strong>x 80= 40$</strong></sup> </p>
+<p><u>140</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>167</strong> </p>
+<h2 id="51-important-terms_5"><strong>5.1 Important terms</strong></h2>
+<ul>
+<li>Floating rate loan </li>
+</ul>
+<p>• The Slinger Metal Fabricating Company has entered into a loan agreement with its bank to finance the firm’s working capital. The loan calls for a floating rate that is 25 basis points (.25 percent) over an index based on the applicable reference rate (e.g., SOFR for USD). The loan, which is adjusted weekly based on the closing value of the index for the previous week, has bounds that caps the maximum annual rate at 2.5 percent and specifies a minimum rate of 1.75 percent. Calculate the rate of interest for Weeks 2 through 10. </p>
+<!-- Start of picture text -->
+<p>week London Inter Bank Offered<br>Rate (LIBOR)<br>1 1.98%<br>2 1.66%<br>3 1.52%<br>4 1.35%<br>5 1.60%<br>6 1.63%<br>7 1.67%<br>8 1.88%<br>9 1.93%<br><!-- End of picture text --></p>
+<p><u>141</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>168</strong> </p>
+<h2 id="51-important-terms_6"><strong>5.1 Important terms</strong></h2>
+<ul>
+<li>Floating rate loan </li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><strong>week</strong></th>
+<th><strong>London Inter Bank Offered Rate</strong><br><strong>(LIBOR)</strong></th>
+<th><strong>Floating Rate = Year (t-1)+ spread</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1</strong></td>
+<td><strong>1.98%</strong></td>
+<td><strong>-</strong></td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><strong>1.66%</strong></td>
+<td><strong>1.98+0.25= 2.23%</strong></td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td><strong>1.52%</strong></td>
+<td><strong>1.66+0.25=1.91%</strong></td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td><strong>1.35%</strong></td>
+<td><strong>1.52+0.25=1.77%</strong></td>
+</tr>
+<tr>
+<td><strong>5</strong></td>
+<td><strong>1.60%</strong></td>
+<td><strong>1.35+0.25=1.60%</strong></td>
+</tr>
+<tr>
+<td><strong>6</strong></td>
+<td><strong>1.63%</strong></td>
+<td><strong>1.6+0.25=1.85%</strong></td>
+</tr>
+<tr>
+<td><strong>7</strong></td>
+<td><strong>1.67%</strong></td>
+<td><strong>1.63+0.25=1.88%</strong></td>
+</tr>
+<tr>
+<td><strong>8</strong></td>
+<td><strong>1.88%</strong></td>
+<td><strong>1.67+0.25=1.92%</strong></td>
+</tr>
+<tr>
+<td><strong>9</strong></td>
+<td><strong>1.93%</strong></td>
+<td><strong>1.88+0.25=2.13%</strong></td>
+</tr>
+<tr>
+<td><strong>10</strong></td>
+<td><strong>-</strong></td>
+<td><strong>1.93%+0.25=2.18%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><u>142</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>169</strong> </p>
+<h2 id="52-time-value-of-money"><strong>5.2 Time Value of Money</strong></h2>
+<h1 id="1-simple-interest">𝟏. 𝑺𝒊𝒎𝒑𝒍𝒆 𝑰𝒏𝒕𝒆𝒓𝒆𝒔𝒕</h1>
+<p>FV = 𝑃𝑉 𝑋 1 + 𝑟𝑛 Where: FV= Future Value PV= Present Value r= Interest Rate </p>
+<p>n= no of years </p>
+<p>you began with a $100 investment and 6% annual interest rate on deposit. What is the future value of your investment after the first year. </p>
+<p><u>143</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>170</strong> </p>
+<h2 id="52-time-value-of-money_1"><strong>5.2 Time Value of Money</strong></h2>
+<p>you began with a $100 investment and 6% annual interest rate on deposit. What is the future value of your investment after the first year. </p>
+<p>FV = 100 𝑋 1 + 6% 𝑥 1 = 106 </p>
+<p><u>144</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>171</strong> </p>
+<h2 id="52-time-value-of-money_2"><strong>5.2 Time Value of Money</strong></h2>
+<h1 id="1-simple-interest_1">𝟏. 𝑺𝒊𝒎𝒑𝒍𝒆 𝑰𝒏𝒕𝒆𝒓𝒆𝒔𝒕</h1>
+<p>𝐹𝑉 PV= 1+𝑟𝑛 Where: FV= Future Value PV= Present Value r= Interest Rate </p>
+<p>n= no of years </p>
+<p>What is the value of an investment today that pays $106 after one year with 6% annual interest rate on deposit? </p>
+<p><u>145</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>172</strong> </p>
+<h2 id="52-time-value-of-money_3"><strong>5.2 Time Value of Money</strong></h2>
+<h1 id="1-simple-interest_2">𝟏. 𝑺𝒊𝒎𝒑𝒍𝒆 𝑰𝒏𝒕𝒆𝒓𝒆𝒔𝒕</h1>
+<p>106 PV= 1+6%𝑥1 </p>
+<p>= 100 </p>
+<p><u>146</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>173</strong> </p>
+<h2 id="52-time-value-of-money_4"><strong>5.2 Time Value of Money</strong></h2>
+<ol start="𝟐">
+<li>𝑪𝒐𝒎𝒑𝒐𝒖𝒏𝒅 𝑰𝒏𝒕𝒆𝒓𝒆𝒔𝒕 FV = 𝑃𝑉 𝑋 1 + 𝑟<sup>𝑛</sup> Where: FV= Future Value PV= Present Value r= Interest Rate n= no. of years </li>
+</ol>
+<p>you began with a $100 investment and 6% annual interest rate on deposit. What is the future value of your investment after 5 years. </p>
+<p><u>147</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>174</strong> </p>
+<h2 id="52-time-value-of-money_5"><strong>5.2 Time Value of Money</strong></h2>
+<ol start="𝟐">
+<li>𝑪𝒐𝒎𝒑𝒐𝒖𝒏𝒅 𝑰𝒏𝒕𝒆𝒓𝒆𝒔𝒕 FV = 100 𝑋 1 + 6%<sup>5</sup> = 100 X 1.338 </li>
+</ol>
+<ul>
+<li>= 133.8 </li>
+</ul>
+<p><u>148</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>175</strong> </p>
+<h2 id="52-time-value-of-money_6"><strong>5.2 Time Value of Money</strong></h2>
+<h1 id="2-compound-interest">𝟐. 𝑪𝒐𝒎𝒑𝒐𝒖𝒏𝒅 𝑰𝒏𝒕𝒆𝒓𝒆𝒔𝒕</h1>
+<p>𝐹𝑉 PV = 1+𝑟<sup>𝑛</sup> Where: FV= Future Value PV= Present Value r= Interest Rate n= no. of years </p>
+<p>What is the value of an investment today that pays 133.8 after five years with 6% compound annual interest rate on deposit? </p>
+<p><u>149</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>176</strong> </p>
+<h2 id="52-time-value-of-money_7"><strong>5.2 Time Value of Money</strong></h2>
+<h1 id="2-compound-interest_1">𝟐. 𝑪𝒐𝒎𝒑𝒐𝒖𝒏𝒅 𝑰𝒏𝒕𝒆𝒓𝒆𝒔𝒕</h1>
+<p>133.8 PV = 1+6%<sup>5</sup> = 100 </p>
+<p><u>150</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>177</strong> </p>
+<h2 id="52-time-value-of-money_8"><strong>5.2 Time Value of Money</strong></h2>
+<h1 id="3-annuity">𝟑. 𝑨𝒏𝒏𝒖𝒊𝒕𝒚</h1>
+<p>1+𝑟<sup>𝑛</sup> −1 FV = 𝑃𝑀𝑇 𝑋( ) 𝑟 Where: PMT= Annual Fixed Payment n= number of years r= Interest Rate </p>
+<p>What is the future value of an investment that pays 5,000 fixed annual payment for five years at the end of each year? Case 1: 5% Interest </p>
+<p><u>151</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>178</strong> </p>
+<h2 id="52-time-value-of-money_9"><strong>5.2 Time Value of Money</strong></h2>
+<h1 id="3-annuity_1">𝟑. 𝑨𝒏𝒏𝒖𝒊𝒕𝒚</h1>
+<p>1+.05<sup>5</sup> −1 FV = 5,000 𝑋( ) .05 =   5,000 X 5.5256 =   27,628 </p>
+<p><u>152</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>179</strong> </p>
+<h2 id="52-time-value-of-money_10"><strong>5.2 Time Value of Money</strong></h2>
+<h1 id="3-annuity_2">𝟑. 𝑨𝒏𝒏𝒖𝒊𝒕𝒚</h1>
+<p>1− 1+𝑟<sup>−𝑛</sup> PV = 𝑃𝑀𝑇 𝑋( ) 𝑟 Where: PMT= Annual Fixed Payment n= number of years r= Interest Rate </p>
+<p>What is the present value of an investment that pays 5,000 fixed annual payment for five years at the end of each year? Case 1: 5% Interest </p>
+<p><u>153</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>180</strong> </p>
+<h2 id="52-time-value-of-money_11"><strong>5.2 Time Value of Money</strong></h2>
+<h1 id="3-annuity_3">𝟑. 𝑨𝒏𝒏𝒖𝒊𝒕𝒚</h1>
+<p>1− 1+.05<sup>−5</sup> PV = 5,000 𝑋( ) .05 =   5,000 X 4.3298 =   21,647.8 </p>
+<p><u>154</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>181</strong> </p>
+<p>21 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<h2 id="53-valuing-corporate-bonds"><strong>5.3 Valuing Corporate Bonds</strong></h2>
+<p>𝑩𝒐𝒏𝒅 𝑽𝒂𝒍𝒖𝒆 = 𝑷𝑽 𝒐𝒇 𝒕𝒉𝒆 𝒊𝒏𝒕𝒆𝒓𝒆𝒔𝒕 𝒑𝒂𝒚𝒎𝒆𝒏𝒕𝒔+ 𝑷𝑽 𝒐𝒇 𝒕𝒉𝒆 𝒃𝒐𝒏𝒅 𝒑𝒓𝒊𝒏𝒄𝒊𝒑𝒂𝒍 𝒂𝒎𝒐𝒖𝒏𝒕 (𝒑𝒂𝒓 𝒗𝒂𝒍𝒖𝒆 <strong>)</strong> </p>
+<!-- Start of picture text -->
+<p>1−(1+𝑟) −𝑛 𝐹𝑉<br>B0 = 𝐶 𝑥  ( ) +<br>𝑟<br>(1+𝑟) 𝑛<br><!-- End of picture text --></p>
+<p>If, for example, we have a bond with an 8% coupon interest rate, a par value of $1,000, and a market price of $700, it has a current yield of 11.4%. Assume that passed 6 months since the last payment. </p>
+<p><u>156</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>183</strong> </p>
+<h2 id="53-valuing-corporate-bonds_1"><strong>5.3 Valuing Corporate Bonds</strong></h2>
+<p>If, for example, we have a bond with an 8% coupon interest rate, a par value of $1,000,10 years maturity, and a market price of $700, it has a current yield of 11.4%. </p>
+<p>𝑩𝒐𝒏𝒅 𝑽𝒂𝒍𝒖𝒆 = 𝑷𝑽 𝒐𝒇 𝒕𝒉𝒆 𝒊𝒏𝒕𝒆𝒓𝒆𝒔𝒕 𝒑𝒂𝒚𝒎𝒆𝒏𝒕𝒔+ 𝑷𝑽 𝒐𝒇 𝒕𝒉𝒆 𝒃𝒐𝒏𝒅 𝒑𝒓𝒊𝒏𝒄𝒊𝒑𝒂𝒍 𝒂𝒎𝒐𝒖𝒏𝒕 (𝒑𝒂𝒓 𝒗𝒂𝒍𝒖𝒆 <strong>)</strong> </p>
+<!-- Start of picture text -->
+<p>1−(1+𝑟𝑚) −𝑛 𝐹<br>B0 = 𝐶 𝑥  ( ) +<br>𝑟𝑚<br>(1+𝑟𝑚) 𝑛<br>1000<br>1−(1+0.114) −10<br>B0 = 80 𝑋  ( ) +<br>0.114 (1+0.114) 10<br><!-- End of picture text --></p>
+<p>B0 = 458 + 339 = 803 </p>
+<p><u>157</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>184</strong> </p>
+<h2 id="53-valuing-corporate-bonds_2"><strong>5.3 Valuing Corporate Bonds</strong></h2>
+<h2 id="accept-dcf-market-price-undervalued"><strong>Accept:</strong> DCF &gt; Market Price Undervalued</h2>
+<h2 id="reject"><strong>Reject</strong></h2>
+<p>DCF &lt; Market Price Overvalued </p>
+<p><u>158</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>185</strong> </p>
+<h2 id="example"><strong>Example</strong></h2>
+<p>Assume that the market’s required yield (market) on a given bond is 12 percent. The bond has a par value of $1,000 and annual interest payments of $120, indicating a 12 percent coupon interest rate ($120 / $1,000 = 12%). Assuming a five-year maturity date </p>
+<!-- Start of picture text -->
+<p>1000<br>1−(1+.12) −5<br>B0 = 120 𝑥  ( ) +<br>.12<br>(1+.12) 5<br>B0 = 432.576 + 567.427 = 1,000.3 or 1,000<br><!-- End of picture text --></p>
+<p><u>159</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>186</strong> </p>
+<h2 id="example_1"><strong>Example</strong></h2>
+<p>Assume that the market’s required yield(market) on a given bond is 15 percent. The bond has a par value of $1,000 and annual interest payments of $120, indicating a 12 percent coupon interest rate ($120 / $1,000 = 12%). Assuming a five-year maturity date </p>
+<!-- Start of picture text -->
+<p>1000<br>1−(1+.15) −5<br>B0 = 120 𝑥  ( ) +<br>.15 (1+.15) 5<br><!-- End of picture text --></p>
+<p>B0 = 402.264 + 497.77 = 899.441 </p>
+<p><u>160</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>187</strong> </p>
+<h2 id="example_2"><strong>Example</strong></h2>
+<p>Assume that the market’s required yield (market) on a given bond is 9 percent. The bond has a par value of $1,000 and annual interest payments of $120, indicating a 12 percent coupon interest rate ($120 / $1,000 = 12%). Assuming a five-year maturity date </p>
+<!-- Start of picture text -->
+<p>1000<br>1−(1+.09) −5<br>B0 = 120 𝑥  ( ) +<br>.09<br>(1+.09) 5<br><!-- End of picture text --></p>
+<p>B0 = 466.758 + 649.93 = 1116.68 </p>
+<p><u>161</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>188</strong> </p>
+<h2 id="example_3"><strong>Example</strong></h2>
+<p>PV r n 10,000 5% 3 25,000 7% 4 5,000 6% 1.5 </p>
+<h3 id="required-what-is-the-future-value-of-each-investment-using-simple-interest-formula"><strong>Required: What is the future value of each investment using simple interest formula</strong></h3>
+<p><u>162</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>189</strong> </p>
+<h2 id="answer"><strong>Answer</strong></h2>
+<p>PV r n FV 10,000 5% 3 11,500 25,000 7% 4 32,000 5,000 6% 1.5 5,450 </p>
+<h3 id="required"><strong>Required:</strong></h3>
+<h3 id="what-is-the-future-value-of-each-investment-using-simple-interest-formula"><strong>What is the future value of each investment using simple interest formula</strong></h3>
+<p><u>163</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>190</strong> </p>
+<h2 id="example_4"><strong>Example</strong></h2>
+<p>FV r n 12,000 5% 3 20,000 6% 4 8,000 9% 2 </p>
+<h3 id="required-what-is-the-present-value-of-each-investment-using-simple-interest-formula"><strong>Required: What is the present value of each investment using simple interest formula</strong></h3>
+<p><u>164</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>191</strong> </p>
+<h2 id="answer_1"><strong>Answer</strong></h2>
+<p>FV r n PV 12,000 5% 3 10,434.78 20,000 6% 4 16,129.03 8,000 9% 2 6,779.66 </p>
+<p><u>165</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>192</strong> </p>
+<h2 id="example_5"><strong>Example</strong></h2>
+<p>PV r n 10,000 5% 3 15,000 8% 5 50,000 6% 10 </p>
+<h3 id="required-calculate-the-compound-future-value-of-each-investment"><strong>Required: Calculate the compound future value of each investment</strong></h3>
+<p><u>166</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>193</strong> </p>
+<h2 id="answer_2"><strong>Answer</strong></h2>
+<p>PV r n FV 10,000 5% 3 11,576.25 15,000 8% 5 22,039.92 50,000 6% 10 89,542.4 </p>
+<p><u>167</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>194</strong> </p>
+<h2 id="example_6"><strong>Example</strong></h2>
+<p>FV r n 15,000 5% 4 30,000 6% 3 10,000 8% 10 </p>
+<h3 id="required-calculate-the-present-value-of-each-compound-investment"><strong>Required: Calculate the present value of each compound investment</strong></h3>
+<p><u>168</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>195</strong> </p>
+<h2 id="example_7"><strong>Example</strong></h2>
+<p>FV r n PV 15,000 5% 4 12,340 30,000 6% 3 25,188 10,000 8% 10 4631.93 </p>
+<p><u>169</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>196</strong> </p>
+<h2 id="example_8"><strong>Example</strong></h2>
+<p>FV Coupon rate rm n 1,000 7% 5% 3 1,000 8% 10% 4 1,000 6% 7% 5 </p>
+<h3 id="required-calculate-the-bond-value-of-each-case"><strong>Required: Calculate the bond value of each case</strong></h3>
+<p><u>170</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>197</strong> </p>
+<h2 id="example_9"><strong>Example</strong></h2>
+<p>FV Coupon rate rm n Bond PV 1,000 7% 5% 3 <strong>$1,054.4650</strong> . 1,000 8% 10% 4 <strong>$936.6027</strong> . 1,000 6% 7% 5 <strong>$958.9980</strong> . </p>
+<p><u>171</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>198</strong> </p>
+  <nav class="pager"><a class="pager-prev" href="lecture-5-6.html"><small>Previous</small>Lecture 5 & 6 · Stock Valuation</a><a class="pager-next" href="lecture-8.html"><small>Next</small>Lecture 8 · Capital Budgeting</a></nav>
+</article>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

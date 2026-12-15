@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecture 2 · Part 1 · FIN211 Study Hub</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📘</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+
+<script>
+(function(){try{var t=localStorage.getItem('theme');
+if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
+</head>
+<body class="">
+<div class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Open menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a class="topbar-brand" href="index.html">FIN211 <span>Study Hub</span></a>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+</div>
+<div class="backdrop" id="backdrop"></div>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">F</span>
+      <span class="brand-text"><strong>FIN211</strong><small>Corporate Finance</small></span>
+    </a>
+    <div class="filter-box">
+      <input id="navFilter" type="search" placeholder="Filter topics…" autocomplete="off">
+    </div>
+    <nav class="nav-root">
+      <div class="nav-group" data-group><h3>Start here</h3><div class="nav">
+<a class="nav-link" href="formulas.html">Formulas</a>
+<a class="nav-link" href="definitions.html">Definitions</a>
+</div></div>
+<div class="nav-group" data-group><h3>Lectures</h3><div class="nav">
+<a class="nav-link" href="handout-1.html">Handout · Introduction</a>
+<a class="nav-link active" href="lecture-2-1.html">Lecture 2 · Part 1</a>
+<a class="nav-link" href="lecture-2-2.html">Lecture 2 · Part 2</a>
+<a class="nav-link" href="lecture-2-problems.html">Lecture 2 · Problems</a>
+<a class="nav-link" href="lecture-3.html">Lecture 3 · Ratio Analysis</a>
+<a class="nav-link" href="lecture-4.html">Lecture 4 · Cash Flow</a>
+<a class="nav-link" href="lecture-5-6.html">Lecture 5 & 6 · Stock Valuation</a>
+<a class="nav-link" href="lecture-7.html">Lecture 7 · Bonds & TVM</a>
+<a class="nav-link" href="lecture-8.html">Lecture 8 · Capital Budgeting</a>
+<a class="nav-link" href="lecture-9.html">Lecture 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Tutorials</h3><div class="nav">
+<a class="nav-link" href="tutorial-1.html">Tutorial 1</a>
+<a class="nav-link" href="tutorial-2.html">Tutorial 2</a>
+<a class="nav-link" href="tutorial-3.html">Tutorial 3</a>
+<a class="nav-link" href="tutorial-4.html">Tutorial 4</a>
+<a class="nav-link" href="tutorial-5.html">Tutorial 5</a>
+<a class="nav-link" href="tutorial-6.html">Tutorial 6</a>
+<a class="nav-link" href="tutorial-7.html">Tutorial 7 · Bonds</a>
+<a class="nav-link" href="tutorial-8.html">Tutorial 8 · Capital Budgeting</a>
+<a class="nav-link" href="tutorial-9.html">Tutorial 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Practice & Answers</h3><div class="nav">
+<a class="nav-link" href="question-1a-answers.html">Question 1A · Answers</a>
+<a class="nav-link" href="quiz-1b-answers.html">Quiz 1B · Answers</a>
+<a class="nav-link" href="revision-questions.html">Revision Questions</a>
+<a class="nav-link" href="formula-sheet.html">Formula Sheet</a>
+</div></div>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" id="themeBtnSide">
+        <span class="dot"></span> Theme
+      </button>
+      <p>Study materials compiled from ECU course files.</p>
+    </div>
+  </aside>
+  <main>
+    <div class="content-toolbar">
+  <nav class="crumbs"><a href="index.html">Hub</a><span>/</span><span>Lecture 2 · Part 1</span></nav>
+</div>
+    
+<article class="content">
+  <header class="page-head">
+    <h1>Lecture 2 · Part 1</h1>
+    <p class="page-meta">Source: Lecture 2-1.md · 941 words · ~5 min read</p>
+  </header>
+  <details class="toc" open><summary>On this page · 10 sections</summary><ul><li class="toc-l2"><a href="#balance-sheet-presentation">Balance Sheet presentation</a></li>
+<li class="toc-l2"><a href="#income-statement-presentation">Income Statement Presentation</a></li>
+<li class="toc-l3"><a href="#4-describe-how-the-managerial-finance-function-is-related-to-economics-and-accounting">[4] Describe how the managerial finance function is related to economics and accounting.</a></li>
+<li class="toc-l3"><a href="#5-identify-the-primary-activities-of-the-financial-manager">[5] Identify the primary activities of the financial manager.</a></li>
+<li class="toc-l3"><a href="#6-the-principle-agent-relationship-between-the-owners-and-managers-of-a-corporation">[6] The principle-agent relationship between the owners and managers of a corporation</a></li>
+<li class="toc-l3"><a href="#7-the-role-of-financial-markets">[7] The role of financial markets</a></li>
+<li class="toc-l3"><a href="#7-the-role-of-financial-markets_1">[7] The role of financial markets</a></li>
+<li class="toc-l3"><a href="#study-questions">Study questions</a></li>
+<li class="toc-l3"><a href="#study-questions_1">Study questions</a></li>
+<li class="toc-l3"><a href="#study-questions_2">Study questions</a></li></ul></details>
+  <p>Lecture 2 Part 1 </p>
+<p><strong>[4] Describe how the managerial finance function is related to economics and accounting.</strong> </p>
+<h2 id="balance-sheet-presentation"><strong>Balance Sheet presentation</strong></h2>
+<p><strong>Resources Investing</strong> </p>
+<p><strong>Sources of fund Financing</strong> </p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>[4] Describe how the managerial finance function is related to economics and accounting.</strong> </p>
+<ul>
+<li>
+<p>The goal of capital management is to provide sufficient liquidity in the short-term to carry out continuing operations through debt and equity. </p>
+</li>
+<li>
+<p>Relying on too much debt will increase the default risk </p>
+</li>
+<li>
+<p>Relying on too much equity will decrease the earning per share </p>
+</li>
+</ul>
+<p>3 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>[4] Describe how the managerial finance function is related to economics and accounting.</strong> </p>
+<h2 id="income-statement-presentation"><strong>Income Statement Presentation</strong></h2>
+<p>EPS = (Net Income − Preferred Dividends) / Weighted-Average Common Shares Outstanding All else equal, issuing additional common shares dilutes EPS when incremental earnings do not offset the increase in shares outstanding. </p>
+<p>4 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<h3 id="4-describe-how-the-managerial-finance-function-is-related-to-economics-and-accounting"><strong>[4] Describe how the managerial finance function is related to economics and accounting.</strong></h3>
+<h1 id="accounting-vs-finance"><strong>Accounting Vs. Finance</strong></h1>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><strong>Point of Comparison</strong></th>
+<th><strong>Accounting</strong></th>
+<th><strong>Finance</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Primary focus</strong></td>
+<td>Past &amp; Present</td>
+<td>Future oriented it uses financial reports to<br>make strategic decisions for future</td>
+</tr>
+<tr>
+<td><strong>Rules</strong></td>
+<td>IFRS, GAAP, and tax regulations<br>compliance</td>
+<td>Risk management and growth (Time value<br>of money) to optimize the financial<br>performance and company’s value</td>
+</tr>
+<tr>
+<td><strong>Basis</strong></td>
+<td>Accrual</td>
+<td>Cash</td>
+</tr>
+<tr>
+<td><strong>Skills</strong></td>
+<td>Sharp attention for details, strong<br>organizational skills, and knowledge of<br>specific accounting techniques and<br>regulations</td>
+<td>Problem-solving, critical thinking, strong<br>analytical skills, and the ability to<br>communicate complex problems</td>
+</tr>
+</tbody>
+</table></div>
+<p>5 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<h3 id="5-identify-the-primary-activities-of-the-financial-manager"><strong>[5] Identify the primary activities of the financial manager.</strong></h3>
+<!-- Start of picture text -->
+<p>Sources of Money Financial Management<br>Debt Short-term (plans)<br>• Loans • Current Assets<br>• Debt Securities • Current Liabilities<br>Equity Long-term (plans)<br>• Preferred stocks Long-term Assets<br>• Common stocks<br>Debt Securities<br>Equity<br><!-- End of picture text --></p>
+<p>6 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<h3 id="6-the-principle-agent-relationship-between-the-owners-and-managers-of-a-corporation"><strong>[6] The principle-agent relationship between the owners and managers of a corporation</strong></h3>
+<ul>
+<li>
+<p>A <strong>principal-agent relationship</strong> is an arrangement in which an agent acts on the behalf of a principal. For example, shareholders of a company (principals) elect management (agents) to act on their behalf. </p>
+</li>
+<li>
+<p><strong>Agency problems</strong> arise when managers place personal goals ahead of the goals of shareholders. </p>
+</li>
+<li>
+<p><strong>Agency costs</strong> arise from agency problems that are borne by shareholders and represent a loss of shareholder wealth. </p>
+</li>
+<li>
+<p><strong>Corporate governance</strong> refers to the rules, processes, and laws by which companies are operated, controlled, and regulated. </p>
+</li>
+</ul>
+<p>7 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<h3 id="7-the-role-of-financial-markets"><strong>[7] The role of financial markets</strong></h3>
+<ul>
+<li><strong>Financial Markets</strong> term refers to any marketplace where the trading of securities occurs including the stock market, bond market, forex market, and derivatives market, among others. </li>
+</ul>
+<p>8 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<h3 id="7-the-role-of-financial-markets_1"><strong>[7] The role of financial markets</strong></h3>
+<p>Obtain Financing Money Demand </p>
+<h4 id="financial-marketplace"><strong>Financial Marketplace</strong></h4>
+<ul>
+<li>
+<p>Borrower </p>
+</li>
+<li>
+<p>➢ <strong>Financial Markets</strong> ➢ Financial Institutions • Commercial Banks </p>
+</li>
+<li>
+<p>• Finance Companies </p>
+</li>
+<li>
+<p>• Insurance Companies </p>
+</li>
+<li>
+<p>Investment Banks </p>
+</li>
+<li>
+<p>➢ <strong>Investment companies</strong> Securities Markets </p>
+</li>
+<li>
+<p>Debt Markets </p>
+</li>
+</ul>
+<!-- Start of picture text -->
+<p>Repaid<br>Money Supply<br><!-- End of picture text --></p>
+<ul>
+<li>Stock Markets </li>
+</ul>
+<p>Investor Exchanges cash for financial instruments </p>
+<p>9 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<ul>
+<li>
+<p>Finance: Finance is defined as the management of money by individuals, corporates, and governments. </p>
+</li>
+<li>
+<p>Corporate Finance: Corporate finance is the area of finance that deals with the capital structure, which includes debt and equity, and it focuses on maximizing shareholders’ wealth through short-term and long-term financing plans. </p>
+</li>
+<li>
+<p>Corporate Goal: Maximize shareholder wealth, subject to sustainable profitability, risk, legal, and stakeholder constraints. </p>
+</li>
+</ul>
+<h1 id="important-keywords"><strong>Important Keywords</strong></h1>
+<ul>
+<li>
+<p>Capital Management: The management of sources of fund (debt &amp; equity) to provide sufficient liquidity for short-term and operations. </p>
+</li>
+<li>
+<p>Investment: Investment is the purchase of assets (stocks, bonds, real estate, other financial instruments) to achieve returns such as dividends, interest, and other capital gains. </p>
+</li>
+<li>
+<p>Capital Budgeting: The decision-making process used to analyze the potential investments in fixed assets. </p>
+</li>
+<li>
+<p>Budgeting: Budgeting the process of creating  a plan to manage money by estimating future income or expenses over a specific period (Monthly, Quarterly, Semi-annually- annually). </p>
+</li>
+<li>
+<p>Financial Markets:  Financial Markets term refers to any marketplace where the trading of securities occurs including the stock market, bond market, forex market, and derivatives market, among others. </p>
+</li>
+<li>
+<p>Financial Services: Financial services deal with the design and delivery of advice and financial products to individuals, businesses, and governments. </p>
+</li>
+</ul>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<h3 id="study-questions"><strong>Study questions</strong></h3>
+<p>List three forms of business. </p>
+<p>Explain three types of decisions that a financial manager faces. </p>
+<p>Who really owns the organizations, and how does that impact the goal of the firm? </p>
+<p>List the five principles of finance and briefly discuss how should investors decide where to invest  their money. Explain how individuals and firms use financial intermediaries to raise money in the financial markets. What are examples of investment companies? </p>
+<p>11 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<h3 id="study-questions_1"><strong>Study questions</strong></h3>
+<ul>
+<li>
+<p>If a company has $1,000,000 in net income, pays $100,000 in preferred dividends, and has an average </p>
+</li>
+<li>
+<p>of 450,000 outstanding common shares. </p>
+<ul>
+<li>➢ Calculate the EPS </li>
+</ul>
+</li>
+<li>
+<p>EPS = net income-preferred dividends/no. of outstanding common shares </p>
+<pre><code> - = 1,000,000-100,000/450,000
+
+ - =$2.0 per share
+</code></pre>
+</li>
+</ul>
+<p>12 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<h3 id="study-questions_2"><strong>Study questions</strong></h3>
+<ul>
+<li>
+<p><strong>Net Income</strong> : The bakery's net profit for the year was ₹20,000. </p>
+</li>
+<li>
+<p><strong>Preferred Dividends</strong> : They must pay ₹2,000 to preferred shareholders first. </p>
+</li>
+<li>
+<p><strong>Outstanding Shares</strong> : The bakery has 10,000 shares of common stock. ➢ Calculate the EPS </p>
+</li>
+<li>
+<p>EPS = net income/no. of outstanding common shares </p>
+<ul>
+<li>
+<p>= ₹20,000-2,000 /10,000 </p>
+</li>
+<li>
+<p>= ₹ 2.0 per share </p>
+</li>
+</ul>
+</li>
+</ul>
+<p>13 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+  <nav class="pager"><a class="pager-prev" href="handout-1.html"><small>Previous</small>Handout · Introduction</a><a class="pager-next" href="lecture-2-2.html"><small>Next</small>Lecture 2 · Part 2</a></nav>
+</article>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

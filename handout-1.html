@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handout · Introduction · FIN211 Study Hub</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📘</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+
+<script>
+(function(){try{var t=localStorage.getItem('theme');
+if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
+</head>
+<body class="">
+<div class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Open menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a class="topbar-brand" href="index.html">FIN211 <span>Study Hub</span></a>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+</div>
+<div class="backdrop" id="backdrop"></div>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">F</span>
+      <span class="brand-text"><strong>FIN211</strong><small>Corporate Finance</small></span>
+    </a>
+    <div class="filter-box">
+      <input id="navFilter" type="search" placeholder="Filter topics…" autocomplete="off">
+    </div>
+    <nav class="nav-root">
+      <div class="nav-group" data-group><h3>Start here</h3><div class="nav">
+<a class="nav-link" href="formulas.html">Formulas</a>
+<a class="nav-link" href="definitions.html">Definitions</a>
+</div></div>
+<div class="nav-group" data-group><h3>Lectures</h3><div class="nav">
+<a class="nav-link active" href="handout-1.html">Handout · Introduction</a>
+<a class="nav-link" href="lecture-2-1.html">Lecture 2 · Part 1</a>
+<a class="nav-link" href="lecture-2-2.html">Lecture 2 · Part 2</a>
+<a class="nav-link" href="lecture-2-problems.html">Lecture 2 · Problems</a>
+<a class="nav-link" href="lecture-3.html">Lecture 3 · Ratio Analysis</a>
+<a class="nav-link" href="lecture-4.html">Lecture 4 · Cash Flow</a>
+<a class="nav-link" href="lecture-5-6.html">Lecture 5 & 6 · Stock Valuation</a>
+<a class="nav-link" href="lecture-7.html">Lecture 7 · Bonds & TVM</a>
+<a class="nav-link" href="lecture-8.html">Lecture 8 · Capital Budgeting</a>
+<a class="nav-link" href="lecture-9.html">Lecture 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Tutorials</h3><div class="nav">
+<a class="nav-link" href="tutorial-1.html">Tutorial 1</a>
+<a class="nav-link" href="tutorial-2.html">Tutorial 2</a>
+<a class="nav-link" href="tutorial-3.html">Tutorial 3</a>
+<a class="nav-link" href="tutorial-4.html">Tutorial 4</a>
+<a class="nav-link" href="tutorial-5.html">Tutorial 5</a>
+<a class="nav-link" href="tutorial-6.html">Tutorial 6</a>
+<a class="nav-link" href="tutorial-7.html">Tutorial 7 · Bonds</a>
+<a class="nav-link" href="tutorial-8.html">Tutorial 8 · Capital Budgeting</a>
+<a class="nav-link" href="tutorial-9.html">Tutorial 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Practice & Answers</h3><div class="nav">
+<a class="nav-link" href="question-1a-answers.html">Question 1A · Answers</a>
+<a class="nav-link" href="quiz-1b-answers.html">Quiz 1B · Answers</a>
+<a class="nav-link" href="revision-questions.html">Revision Questions</a>
+<a class="nav-link" href="formula-sheet.html">Formula Sheet</a>
+</div></div>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" id="themeBtnSide">
+        <span class="dot"></span> Theme
+      </button>
+      <p>Study materials compiled from ECU course files.</p>
+    </div>
+  </aside>
+  <main>
+    <div class="content-toolbar">
+  <nav class="crumbs"><a href="index.html">Hub</a><span>/</span><span>Handout · Introduction</span></nav>
+</div>
+    
+<article class="content">
+  <header class="page-head">
+    <h1>Handout · Introduction</h1>
+    <p class="page-meta">Source: Corporate Finance-Handouts 1.md · 1,970 words · ~10 min read</p>
+  </header>
+  <details class="toc"><summary>On this page · 30 sections</summary><ul><li class="toc-l2"><a href="#contents">Contents</a></li>
+<li class="toc-l3"><a href="#faculty-of-economics-and-international-trade">Faculty of Economics and International Trade</a></li>
+<li class="toc-l3"><a href="#lecture-1-2-introduction">Lecture 1 &amp; 2 - Introduction</a></li>
+<li class="toc-l3"><a href="#handouts">Handouts</a></li>
+<li class="toc-l3"><a href="#11what-is-finance">1.1What is Finance?</a></li>
+<li class="toc-l3"><a href="#12distinguish-between-corporate-finance-and-managerial-finance">1.2Distinguish between corporate finance and managerial finance?</a></li>
+<li class="toc-l3"><a href="#13what-are-the-responsibilities-of-the-treasurer-finance-manager">1.3What are the responsibilities of the treasurer (Finance Manager)?</a></li>
+<li class="toc-l3"><a href="#faculty-of-economics-and-international-trade_1">Faculty of Economics and International Trade</a></li>
+<li class="toc-l3"><a href="#18compare-between-different-business-forms">1.8Compare between different business forms</a></li>
+<li class="toc-l3"><a href="#19what-are-the-resources-of-business">1.9What are the resources of business?</a></li>
+<li class="toc-l3"><a href="#110-what-are-the-sources-of-funds-capital-structure">1.10 What are the sources of funds? (Capital Structure)</a></li>
+<li class="toc-l3"><a href="#111-the-resources-and-the-sources-of-fund-are-expressed-in-the-following-balance-sheet">1.11 The resources and the sources of fund are expressed in the following balance sheet.</a></li>
+<li class="toc-l3"><a href="#112-corporate-finance-is-an-area-of-finance-that-involves">1.12 Corporate finance is an area of finance that involves</a></li>
+<li class="toc-l3"><a href="#capital-financing">➢ Capital financing</a></li>
+<li class="toc-l3"><a href="#faculty-of-economics-and-international-trade_2">Faculty of Economics and International Trade</a></li>
+<li class="toc-l3"><a href="#113-what-is-the-main-goal-of-capital-management">1.13 What is the main goal of capital management?</a></li>
+<li class="toc-l3"><a href="#114-what-is-the-main-goal-of-financial-management">1.14 What is the main goal of financial management?</a></li>
+<li class="toc-l3"><a href="#116-describe-the-financial-marketplace">1.16 Describe the financial marketplace</a></li>
+<li class="toc-l3"><a href="#faculty-of-economics-and-international-trade_3">Faculty of Economics and International Trade</a></li>
+<li class="toc-l3"><a href="#lecture-34-financial-statement-analysis">Lecture 3&amp;4 - Financial Statement Analysis</a></li>
+<li class="toc-l3"><a href="#handouts_1">Handouts</a></li>
+<li class="toc-l3"><a href="#222-horizontal-analysis">2.2.2 Horizontal Analysis</a></li>
+<li class="toc-l3"><a href="#faculty-of-economics-and-international-trade_4">Faculty of Economics and International Trade</a></li>
+<li class="toc-l3"><a href="#lecture-5-achieving-the-firms-goal">Lecture 5- Achieving the firm’s goal</a></li>
+<li class="toc-l3"><a href="#handouts_2">Handouts</a></li>
+<li class="toc-l3"><a href="#analyzing-firms-cashflow">Analyzing Firm’s Cashflow</a></li>
+<li class="toc-l2"><a href="#ocf-net-income-after-tax-depreciation">OCF = Net Income After Tax + Depreciation</a></li>
+<li class="toc-l2"><a href="#ocf-ebit1-t-depreciation">OCF = EBIT*(1-T) + Depreciation</a></li>
+<li class="toc-l3"><a href="#important-cash-flow-ratios">➢ Important Cash Flow Ratios</a></li>
+<li class="toc-l3"><a href="#35-how-to-enhance-the-firms-cash-flow">3.5 How to enhance the firm’s cash flow?</a></li></ul></details>
+  <h1 id="corporate-finance"><strong>Corporate Finance</strong></h1>
+<p><strong>FIN211</strong> </p>
+<p><strong>Dr. Abdelrahman Omar</strong> </p>
+<h2 id="contents">Contents</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><strong>Lecture</strong></th>
+<th><strong>1 &amp; 2 - Introduction</strong>...................................................................................................... 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1.1</strong></td>
+<td><strong>What is Finance?</strong>......................................................................................................... 3</td>
+</tr>
+<tr>
+<td><strong>1.2</strong></td>
+<td><strong>Distinguish between corporate finance and managerial finance?</strong>............................ 3</td>
+</tr>
+<tr>
+<td><strong>1.3</strong></td>
+<td><strong>What are the responsibilities of the treasurer (Finance Manager)?</strong>........................ 3</td>
+</tr>
+<tr>
+<td><strong>1.4</strong></td>
+<td><strong>What are the responsibilities of the controller (Accountant)?</strong>.................................. 3</td>
+</tr>
+<tr>
+<td><strong>1.5</strong></td>
+<td><strong>What are the principles of Finance?</strong>.......................................................................... 3</td>
+</tr>
+<tr>
+<td><strong>1.6</strong></td>
+<td><strong>List the main differences between Accounting and Finance</strong>..................................... 4</td>
+</tr>
+<tr>
+<td><strong>1.7</strong></td>
+<td><strong>What are the different types of businesses (according to their ownership)</strong>............. 4</td>
+</tr>
+<tr>
+<td><strong>1.8</strong></td>
+<td><strong>Compare between different business forms</strong>............................................................... 5</td>
+</tr>
+<tr>
+<td><strong>1.9</strong></td>
+<td><strong>What are the resources of business?</strong>.......................................................................... 5</td>
+</tr>
+<tr>
+<td><strong>1.10</strong></td>
+<td><strong>What are the sources of funds? (Capital Structure)</strong>................................................. 6</td>
+</tr>
+<tr>
+<td><strong>1.11</strong><br><strong>sheet.</strong></td>
+<td><strong>The resources and the sources of fund are expressed in the following balance</strong><br>6</td>
+</tr>
+<tr>
+<td><strong>1.12</strong></td>
+<td><strong>Corporate finance is an area of finance that involves</strong>............................................... 6</td>
+</tr>
+<tr>
+<td><strong>1.13</strong></td>
+<td><strong>What is the main goal of capital management?</strong>......................................................... 7</td>
+</tr>
+<tr>
+<td><strong>1.14</strong></td>
+<td><strong>What is the main goal of financial management?</strong>..................................................... 7</td>
+</tr>
+<tr>
+<td><strong>1.15</strong></td>
+<td><strong>Earnings Per Share (EPS)</strong>........................................................................................... 7</td>
+</tr>
+<tr>
+<td><strong>1.16</strong></td>
+<td><strong>Describe the financial marketplace</strong>............................................................................ 7</td>
+</tr>
+<tr>
+<td><strong>Lecture</strong></td>
+<td><strong>3&amp;4 - Financial Statement Analysis</strong>............................................................................. 8</td>
+</tr>
+<tr>
+<td><strong>2.1 W</strong></td>
+<td><strong>hat is the main purpose of financial statement analysis?</strong>............................................ 8</td>
+</tr>
+<tr>
+<td><strong>2.2 Li</strong></td>
+<td><strong>st the main types of financial statement analysis?</strong>....................................................... 8</td>
+</tr>
+<tr>
+<td><strong>2.2.</strong></td>
+<td><strong>1 Vertical analysis</strong>.......................................................................................................... 8</td>
+</tr>
+<tr>
+<td><strong>2.2.</strong></td>
+<td><strong>2 Horizontal Analysis</strong>.................................................................................................... 8</td>
+</tr>
+<tr>
+<td><strong>2.2.</strong></td>
+<td><strong>3 Ratio Analysis</strong>............................................................................................................. 9</td>
+</tr>
+<tr>
+<td><strong>Lecture</strong></td>
+<td><strong>5- Achieving the firm’s goal</strong>........................................................................................ 11</td>
+</tr>
+<tr>
+<td><strong>3.1 W</strong></td>
+<td><strong>hat are the two types of operating cash flow?</strong>............................................................ 11</td>
+</tr>
+<tr>
+<td><strong>3.2 Ne</strong></td>
+<td><strong>t Fixed Asset Investment (NFAI)</strong>................................................................................ 12</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="faculty-of-economics-and-international-trade">Faculty of Economics and International Trade</h3>
+<p><strong>3.3 Net Current Assets Investment (NCAI)</strong> ......................................................................... 12 <strong>3.4 How to analyze firm’s cash flow?</strong> ................................................................................... 12 <strong>3.5 How to enhance the firm’s cash flow?</strong> ............................................................................ 13 </p>
+<h3 id="lecture-1-2-introduction"><strong>Lecture 1 &amp; 2 - Introduction</strong></h3>
+<h3 id="handouts"><strong>Handouts</strong></h3>
+<h3 id="11what-is-finance"><strong>1.1What is Finance?</strong></h3>
+<p>Finance is the art of managing money by individuals, corporates, and governments. In this course, we will focus on <strong><em><u>corporate finance decisions</u></em></strong> such as investing, borrowing, and budgeting. </p>
+<h3 id="12distinguish-between-corporate-finance-and-managerial-finance"><strong>1.2Distinguish between corporate finance and managerial finance?</strong></h3>
+<p><strong>Corporate finance</strong> is the area of finance that deals with the capital structure, which includes debt and equity, and it focuses on maximizing shareholders’ wealth through short-term and long-term financing plans. </p>
+<p><strong>Managerial Finance</strong> is concerned with the duties of the financial manager working in a business. </p>
+<h3 id="13what-are-the-responsibilities-of-the-treasurer-finance-manager"><strong>1.3What are the responsibilities of the treasurer (Finance Manager)?</strong></h3>
+<ul>
+<li>
+<p>Cash Management </p>
+</li>
+<li>
+<p>Credit Management </p>
+</li>
+<li>
+<p>Capital Expenditures </p>
+</li>
+<li>
+<p>Acquisition of Capital </p>
+</li>
+<li>
+<p>Financial Planning </p>
+</li>
+<li>
+<p><strong>1.4What are the responsibilities of the controller (Accountant)?</strong> </p>
+</li>
+<li>
+<p>Tax reports </p>
+</li>
+<li>
+<p>Financial Consultancy </p>
+</li>
+<li>
+<p>Cost Accounting </p>
+</li>
+<li>
+<p>Data Processing </p>
+</li>
+<li>
+<p><strong>1.5 What are the principles of Finance?</strong> </p>
+</li>
+</ul>
+<p>Page 3 of 13 </p>
+<p>Faculty of Economics and International Trade </p>
+<ul>
+<li>
+<p>Time value of money </p>
+</li>
+<li>
+<p>Risk trade off </p>
+</li>
+<li>
+<p>Cashflow is the source of value </p>
+</li>
+<li>
+<p>Market prices reflect information </p>
+</li>
+<li>
+<p>Individuals respond to incentives </p>
+</li>
+<li>
+<p><strong>1.6List the main differences between Accounting and Finance</strong> </p>
+</li>
+<li>
+<p><strong>1.7What are the different types of businesses (according to their ownership)</strong> </p>
+</li>
+<li>
+<p>A sole proprietorship has one owner. The owner is <u>personally liable for the</u> firm’s debt. It means the owner is liable to pay for business liability using his personal wealth (properties); and, if it is not enough to cover all debts, the owner may face imprisonment (Unlimited Liability). The owner manages the firm, and upon the owner's death, the business dissolves. This business has limited access to capital (funds), and the taxes are personal taxes. </p>
+</li>
+<li>
+<p>The partnership has two or more owners. The partners are personally liable for the firm’s debt. It means the partners are liable to pay for business liability using their personal wealth (properties); and, if they do not have enough money to cover all debts, the partners may face imprisonment (Unlimited Liability). The partners manage the firm, and upon a partner’s death, the </p>
+</li>
+</ul>
+<p>Page 4 of 13 </p>
+<h3 id="faculty-of-economics-and-international-trade_1">Faculty of Economics and International Trade</h3>
+<p>business dissolves. This business has limited access to capital (funds), and the taxes are personal taxes. </p>
+<ul>
+<li>The corporation has unlimited owners (Stockholders). The ownership is divided into shares, usually common shares and preferred shares. The shareholders are not <u>personally liable</u> for the firm’s debt. It means the shareholders are not liable to pay for business liability using their personal wealth (properties); and, if the business is dissolved, the shareholders only lose their shares (limited Liability). The shareholders don’t manage the firm; they have voting rights. The Board of directors is responsible for managing the corporation. This business has unlimited access to capital (funds), and the taxes are double taxes (Net Income &amp; Dividends). </li>
+</ul>
+<h3 id="18compare-between-different-business-forms"><strong>1.8Compare between different business forms</strong></h3>
+<h3 id="19what-are-the-resources-of-business"><strong>1.9What are the resources of business?</strong></h3>
+<p>The resources of the business are classified into current assets and non-current assets. The current assets are liquid assets that can be converted to cash in less than one year, such as cash, accounts receivable, supplies, and inventory. The non-current assets are fixed assets that are owned and controlled by the business and expected to generate future economic benefits, such as land, buildings, machines, and equipment. </p>
+<p>Page 5 of 13 </p>
+<p>Faculty of Economics and International Trade </p>
+<h3 id="110-what-are-the-sources-of-funds-capital-structure"><strong>1.10 What are the sources of funds? (Capital Structure)</strong></h3>
+<p>The sources of funds are debt (liabilities) and equity. The liabilities are classified into current liabilities and non-current liabilities. The current liabilities are obligations that are expected to be paid in less than one year, such as accounts payable, notes payable, salaries payable, interest payable, and unearned revenues. The non-current liabilities are expected to be settled for more than a year, such as loans and long-term bonds. The other type of funds is shareholders’ equity. The shareholders’ equity is divided into preferred shares and common shares. </p>
+<h3 id="111-the-resources-and-the-sources-of-fund-are-expressed-in-the-following-balance-sheet"><strong>1.11 The resources and the sources of fund are expressed in the following balance sheet.</strong></h3>
+<!-- Start of picture text -->
+<p>Resources<br>Sources of funds<br><!-- End of picture text --></p>
+<p><strong>Capital structure is the mixture of debt and equity as presented in this balance sheet</strong> </p>
+<h3 id="112-corporate-finance-is-an-area-of-finance-that-involves"><strong>1.12 Corporate finance is an area of finance that involves</strong></h3>
+<p>➢ <strong>Capital budgeting</strong> (new project or investment) </p>
+<p>Capital budgeting is the process of deciding long-term investments, such as purchasing new equipment, building, facilities, or launching new project. </p>
+<h3 id="capital-financing">➢ <strong>Capital financing</strong></h3>
+<ul>
+<li>
+<p>Funding projects/investments/operations </p>
+</li>
+<li>
+<p>Working capital management </p>
+</li>
+</ul>
+<p>Page 6 of 13 </p>
+<h3 id="faculty-of-economics-and-international-trade_2">Faculty of Economics and International Trade</h3>
+<h3 id="113-what-is-the-main-goal-of-capital-management"><strong>1.13 What is the main goal of capital management?</strong></h3>
+<p>The goal of capital management is to provide sufficient liquidity in short-term to carry out continuing operations through debt and equity. </p>
+<h3 id="114-what-is-the-main-goal-of-financial-management"><strong>1.14 What is the main goal of financial management?</strong></h3>
+<p>The goal of financial management is to achieve the corporate goal (maximizing shareholders wealth) through the effective allocation of business resources. </p>
+<ul>
+<li>
+<p><strong>Financial Management</strong> </p>
+</li>
+<li>
+<p>➢ Short-term </p>
+<ul>
+<li>Current Assets should be financed by current Liabilities </li>
+</ul>
+</li>
+<li>
+<p>➢ Long-term </p>
+<ul>
+<li>Long-term Assets should be financed by long-term debt and equity (preferred and common stocks) </li>
+</ul>
+</li>
+<li>
+<p><strong>1.15 Earnings Per Share (EPS)</strong> </p>
+</li>
+<li>
+<p><em>1.15.1EPS = net income after tax -preferred dividends/no. of outstanding common shares</em> </p>
+</li>
+</ul>
+<h3 id="116-describe-the-financial-marketplace"><strong>1.16 Describe the financial marketplace</strong></h3>
+<ul>
+<li>
+<p>Financial Markets term refers to any marketplace where the trading of securities occurs including the stock market, bond market, forex market, and derivatives market, among others. </p>
+</li>
+<li>
+<p>The investors <strong>supply</strong> money, and borrowers obtain money through the investment bankers and financial institutions. The borrowers repay the money with yield, the financial institutions receive commissions, and investors receive the money plus the return. </p>
+</li>
+</ul>
+<p>Page 7 of 13 </p>
+<h3 id="faculty-of-economics-and-international-trade_3">Faculty of Economics and International Trade</h3>
+<h3 id="lecture-34-financial-statement-analysis"><strong>Lecture 3&amp;4 - Financial Statement Analysis</strong></h3>
+<h3 id="handouts_1"><strong>Handouts</strong></h3>
+<ul>
+<li>
+<p><strong>2.1 What is the main purpose of financial statement analysis?</strong> </p>
+</li>
+<li>
+<p>➢ Financial statement analysis is the process of analyzing the company’s <code>o</code> Financial Performance </p>
+<ul>
+<li>Assessing the firm the same way the outside investor would assess it </li>
+</ul>
+</li>
+<li>
+<p><strong>2.2 List the main types of financial statement analysis?</strong> </p>
+</li>
+<li>
+<p>➢ Vertical Analysis (Common size-Cross Sectional) </p>
+</li>
+<li>
+<p>➢ Horizontal Analysis (Trend analysis-Time Series) </p>
+</li>
+<li>
+<p>➢ Ratio Analysis </p>
+<ul>
+<li>
+<p>Liquidity </p>
+</li>
+<li>
+<p>Solvency </p>
+</li>
+<li>
+<p>Profitability </p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>2.2.1 Vertical analysis</strong> </p>
+</li>
+</ul>
+<p>It’s a type of analysis that expresses each line item as a percentage of total, total revenues for income statement and total assets for the balance sheet. </p>
+<ul>
+<li>➢ Evaluates company’s internal structure </li>
+</ul>
+<p>➢ Compares company’s performance to competitors or benchmarks 𝐶𝑜𝑚𝑝𝑎𝑟𝑖𝑠𝑜𝑛 𝐴𝑚𝑜𝑢𝑛𝑡 Common Size Percentage = X 100 𝐵𝑎𝑠𝑒 𝐴𝑚𝑜𝑢𝑛𝑡 </p>
+<h3 id="222-horizontal-analysis"><strong>2.2.2 Horizontal Analysis</strong></h3>
+<p>This type of analysis compares the changes in a specific line item from one year to another. </p>
+<!-- Start of picture text -->
+<p>𝑁𝑒𝑤−𝑂𝑙𝑑<br>Percent Change =   X 100<br>𝑂𝑙𝑑<br><!-- End of picture text --></p>
+<p>Page 8 of 13 </p>
+<p>Faculty of Economics and International Trade </p>
+<ul>
+<li>
+<p><strong>2.2.3 Ratio Analysis</strong> </p>
+</li>
+<li>
+<p>➢ <strong>Liquidity Ratios:</strong> measure the company’s ability to repay its short-term debt </p>
+</li>
+<li>
+<p>➢ <strong>Solvency Ratios:</strong> measure the ability of the company to repay its long-term debt or to survive over long-term debt. </p>
+</li>
+</ul>
+<p>Page 9 of 13 </p>
+<p>Faculty of Economics and International Trade </p>
+<ul>
+<li>➢ <strong>Profitability Ratios:</strong> measures the ability of the company to generate income </li>
+</ul>
+<p>Page 10 of 13 </p>
+<h3 id="faculty-of-economics-and-international-trade_4">Faculty of Economics and International Trade</h3>
+<h3 id="lecture-5-achieving-the-firms-goal"><strong>Lecture 5- Achieving the firm’s goal</strong></h3>
+<h3 id="handouts_2"><strong>Handouts</strong></h3>
+<h3 id="analyzing-firms-cashflow"><strong>Analyzing Firm’s Cashflow</strong></h3>
+<ul>
+<li>
+<p>The firm’s cash flow is expressed in the indirect cashflow statement. The indirect cashflow statement indicates the changes in the cash and marketable securities balance during the accounting period. It also determines the cash cycle inside the business. </p>
+</li>
+<li>
+<p>The cash flow is the source of value, and the income statement is prepared based on the accrual basis of accounting, which means the net income is not a measure of cash. </p>
+</li>
+<li>
+<p>The cash flow statement includes the decisions of the management and board of directors to increase the shareholders’ wealth. </p>
+<ul>
+<li>
+<p>➢ Operating cash flow (Working capital decisions)-Increasing profit </p>
+</li>
+<li>
+<p>➢ Investing cash flow (Purchases and sales of fixed assets) </p>
+</li>
+<li>
+<p>➢ Financing cash flow (Repayment of debt- obtaining debt securities or longterm loans-issuance of stocks- purchase of the company stocks- payment of dividends) </p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>3.1 What are the two types of operating cash flow?</strong> </p>
+</li>
+</ul>
+<p>Operating cash flow is the amount of cash a company generates from its core operations. </p>
+<ul>
+<li>
+<p>➢ Levered OCF </p>
+</li>
+<li>
+<p>➢ Levered OCF takes into consideration interest payments and debt servicing. </p>
+</li>
+</ul>
+<h2 id="ocf-net-income-after-tax-depreciation">OCF = Net Income After Tax + Depreciation</h2>
+<ul>
+<li>
+<p>➢ Unlevered OCF </p>
+</li>
+<li>
+<p>➢ Unlevered OCF takes into consideration cash available to all capital providers before both debt and equity </p>
+</li>
+</ul>
+<h2 id="ocf-ebit1-t-depreciation">OCF = EBIT*(1-T) + Depreciation</h2>
+<p>Page 11 of 13 </p>
+<p>Faculty of Economics and International Trade </p>
+<ul>
+<li><strong>3.2 Net Fixed Asset Investment (NFAI)</strong> </li>
+</ul>
+<p>The net fixed asset investment measures how much money invested in net fixed assets after considering the depreciation </p>
+<p>NFAI = Change in net fixed assets+ Depreciation </p>
+<p><strong><em>The change in net fixed assets = New net fixed assets – old net fixed assets</em> 3.3 Net Current Assets Investment (NCAI)</strong> </p>
+<p>The net current asset investment measures the amount invested in current assets during the year. </p>
+<p>NCA I 𝐶ℎ𝑎𝑛𝑔𝑒 𝑖𝑛 𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐴𝑠𝑒𝑒𝑡𝑠 −𝐶ℎ𝑎𝑛𝑔𝑒 𝑖𝑛 𝐴𝑐𝑐𝑜𝑢𝑛𝑡𝑠 𝑃𝑎𝑦𝑎𝑏𝑙𝑒 &amp; 𝐴𝑐𝑐𝑟𝑢𝑎𝑙𝑠 </p>
+<p><strong>3.4 How to analyze firm’s cash flow?</strong> </p>
+<p>The cash flow is the source of value, so it is important to calculate how much cash is left for the firm’s equity holders (Free Cash Flow to the Firm). </p>
+<ul>
+<li>
+<p>➢ <strong>FCF = OCF-NFAI-NCAI</strong> </p>
+</li>
+<li>
+<p>It measures how much cash generated by the firm after considering important investment decisions to maintain future growth. </p>
+</li>
+<li>
+<p>➢ <strong>FCFF=</strong> <strong><em>NetIncome+Depreciation+Interest×(1-TaxRate)-Fixed Asset Investment-Change in Net Working Capital</em></strong> </p>
+</li>
+<li>
+<p>➢ Positive FCFF indicates strong financial position in which the company can cover its obligations and generates value to investors through dividends. </p>
+</li>
+<li>
+<p>➢ Potential growth </p>
+</li>
+<li>
+<p>➢ It is a crucial input for discounted cash flow (DCF) valuation models helping the investors to calculate the intrinsic value of the business. </p>
+</li>
+</ul>
+<p>Page 12 of 13 </p>
+<p>Faculty of Economics and International Trade </p>
+<h3 id="important-cash-flow-ratios">➢ <strong>Important Cash Flow Ratios</strong></h3>
+<h3 id="35-how-to-enhance-the-firms-cash-flow"><strong>3.5 How to enhance the firm’s cash flow?</strong></h3>
+<p>You can enhance the firm's cash flow through cash planning (cash budgeting). </p>
+<p>The cash budget includes all expected cash inflows minus all expected cash out flows and it is represented in the following format. </p>
+<p>Page 13 of 13 </p>
+  <nav class="pager"><a class="pager-prev" href="definitions.html"><small>Previous</small>Definitions</a><a class="pager-next" href="lecture-2-1.html"><small>Next</small>Lecture 2 · Part 1</a></nav>
+</article>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

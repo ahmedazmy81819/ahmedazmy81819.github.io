@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecture 4 · Cash Flow · FIN211 Study Hub</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📘</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+
+<script>
+(function(){try{var t=localStorage.getItem('theme');
+if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
+</head>
+<body class="">
+<div class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Open menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a class="topbar-brand" href="index.html">FIN211 <span>Study Hub</span></a>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+</div>
+<div class="backdrop" id="backdrop"></div>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">F</span>
+      <span class="brand-text"><strong>FIN211</strong><small>Corporate Finance</small></span>
+    </a>
+    <div class="filter-box">
+      <input id="navFilter" type="search" placeholder="Filter topics…" autocomplete="off">
+    </div>
+    <nav class="nav-root">
+      <div class="nav-group" data-group><h3>Start here</h3><div class="nav">
+<a class="nav-link" href="formulas.html">Formulas</a>
+<a class="nav-link" href="definitions.html">Definitions</a>
+</div></div>
+<div class="nav-group" data-group><h3>Lectures</h3><div class="nav">
+<a class="nav-link" href="handout-1.html">Handout · Introduction</a>
+<a class="nav-link" href="lecture-2-1.html">Lecture 2 · Part 1</a>
+<a class="nav-link" href="lecture-2-2.html">Lecture 2 · Part 2</a>
+<a class="nav-link" href="lecture-2-problems.html">Lecture 2 · Problems</a>
+<a class="nav-link" href="lecture-3.html">Lecture 3 · Ratio Analysis</a>
+<a class="nav-link active" href="lecture-4.html">Lecture 4 · Cash Flow</a>
+<a class="nav-link" href="lecture-5-6.html">Lecture 5 & 6 · Stock Valuation</a>
+<a class="nav-link" href="lecture-7.html">Lecture 7 · Bonds & TVM</a>
+<a class="nav-link" href="lecture-8.html">Lecture 8 · Capital Budgeting</a>
+<a class="nav-link" href="lecture-9.html">Lecture 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Tutorials</h3><div class="nav">
+<a class="nav-link" href="tutorial-1.html">Tutorial 1</a>
+<a class="nav-link" href="tutorial-2.html">Tutorial 2</a>
+<a class="nav-link" href="tutorial-3.html">Tutorial 3</a>
+<a class="nav-link" href="tutorial-4.html">Tutorial 4</a>
+<a class="nav-link" href="tutorial-5.html">Tutorial 5</a>
+<a class="nav-link" href="tutorial-6.html">Tutorial 6</a>
+<a class="nav-link" href="tutorial-7.html">Tutorial 7 · Bonds</a>
+<a class="nav-link" href="tutorial-8.html">Tutorial 8 · Capital Budgeting</a>
+<a class="nav-link" href="tutorial-9.html">Tutorial 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Practice & Answers</h3><div class="nav">
+<a class="nav-link" href="question-1a-answers.html">Question 1A · Answers</a>
+<a class="nav-link" href="quiz-1b-answers.html">Quiz 1B · Answers</a>
+<a class="nav-link" href="revision-questions.html">Revision Questions</a>
+<a class="nav-link" href="formula-sheet.html">Formula Sheet</a>
+</div></div>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" id="themeBtnSide">
+        <span class="dot"></span> Theme
+      </button>
+      <p>Study materials compiled from ECU course files.</p>
+    </div>
+  </aside>
+  <main>
+    <div class="content-toolbar">
+  <nav class="crumbs"><a href="index.html">Hub</a><span>/</span><span>Lecture 4 · Cash Flow</span></nav>
+</div>
+    
+<article class="content">
+  <header class="page-head">
+    <h1>Lecture 4 · Cash Flow</h1>
+    <p class="page-meta">Source: Lecture 4.md · 3,427 words · ~17 min read</p>
+  </header>
+  
+  <p>Lecture 4 </p>
+<p><strong>From Financial Statement Analysis to Cash Flow &amp; Firm Value</strong> </p>
+<p>The bridge students should remember: PROFIT → CASH → VALUE </p>
+<p><em>“Financial statements show performance. Cash flow tests whether that performance becomes cash.”</em> </p>
+<p>1 </p>
+<p>ECU | Corporate Finance FIN211 | Dr. Abdelrahman Omar </p>
+<h6 id="start-with-the-profit-trap"><strong>Start With the Profit Trap</strong></h6>
+<p>A question before any formula </p>
+<p><strong>A company reports RECORD PROFIT. Three months later, it cannot pay its suppliers. How is that possible?</strong> </p>
+<!-- Start of picture text -->
+<p>PROFIT CASH FREE CASH FLOW<br>Accounting performance Ability to pay Cash left after investment<br><!-- End of picture text --></p>
+<h6 id="memory-line-profit-cash-free-cash-flow"><strong>Memory line:  Profit ≠ Cash ≠ Free Cash Flow</strong></h6>
+<p>2 </p>
+<p>ECU | Corporate Finance FIN211 | Dr. Abdelrahman Omar </p>
+<h6 id="the-finance-storyline"><strong>The Finance Storyline</strong></h6>
+<p>Link the previous chapter to this chapter </p>
+<!-- Start of picture text -->
+<p>Financial<br>Ratio<br>FCFF<br>Cash Flow Firm Value<br>Statement Profit<br>Analysis What remains<br>Did earnings  What is the<br>s What did it earn? after<br>How did the firm  become cash? business worth?<br>reinvestment?<br>perform?<br>What happened?<br><!-- End of picture text --></p>
+<p>Financial Statement Analysis diagnoses the business. Cash-flow analysis explains whether the diagnosis creates financial capacity. </p>
+<p>3 </p>
+<p>ECU | Corporate Finance FIN211 | Dr. Abdelrahman Omar </p>
+<h6 id="the-financial-detective-framework"><strong>The Financial Detective Framework</strong></h6>
+<p>Five questions students can reconstruct from memory </p>
+<!-- Start of picture text -->
+<p>3  TRAP<br>1  PROFIT 2  CASH 4  INVEST<br>5  FREE<br>Where is cash tied<br>Is the firm  Is profit becoming  How much is<br>up? What remains?<br>profitable? cash? reinvested?<br>A/R • Inventory •  FCF / FCFF<br>Margins • ROA • ROE OCF CAPEX • Fixed assets<br>Working capital<br><!-- End of picture text --></p>
+<h6 id="profit-cash-trap-invest-free"><strong>PROFIT → CASH → TRAP → INVEST → FREE</strong></h6>
+<p>4 </p>
+<p>ECU | Corporate Finance FIN211 | Dr. Abdelrahman Omar </p>
+<h6 id="connect-every-ratio-to-a-cash-question"><strong>Connect Every Ratio to a Cash Question</strong></h6>
+<p>Turn ratio calculation into financial interpretation </p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><strong>Financial Statement Analysis</strong></th>
+<th><strong>Cash-Flow Link</strong></th>
+<th><strong>Question to Ask</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revenue growth</td>
+<td>Cash collections</td>
+<td>Did sales become cash?</td>
+</tr>
+<tr>
+<td>Net margin / ROA / ROE</td>
+<td>Operating cash flow</td>
+<td>Did profit generate cash?</td>
+</tr>
+<tr>
+<td>Accounts receivable</td>
+<td>Δ Working capital</td>
+<td>Are customers paying?</td>
+</tr>
+<tr>
+<td>Inventory</td>
+<td>Δ Working capital</td>
+<td>Is cash trapped in inventory?</td>
+</tr>
+<tr>
+<td>Current ratio</td>
+<td>Cash budget</td>
+<td>Can the firm actually pay soon?</td>
+</tr>
+<tr>
+<td>PPE / Fixed assets</td>
+<td>CAPEX / NFAI</td>
+<td>How much cash is being reinvested?</td>
+</tr>
+<tr>
+<td>Debt ratio</td>
+<td>Financing cash flow</td>
+<td>Is growth funded by borrowing?</td>
+</tr>
+</tbody>
+</table></div>
+<p>5 </p>
+<p>ECU | Corporate Finance FIN211 | Dr. Abdelrahman Omar </p>
+<h6 id="abc-company-challenge"><strong>ABC Company Challenge</strong></h6>
+<p>Ask students: “Good company or bad company?” </p>
+<!-- Start of picture text -->
+<p>Then reveal the cash  Discussion<br>What students see first<br>story Where did the profit go?<br>Revenue: EGP 10m<br>A/R ↑ EGP 1.2m<br>Net income: EGP 1.5m Is weak cash flow automatically<br>Inventory ↑ EGP 0.8m<br>Current ratio: 2.0 bad?<br>CAPEX: EGP 1.0m<br>ROE: 18%<br>OCF: EGP 0.9m What else do we need to know?<br><!-- End of picture text --></p>
+<h6 id="key-insight-strong-accounting-profit-does-not-guarantee-strong-cash-generation"><strong>Key insight: Strong accounting profit does not guarantee strong cash generation.</strong></h6>
+<p>6 </p>
+<p>ECU | Corporate Finance FIN211 | Dr. Abdelrahman Omar </p>
+<h6 id="where-did-the-profit-go"><strong>Where Did the Profit Go?</strong></h6>
+<p>Use the balance sheet to explain the cash-flow statement </p>
+<!-- Start of picture text -->
+<p>RECEIVABLES  INVENTORY<br>OCF<br>PROFIT CAPEX FCF / FCFF<br>↑ ↑<br>Cash from<br>Net income Reinvestment Cash left<br>Cash not collected Cash tied up operations<br><!-- End of picture text --></p>
+<p>Income Statement → identifies profit. Balance Sheet changes → explain where cash was absorbed or released. </p>
+<p>7 </p>
+<p>ECU | Corporate Finance FIN211 | Dr. Abdelrahman Omar </p>
+<p><strong>Make Depreciation Memorable</strong> </p>
+<ul>
+<li>A non-cash expense with a cash consequence </li>
+</ul>
+<p><strong>If depreciation expense is EGP 100,000, did EGP 100,000 leave the bank account today?</strong> </p>
+<!-- Start of picture text -->
+<p>Income Statement Cash Flow<br>Depreciation ↓ EBIT No current cash payment<br>↓ taxable income Add depreciation back<br>↓ tax Tax shield protects cash<br><!-- End of picture text --></p>
+<p><strong>NOPAT = EBIT × (1 − T)     →     OCF = NOPAT + Depreciation</strong> </p>
+<p>8 </p>
+<p>ECU | Corporate Finance FIN211 | Dr. Abdelrahman Omar </p>
+<p><strong>FCF Is the Climax — Not Just Another Formula</strong> </p>
+<p>Ask first: “Can owners take all operating cash home?” </p>
+<p><strong>Operating Cash Flow</strong> Cash generated by operations </p>
+<!-- Start of picture text -->
+<p>− Reinvestment = Free Cash Flow<br>Fixed assets + working capital Cash available after investment<br><!-- End of picture text --></p>
+<h6 id="fcf-ocf-nfai-ncai"><strong>FCF = OCF − NFAI − NCAI</strong></h6>
+<p><strong>Baker example: OCF = $322 → FCF = $22</strong> </p>
+<p>Question: Why did $300 of operating cash disappear from “free” cash? </p>
+<p>9 </p>
+<p>ECU | Corporate Finance FIN211 | Dr. Abdelrahman Omar </p>
+<h6 id="close-the-loop-from-statements-to-value"><strong>Close the Loop: From Statements to Value</strong></h6>
+<p>The sentence students should leave with </p>
+<!-- Start of picture text -->
+<p>Balance<br>Income<br>FCFF Valuation<br>Cash Flow<br>Sheet<br>Statement<br>Cash after  Discount at WACC →<br>OCF<br>Working capital +  reinvestment Firm value<br>EBIT / Net income<br>fixed assets<br><!-- End of picture text --></p>
+<p><strong>“Profit tells me what the company earned; cash flow tells me what it collected; free cash flow tells me what is left to create value.”</strong> </p>
+<p>10 </p>
+<p>ECU | Corporate Finance FIN211 | Dr. Abdelrahman Omar </p>
+<p><strong>Chapter 3 — AI in Finance</strong> </p>
+<p>Cash-flow analytics with AI </p>
+<p><strong>Classification Forecasting</strong> Map transactions to operating, Generate base, downside, and upside investing, or financing categories. cash budgets. </p>
+<p><strong>Anomaly detection</strong> Identify sudden changes in receivables, inventory, payables, or capex. </p>
+<h6 id="instructor-guided-ai-prompt"><strong>Instructor-guided AI prompt</strong></h6>
+<p>Using the ABC case, ask AI to explain why net income can rise while FCFF falls. Require a reconciliation using only the supplied financial statements. </p>
+<p>Professional rule: AI supports analysis; it does not replace financial judgment, source verification, or ethical responsibility. </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>64</strong> </p>
+<p><strong>From Profit to Value-Generating Cash</strong> </p>
+<p>Connect the income statement to financing capacity </p>
+<p><strong>EBIT OCF</strong> Operating performance before financing NOPAT + D&amp;A and tax <strong>Cash Available NOPAT FCF / FCFF</strong> </p>
+<p><strong>FCF / FCFF</strong> Operating cash less investment needs </p>
+<p>EBIT × (1 − tax rate) </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>65</strong> </p>
+<p><strong>Chapter 3 — Analyzing Firm Cash Flow</strong> </p>
+<p>Learning objectives and applied AI </p>
+<h6 id="by-the-end-of-this-chapter-students-should-be-able-to"><strong>By the end of this chapter, students should be able to:</strong></h6>
+<blockquote>
+<p><strong>1</strong> Classify operating, investing, and financing cash flows. </p>
+<p><strong>2</strong> Explain why depreciation is non-cash but can create a tax shield. </p>
+<p><strong>3</strong> Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF. </p>
+</blockquote>
+<p><strong>4</strong> </p>
+<p><strong>5</strong> </p>
+<p>Interpret cash-flow margins and coverage measures without confusing them with profitability. </p>
+<p>Use cash budgets to anticipate financing needs and liquidity surpluses. </p>
+<h6 id="ai-application"><strong>AI APPLICATION</strong></h6>
+<p>AI can automate cash-flow classification, forecast receipts/disbursements, stress-test liquidity, and flag unusual cash movements. </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>66</strong> </p>
+<h3 id="chapter-3"><strong>Chapter 3</strong></h3>
+<h6 id="analyzing-firms-cash-flow"><strong>Analyzing Firm’s Cash Flow</strong></h6>
+<p>15 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<!-- Start of picture text -->
+<p>The primary  Non-cash  Cash sales<br>focus of the<br>charges<br>financial  Collection AR<br>manager<br>Tax shield<br>Tax refund<br>Depreciation is  Payment of<br>important wages<br>1<br>Payment of<br>payables<br>Classify  Payment of<br>Operating OH<br>operating,<br>investing, and  Payment of<br>interest<br>financing cash  expenses<br>flows.<br>Sale<br>Investing<br>Fixed Assets<br>Purchase<br>Summarized in<br>statement of<br>cash flows<br>Sale of stock<br>Borrowing<br>debt<br>Free cash flow Purchase of<br>stock<br>Financing<br>Payment of<br>dividends<br>16<br>Repayment<br>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar of debt 68<br>Cash Clow<br><!-- End of picture text --></p>
+<p><strong>2</strong> </p>
+<h6 id="explain-why-depreciation-is-non-cash-but-can-create-a-tax-shield"><strong>Explain why depreciation is non-cash but can create a tax shield.</strong></h6>
+<h1 id="depreciation"><strong>Depreciation</strong></h1>
+<ul>
+<li>Baker Corporation acquired, for an installed cost of $40,000, a machine having a recovery period of 5 years. Using the applicable MACRS rates, the depreciation expense each year is as follows: </li>
+</ul>
+<p>17 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>2</strong> </p>
+<h6 id="explain-why-depreciation-is-non-cash-but-can-create-a-tax-shield_1"><strong>Explain why depreciation is non-cash but can create a tax shield.</strong></h6>
+<h1 id="depreciation_1"><strong>Depreciation</strong></h1>
+<ul>
+<li>Baker Corporation acquired, for an installed cost of $100,000, a machine having a recovery period of 5 years.  Using the applicable MACRS rates, the depreciation expense each year is as follows: </li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Amount</strong></th>
+<th><strong>Depreciation</strong><br><strong>Rate</strong></th>
+<th><strong>Depreciation</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Year 1</td>
+<td>100,000</td>
+<td>20%</td>
+<td>20,000</td>
+</tr>
+<tr>
+<td>Year 2</td>
+<td>100,000</td>
+<td>32%</td>
+<td>32,000</td>
+</tr>
+<tr>
+<td>Year 3</td>
+<td>100,000</td>
+<td>19%</td>
+<td>19,000</td>
+</tr>
+<tr>
+<td>Year 4</td>
+<td>100,000</td>
+<td>12%</td>
+<td>12,000</td>
+</tr>
+<tr>
+<td>Year 5</td>
+<td>100,000</td>
+<td>12%</td>
+<td>12,000</td>
+</tr>
+<tr>
+<td>Year 6</td>
+<td>100,000</td>
+<td>5%</td>
+<td>5,000</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>100%</strong></td>
+<td><strong>100,000</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>18 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<!-- Start of picture text -->
+<p>3<br><!-- End of picture text --></p>
+<h6 id="calculate-operating-cash-flow-ocf-free-cash-flow-fcf-and-fcff"><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong></h6>
+<h4 id="income-statement-for-the-year-ended-2xx9"><strong>Income statement for the year ended 2XX9</strong></h4>
+<p>19 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<!-- Start of picture text -->
+<p>3<br><!-- End of picture text --></p>
+<h6 id="calculate-operating-cash-flow-ocf-free-cash-flow-fcf-and-fcff_1"><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong></h6>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>2026</th>
+<th>2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="table-35-baker-corporation-balance-sheets-000-cont"><strong>Table 3.5  Baker Corporation Balance Sheets ($000) (cont.)</strong></h2>
+<p>20 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<blockquote>
+<p><strong>3 Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong> Developing the Statement of Cash Flows </p>
+</blockquote>
+<ul>
+<li>
+<p>The statement of cash flows summarizes the firm’s cash flow over a given period of time. </p>
+</li>
+<li>
+<p>Firm’s cash flows fall into three categories: </p>
+</li>
+<li>
+<p><strong>Operating flows:</strong> cash flows directly related to sale and production of the firm’s products and services. </p>
+</li>
+<li>
+<p><strong>Investment flows:</strong> cash flows associated with purchase and sale of both fixed assets and equity investments in other firms. </p>
+</li>
+<li>
+<p><strong>Financing flows:</strong> cash flows that result from debt and equity financing transactions; include incurrence and repayment of debt, cash inflow from the sale of stock, and cash outflows to repurchase stock or pay cash dividends. </p>
+</li>
+</ul>
+<p><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong> </p>
+<p><strong>3</strong> </p>
+<!-- Start of picture text -->
+<p>3<br><!-- End of picture text --></p>
+<h6 id="calculate-operating-cash-flow-ocf-free-cash-flow-fcf-and-fcff_2"><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong></h6>
+<h6 id="cash-flow-statement"><strong>Cash Flow Statement</strong></h6>
+<!-- Start of picture text -->
+<p>Working Capital<br>Management<br>Investment<br>Decisions<br>Financing<br>Decisions<br><!-- End of picture text --></p>
+<p>23 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<!-- Start of picture text -->
+<p>3<br><!-- End of picture text --></p>
+<h6 id="calculate-operating-cash-flow-ocf-free-cash-flow-fcf-and-fcff_3"><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong></h6>
+<h6 id="operating-cash-flow"><strong>Operating Cash Flow</strong></h6>
+<p>OCF = NOPAT + Depreciation NOPAT = EBIT x (1 – T) OCF = [EBIT x (1 – T)] + Depreciation </p>
+<p>24 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong> </p>
+<!-- Start of picture text -->
+<p>3<br><!-- End of picture text --></p>
+<h6 id="ocf"><strong>OCF</strong></h6>
+<p>OCF = [$370 x (1 - .40) + $100 = $322 </p>
+<p>25 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<!-- Start of picture text -->
+<p>3<br><!-- End of picture text --></p>
+<h6 id="calculate-operating-cash-flow-ocf-free-cash-flow-fcf-and-fcff_4"><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong></h6>
+<h6 id="free-cash-flow"><strong>Free Cash Flow</strong></h6>
+<p>FCF = OCF – NFAI - NCAI </p>
+<p>NFAI = Change in net fixed assets + Depreciation </p>
+<p>NCAI = Change in CA – Change in A/P and Accruals </p>
+<p>26 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong> </p>
+<!-- Start of picture text -->
+<p>3<br><!-- End of picture text --></p>
+<h6 id="fcf"><strong>FCF</strong></h6>
+<p>NFAI = [($1,200 - $1,000) + $100] = $300 </p>
+<p>NCAI = [($2,000 - $1,900) - ($800 - $700)] = $0 </p>
+<p>FCF = $322 – $300 - $0 = $22 </p>
+<p>27 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>3</strong> </p>
+<h6 id="calculate-operating-cash-flow-ocf-free-cash-flow-fcf-and-fcff_5"><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong></h6>
+<h6 id="fcf_1"><strong>FCF</strong></h6>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Amount</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Operating Cash Flow (OCF)</td>
+<td>1,200,000</td>
+</tr>
+<tr>
+<td>NFAI</td>
+<td>300,000</td>
+</tr>
+<tr>
+<td>Sale of Old Equipment</td>
+<td>100,000</td>
+</tr>
+<tr>
+<td>Change in current assets</td>
+<td>200,000</td>
+</tr>
+<tr>
+<td>Change in A/P &amp; Accruals</td>
+<td>80,000</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="required">Required:</h6>
+<ul>
+<li>Calculate FCF </li>
+</ul>
+<p>28 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong> </p>
+<p><strong>3</strong> </p>
+<h6 id="fcf_2"><strong>FCF</strong></h6>
+<p>NFAI = [($400,000 - $100,000) = $300,000 </p>
+<p>NCAI = [($150,000 + $50,000) – 80,000] = $120,000 </p>
+<p>FCF = $1,200,000 – $300,000 - $120,000 = $780,000 </p>
+<p>29 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<!-- Start of picture text -->
+<p>3<br><!-- End of picture text --></p>
+<h6 id="calculate-operating-cash-flow-ocf-free-cash-flow-fcf-and-fcff_6"><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong></h6>
+<h6 id="criticism-of-the-previous-method"><strong>Criticism of the Previous Method</strong></h6>
+<p>OCF = [EBIT x (1 – T)] + Depreciation </p>
+<p>NFAI = Change in net fixed assets + Depreciation </p>
+<ul>
+<li>
+<p>There is a redundancy in calculating depreciation expenses </p>
+</li>
+<li>
+<p>The payment of interest expenses seems to be neglected </p>
+</li>
+</ul>
+<p>30 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong> </p>
+<!-- Start of picture text -->
+<p>3<br><!-- End of picture text --></p>
+<h6 id="free-cash-flow-to-the-firm-fcff"><strong>Free Cash Flow to the Firm FCFF</strong></h6>
+<p><strong>FCFF =</strong> <strong><em>Net Income</em> +</strong> <strong><em>Depreciation+[Interest×(1−Tax rate)]</em> −</strong> <strong><em>Fixed Asset Investment</em> −</strong> <strong><em>Changes in Working Capital</em></strong> </p>
+<p><strong>(Important)</strong> </p>
+<p>31 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<!-- Start of picture text -->
+<p>3<br><!-- End of picture text --></p>
+<h6 id="calculate-operating-cash-flow-ocf-free-cash-flow-fcf-and-fcff_7"><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong></h6>
+<h6 id="example-fcff"><strong>Example-FCFF</strong></h6>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><strong>Item</strong></th>
+<th><strong>Amount</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Net Income</td>
+<td>500</td>
+</tr>
+<tr>
+<td>Depreciation &amp; Amortization</td>
+<td>120</td>
+</tr>
+<tr>
+<td>Interest Expenses</td>
+<td>100</td>
+</tr>
+<tr>
+<td>Tax Rate</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>Fixed Capital Investments</td>
+<td>200</td>
+</tr>
+<tr>
+<td>Working Capital Investments</td>
+<td>50</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="required_1"><strong>Required</strong></h6>
+<ul>
+<li><strong>Calculate FCFF</strong> </li>
+</ul>
+<p>32 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong> </p>
+<p><strong>3</strong> </p>
+<h6 id="answer"><strong>Answer</strong></h6>
+<p>FCFF = 500 + 120 + [100 × (1 − 30%)] − 200 − 50 = $440 <strong>FCFF =</strong> <strong><em>440 M.</em></strong> </p>
+<p>33 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<h6 id="3"><strong>3</strong></h6>
+<h6 id="calculate-operating-cash-flow-ocf-free-cash-flow-fcf-and-fcff_8"><strong>Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong></h6>
+<h6 id="example"><strong>Example</strong></h6>
+<h6 id="calculate-fcff-for-the-following-firm"><strong>Calculate FCFF for the following firm</strong></h6>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><strong>ABC</strong></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Income Statement</strong><br><strong>For the year ended Dec 31, 2024</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Sales Revenue</strong></td>
+<td>2,000,000</td>
+</tr>
+<tr>
+<td><strong>Cost of Goods Sold</strong></td>
+<td>(1,200,000)</td>
+</tr>
+<tr>
+<td><strong>Gross Profit</strong></td>
+<td>800,000</td>
+</tr>
+<tr>
+<td><strong>Operating Expenses (excluding Depreciation)</strong></td>
+<td>(300,000)</td>
+</tr>
+<tr>
+<td><strong>Depreciation Expense</strong></td>
+<td>(100,000)</td>
+</tr>
+<tr>
+<td><strong>Operating Income (EBIT)</strong></td>
+<td>400,000</td>
+</tr>
+<tr>
+<td><strong>Interest Expense</strong></td>
+<td>(50,000)</td>
+</tr>
+<tr>
+<td><strong>Earnings Before Tax (EBT)</strong></td>
+<td>350,000</td>
+</tr>
+<tr>
+<td><strong>Income Tax Expense (30%)</strong></td>
+<td>(105,000)</td>
+</tr>
+<tr>
+<td><strong>Net Income</strong></td>
+<td>245,000</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>ABC</strong><br><strong>Balance Sheet</strong><br><strong>At Dec 31, 2024</strong><br></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>2023</td>
+<td>2024</td>
+</tr>
+<tr>
+<td><strong>Cash</strong></td>
+<td>80,000</td>
+<td>100,000</td>
+</tr>
+<tr>
+<td><strong>Accounts Receivable</strong></td>
+<td>150,000</td>
+<td>180,000</td>
+</tr>
+<tr>
+<td><strong>Inventory</strong></td>
+<td>120,000</td>
+<td>160,000</td>
+</tr>
+<tr>
+<td><strong>Total Current Assets</strong></td>
+<td>350,000</td>
+<td>440,000</td>
+</tr>
+<tr>
+<td><strong>Gross Fixed Assets at Cost</strong></td>
+<td>600,000</td>
+<td>850,000</td>
+</tr>
+<tr>
+<td><strong>Total Assets</strong></td>
+<td>950,000</td>
+<td>1,290,000</td>
+</tr>
+<tr>
+<td><strong>Accounts Payable</strong></td>
+<td>100,000</td>
+<td>120,000</td>
+</tr>
+<tr>
+<td><strong>Accrued Liabilities</strong></td>
+<td>50,000</td>
+<td>60,000</td>
+</tr>
+<tr>
+<td><strong>Total Current Liabilities</strong></td>
+<td>150,000</td>
+<td>180,000</td>
+</tr>
+<tr>
+<td><strong>Long-Term Debt</strong></td>
+<td>300,000</td>
+<td>450,000</td>
+</tr>
+<tr>
+<td><strong>Shareholders’ Equity</strong></td>
+<td>500,000</td>
+<td>660,000</td>
+</tr>
+<tr>
+<td><strong>Total Liabilities &amp; Equity</strong></td>
+<td>950,000</td>
+<td>34<br>1,290,000</td>
+</tr>
+</tbody>
+</table></div>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<h6 id="3-calculate-operating-cash-flow-ocf-free-cash-flow-fcf-and-fcff"><strong>3 Calculate operating cash flow (OCF), free cash flow (FCF), and FCFF.</strong></h6>
+<h6 id="answer_1"><strong>Answer</strong></h6>
+<p><strong>FCFF =</strong> <strong><em>Net Income</em> +</strong> <strong><em>Depreciation+[Interest×(1−Tax rate)]</em> −</strong> <strong><em>Fixed Asset Investment</em> −</strong> <strong><em>Changes in Working Capital</em></strong> FCFF = 245,000 + 100,000 + [50,000 × (1 − 30%)] − 250,000 − 70,000 = $60,000 </p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>ABC</strong><br><strong>Income Statement</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>For t</strong></td>
+<td><strong>he year ended Dec 31, 2024                     2024</strong></td>
+</tr>
+<tr>
+<td><strong>Sales Revenue</strong></td>
+<td>2,000,000</td>
+</tr>
+<tr>
+<td><strong>Cost of Goods Sold</strong></td>
+<td>(1,200,000)</td>
+</tr>
+<tr>
+<td><strong>Gross Profit</strong></td>
+<td>800,000</td>
+</tr>
+<tr>
+<td><strong>Operating Expenses (excl</strong></td>
+<td><strong>uding Depreciation)</strong><br>(300,000)</td>
+</tr>
+<tr>
+<td><strong>Depreciation Expense</strong></td>
+<td>(100,000)</td>
+</tr>
+<tr>
+<td><strong>Operating Income (EBIT)</strong></td>
+<td>400,000</td>
+</tr>
+<tr>
+<td><strong>Interest Expense</strong></td>
+<td>(50,000)</td>
+</tr>
+<tr>
+<td><strong>Earnings Before Tax (EBT)</strong></td>
+<td>350,000</td>
+</tr>
+<tr>
+<td><strong>Income Tax Expense (30%)</strong></td>
+<td>(105,000)</td>
+</tr>
+<tr>
+<td><strong>Net Income</strong></td>
+<td>245,000</td>
+</tr>
+</tbody>
+</table></div>
+<!-- Start of picture text -->
+<p>2024-  2023<br>ABC<br>Balance Sheet<br>At Dec 31, 2024<br><!-- End of picture text --></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>2023</strong></th>
+<th><strong>2024</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cash</strong></td>
+<td>80,000</td>
+<td>100,000</td>
+</tr>
+<tr>
+<td><strong>Accounts Receivable</strong></td>
+<td>150,000</td>
+<td>180,000</td>
+</tr>
+<tr>
+<td><strong>Inventory</strong></td>
+<td>120,000</td>
+<td>160,000</td>
+</tr>
+<tr>
+<td><strong>Total Current Assets</strong></td>
+<td>350,000</td>
+<td>440,000</td>
+</tr>
+<tr>
+<td><strong>Gross Fixed Assets at Cost</strong></td>
+<td>600,000</td>
+<td>850,000</td>
+</tr>
+<tr>
+<td><strong>Total Assets</strong></td>
+<td>950,000</td>
+<td>1,290,000</td>
+</tr>
+<tr>
+<td><strong>Accounts Payable</strong></td>
+<td>100,000</td>
+<td>120,000</td>
+</tr>
+<tr>
+<td><strong>Accrued Liabilities</strong></td>
+<td>50,000</td>
+<td>60,000</td>
+</tr>
+<tr>
+<td><strong>Total Current Liabilities</strong></td>
+<td>150,000</td>
+<td>180,000</td>
+</tr>
+<tr>
+<td><strong>Long-Term Debt</strong></td>
+<td>300,000</td>
+<td>450,000</td>
+</tr>
+<tr>
+<td><strong>Shareholders’ Equity</strong></td>
+<td>500,000</td>
+<td>660,000</td>
+</tr>
+<tr>
+<td><strong>Total Liabilities &amp; Equity</strong></td>
+<td>950,000</td>
+<td>35<br>1,290,000</td>
+</tr>
+</tbody>
+</table></div>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>4</strong> </p>
+<p><strong>Interpret cash-flow margins and coverage measures without confusing them with profitability.</strong> </p>
+<h6 id="operating-cash-flow_1"><strong>Operating Cash Flow</strong></h6>
+<!-- Start of picture text -->
+<p>OCF<br><!-- End of picture text --></p>
+<!-- Start of picture text -->
+<p>Unlevered<br><!-- End of picture text --></p>
+<p>Levered </p>
+<p>Levered OCF takes into consideration interest payments and debt servicing. </p>
+<p>Unlevered OCF takes into consideration cash available to all capital providers before both debt and equity </p>
+<p>OCF = Net Income + Depreciation </p>
+<p>OCF = Net Income After Tax + Depreciation + Interest* (1-T) 36 </p>
+<p>36 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>4</strong> </p>
+<p><strong>Interpret cash-flow margins and coverage measures without confusing them with profitability.</strong> Cash Flow </p>
+<p>Cash Flow Ratios </p>
+<p><strong>Negative</strong> Operating activities </p>
+<p>consume cash Cash Flow Financial Risk Coverage Below 0.0 𝑂𝐶𝐹 <strong>Low</strong> = 𝐷𝑒𝑏𝑡 Acceptable &lt;0.1 </p>
+<p>Cash Flow <strong>Negative</strong> Operating activities Margin consume 𝑂𝐶𝐹 = cash 𝑆𝑎𝑙𝑒𝑠 𝑅𝑒𝑣𝑒𝑛𝑢𝑒𝑠 </p>
+<p><strong>Average</strong> Average cash conversi on </p>
+<p>It indicates a company’s <strong>Average</strong> ability to repay its total Acceptable debt using cash generated 0.1&lt; , &lt;0.3 from its operating activities <strong>High</strong> High cash conversion &gt;0.3 </p>
+<p>It indicates how much cash the company generates from its revenues </p>
+<p><strong>High</strong> High cash conversion </p>
+<p>37 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>4</strong> </p>
+<p><strong>Interpret cash-flow margins and coverage measures without confusing them with profitability.</strong> </p>
+<p>Cash Flow Ratios </p>
+<p><strong>Negative</strong> Operating activities </p>
+<p>consume cash Cash Flow Financial Risk Coverage Below 0.0 245,000 + 100,000 <strong>Low</strong> = 630000 Acceptable = 0.54 &lt;0.1 It indicates a company’s <strong>Average</strong> ability to repay its total Acceptable debt using cash generated 0.1&lt; , &lt;0.3 from its operating activities <strong>High</strong> or It will take How many years the firm more than may take to repay debt one year to from operating activities. repay its ~~debt~~ 38 </p>
+<p>Cash Flow Margin 245000 + 100,000 = 2000000 = 0.1725 </p>
+<p><strong>Negative</strong> Operating activities consume cash </p>
+<p><strong>Average</strong> Average cash conversi on </p>
+<p>It indicates how much cash the company generates from its revenues </p>
+<p><strong>High</strong> High cash conversion </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<!-- Start of picture text -->
+<p>5<br><!-- End of picture text --></p>
+<h6 id="use-cash-budgets-to-anticipate-financing-needs-and-liquidity-surpluses"><strong>Use cash budgets to anticipate financing needs and liquidity surpluses.</strong></h6>
+<!-- Start of picture text -->
+<p>Financial<br>Planning<br><!-- End of picture text --></p>
+<!-- Start of picture text -->
+<p>Profit Planning<br>Cash Budgets<br>Proforma<br>Financial<br>Statements<br><!-- End of picture text --></p>
+<!-- Start of picture text -->
+<p>Cash Planning<br>Cash Budget<br><!-- End of picture text --></p>
+<p>39 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>5</strong> </p>
+<h6 id="use-cash-budgets-to-anticipate-financing-needs-and-liquidity-surpluses_1"><strong>Use cash budgets to anticipate financing needs and liquidity surpluses.</strong></h6>
+<h5 id="cash-budget"><strong>Cash Budget</strong></h5>
+<p>40 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>Use cash budgets to anticipate financing needs and liquidity surpluses.</strong> </p>
+<p><strong>5</strong> </p>
+<h6 id="example_1"><strong>Example</strong></h6>
+<p>A cash budget for October, November, and December.  Halley’s sales in August and September were $100,000 and $200,000 respectively.  Sales of $400,000, $300,000 and $200,000 have been forecast for October, November, and December.  Historically, 20% of the firm’s sales have been for cash, 50% have been collected after 1 month, and the remaining 30% after 2 months.  In December, Coulson will receive a $30,000 dividend from stock in a subsidiary. </p>
+<p>A cash disbursement schedule includes the following information: Purchases will represent 70% of sales—10% will be paid immediately in cash, 70% is paid the month following the purchase, and the remaining 20% is paid two months following the purchase.  The firm will also expend cash on rent 5,000, wages and salaries 48000 Oct., 38000 Nov. , 28000 Dec., taxes 25000 Dec., capital assets Nov. 130,000 , interest 10,000 Dec., dividends 20,000 Oct., and a portion of the principal on its loans 20,000 Dec. </p>
+<p>The resulting disbursement schedule thus follows. </p>
+<p>41 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>Use cash budgets to anticipate financing needs and liquidity surpluses.</strong> </p>
+<p><strong>5</strong> </p>
+<h6 id="answer_2"><strong>Answer</strong></h6>
+<h6 id="step-1">Step 1</h6>
+<p>42 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>5</strong> </p>
+<h6 id="use-cash-budgets-to-anticipate-financing-needs-and-liquidity-surpluses_2"><strong>Use cash budgets to anticipate financing needs and liquidity surpluses.</strong></h6>
+<h6 id="answer_3"><strong>Answer</strong></h6>
+<h6 id="step-2">Step 2</h6>
+<p>43 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>5</strong> </p>
+<h6 id="use-cash-budgets-to-anticipate-financing-needs-and-liquidity-surpluses_3"><strong>Use cash budgets to anticipate financing needs and liquidity surpluses.</strong></h6>
+<h6 id="step-1-2"><strong>Step 1 &amp; 2</strong></h6>
+<ul>
+<li>
+<p>Cash budgets indicate the extent to which cash shortages or surpluses are expected in the months covered by the forecast. </p>
+</li>
+<li>
+<p>The excess cash of $22,000 in October should be invested in marketable securities.  The deficits in November and December need to be financed. </p>
+</li>
+</ul>
+<p>44 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<!-- Start of picture text -->
+<p>5<br><!-- End of picture text --></p>
+<h6 id="use-cash-budgets-to-anticipate-financing-needs-and-liquidity-surpluses_4"><strong>Use cash budgets to anticipate financing needs and liquidity surpluses.</strong></h6>
+<h5 id="example_2"><strong>Example</strong></h5>
+<ul>
+<li>
+<p><strong>Notes:</strong> The ending cash balance on </p>
+</li>
+<li>
+<p>Dec 31, 2024 is 50 </p>
+</li>
+</ul>
+<p>The deserved minimum cash balance is 25 <strong>Required:</strong> </p>
+<p>Prepare cash budget for the first quarter of 2025 </p>
+<p><strong>Months Cash Cash Receipts Disbursement</strong> Jan $420 426 Feb $640 836 March $680 610 </p>
+<p>45 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<blockquote>
+<p><strong>5 Use cash budgets to anticipate financing needs and liquidity surpluses. Answer</strong> </p>
+</blockquote>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Jan</strong></th>
+<th><strong>Feb</strong></th>
+<th><strong>March</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cash Receipts</strong></td>
+<td><strong>420</strong></td>
+<td><strong>640</strong></td>
+<td><strong>680</strong></td>
+</tr>
+<tr>
+<td>Less: Cash Disbursement</td>
+<td>426</td>
+<td>836</td>
+<td>610</td>
+</tr>
+<tr>
+<td>=Net Cash Flow</td>
+<td>(6)</td>
+<td>(196)</td>
+<td>70</td>
+</tr>
+<tr>
+<td>Add: Beginning Cash</td>
+<td>50</td>
+<td>44</td>
+<td>(152)</td>
+</tr>
+<tr>
+<td>=Ending Cash</td>
+<td>44</td>
+<td>(152)</td>
+<td>(82)</td>
+</tr>
+<tr>
+<td>Less: Minimum Cash Balance</td>
+<td>(25)</td>
+<td>(25)</td>
+<td>(25)</td>
+</tr>
+<tr>
+<td>Required Financing</td>
+<td>-</td>
+<td>(177)</td>
+<td>(107)</td>
+</tr>
+<tr>
+<td>Excess Cash</td>
+<td>19</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>46 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<!-- Start of picture text -->
+<p>5<br><!-- End of picture text --></p>
+<h6 id="use-cash-budgets-to-anticipate-financing-needs-and-liquidity-surpluses_5"><strong>Use cash budgets to anticipate financing needs and liquidity surpluses.</strong></h6>
+<h6 id="uncertainty"><strong>Uncertainty</strong></h6>
+<p>47 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>5</strong> </p>
+<h6 id="use-cash-budgets-to-anticipate-financing-needs-and-liquidity-surpluses_6"><strong>Use cash budgets to anticipate financing needs and liquidity surpluses.</strong></h6>
+<h6 id="pro-forma-financial-statements"><strong>Pro Forma Financial Statements</strong></h6>
+<p>48 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>Use cash budgets to anticipate financing needs and liquidity surpluses.</strong> </p>
+<p><strong>5</strong> </p>
+<h6 id="pro-forma-financial-statements_1"><strong>Pro Forma Financial Statements</strong></h6>
+<p>49 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+  <nav class="pager"><a class="pager-prev" href="lecture-3.html"><small>Previous</small>Lecture 3 · Ratio Analysis</a><a class="pager-next" href="lecture-5-6.html"><small>Next</small>Lecture 5 & 6 · Stock Valuation</a></nav>
+</article>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

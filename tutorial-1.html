@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorial 1 · FIN211 Study Hub</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📘</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+
+<script>
+(function(){try{var t=localStorage.getItem('theme');
+if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
+</head>
+<body class="">
+<div class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Open menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a class="topbar-brand" href="index.html">FIN211 <span>Study Hub</span></a>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+</div>
+<div class="backdrop" id="backdrop"></div>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">F</span>
+      <span class="brand-text"><strong>FIN211</strong><small>Corporate Finance</small></span>
+    </a>
+    <div class="filter-box">
+      <input id="navFilter" type="search" placeholder="Filter topics…" autocomplete="off">
+    </div>
+    <nav class="nav-root">
+      <div class="nav-group" data-group><h3>Start here</h3><div class="nav">
+<a class="nav-link" href="formulas.html">Formulas</a>
+<a class="nav-link" href="definitions.html">Definitions</a>
+</div></div>
+<div class="nav-group" data-group><h3>Lectures</h3><div class="nav">
+<a class="nav-link" href="handout-1.html">Handout · Introduction</a>
+<a class="nav-link" href="lecture-2-1.html">Lecture 2 · Part 1</a>
+<a class="nav-link" href="lecture-2-2.html">Lecture 2 · Part 2</a>
+<a class="nav-link" href="lecture-2-problems.html">Lecture 2 · Problems</a>
+<a class="nav-link" href="lecture-3.html">Lecture 3 · Ratio Analysis</a>
+<a class="nav-link" href="lecture-4.html">Lecture 4 · Cash Flow</a>
+<a class="nav-link" href="lecture-5-6.html">Lecture 5 & 6 · Stock Valuation</a>
+<a class="nav-link" href="lecture-7.html">Lecture 7 · Bonds & TVM</a>
+<a class="nav-link" href="lecture-8.html">Lecture 8 · Capital Budgeting</a>
+<a class="nav-link" href="lecture-9.html">Lecture 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Tutorials</h3><div class="nav">
+<a class="nav-link active" href="tutorial-1.html">Tutorial 1</a>
+<a class="nav-link" href="tutorial-2.html">Tutorial 2</a>
+<a class="nav-link" href="tutorial-3.html">Tutorial 3</a>
+<a class="nav-link" href="tutorial-4.html">Tutorial 4</a>
+<a class="nav-link" href="tutorial-5.html">Tutorial 5</a>
+<a class="nav-link" href="tutorial-6.html">Tutorial 6</a>
+<a class="nav-link" href="tutorial-7.html">Tutorial 7 · Bonds</a>
+<a class="nav-link" href="tutorial-8.html">Tutorial 8 · Capital Budgeting</a>
+<a class="nav-link" href="tutorial-9.html">Tutorial 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Practice & Answers</h3><div class="nav">
+<a class="nav-link" href="question-1a-answers.html">Question 1A · Answers</a>
+<a class="nav-link" href="quiz-1b-answers.html">Quiz 1B · Answers</a>
+<a class="nav-link" href="revision-questions.html">Revision Questions</a>
+<a class="nav-link" href="formula-sheet.html">Formula Sheet</a>
+</div></div>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" id="themeBtnSide">
+        <span class="dot"></span> Theme
+      </button>
+      <p>Study materials compiled from ECU course files.</p>
+    </div>
+  </aside>
+  <main>
+    <div class="content-toolbar">
+  <nav class="crumbs"><a href="index.html">Hub</a><span>/</span><span>Tutorial 1</span></nav>
+</div>
+    
+<article class="content">
+  <header class="page-head">
+    <h1>Tutorial 1</h1>
+    <p class="page-meta">Source: Tutorial 1.md · 4,679 words · ~23 min read</p>
+  </header>
+  <details class="toc"><summary>On this page · 71 sections</summary><ul><li class="toc-l2"><a href="#contact-information-of-ta">Contact Information of TA</a></li>
+<li class="toc-l2"><a href="#question-4-a-financial-analyst-is-responsible-for-maintaining-and-controlling-a-firms-daily-cash-balances">Question 4) A financial analyst is responsible for maintaining and controlling a firm's daily cash balances.</a></li>
+<li class="toc-l2"><a href="#question-5-a-capital-expenditures-analystmanager-is-responsible-for-the-evaluation-and-recommendation-of-proposed-asset-investments">Question 5) A capital expenditures analyst/manager is responsible for the evaluation and recommendation of proposed asset investments.</a></li>
+<li class="toc-l2"><a href="#question-5-a-capital-expenditures-analystmanager-is-responsible-for-the-evaluation-and-recommendation-of-proposed-asset-investments_1">Question 5) A capital expenditures analyst/manager is responsible for the evaluation and recommendation of proposed asset investments.</a></li>
+<li class="toc-l2"><a href="#question-6-managerial-finance-________">Question 6) Managerial finance ________.</a></li>
+<li class="toc-l2"><a href="#question-6-managerial-finance-_________1">Question 6) Managerial finance ________.</a></li>
+<li class="toc-l2"><a href="#question-7-in-large-companies-ceos-are-legally-responsible-for-coordinating-the-assets-and-liabilities-of-the-employees-pension-fund">Question 7) In large companies, CEOs are legally responsible for coordinating the assets and liabilities of the employees' pension fund.</a></li>
+<li class="toc-l3"><a href="#b-false">b) False</a></li>
+<li class="toc-l3"><a href="#b-false_1">b) False</a></li>
+<li class="toc-l2"><a href="#question-8-managerial-finance-is-concerned-with-design-and-delivery-of-advice-and-financial-products-to-individuals-businesses-and-governments">Question 8) Managerial finance is concerned with design and delivery of advice and financial products to individuals, businesses, and governments.</a></li>
+<li class="toc-l2"><a href="#question-8-managerial-finance-is-concerned-with-design-and-delivery-of-advice-and-financial-products-to-individuals-businesses-and-governments_1">Question 8) Managerial finance is concerned with design and delivery of advice and financial products to individuals, businesses, and governments.</a></li>
+<li class="toc-l2"><a href="#question-9-a-controller-typically-handles-the-accounting-activities-such-as-tax-management-data-processing-financial-accounting-and-cost-accounting">Question 9) A controller typically handles the accounting activities, such as tax management, data processing, financial accounting, and cost accounting.</a></li>
+<li class="toc-l3"><a href="#b-false_2">b) False</a></li>
+<li class="toc-l2"><a href="#question-10-which-of-the-following-is-an-area-of-career-opportunities-in-financial-services">Question 10) Which of the following is an area of career opportunities in financial services?</a></li>
+<li class="toc-l2"><a href="#question-10-which-of-the-following-is-an-area-of-career-opportunities-in-financial-services_1">Question 10) Which of the following is an area of career opportunities in financial services?</a></li>
+<li class="toc-l2"><a href="#question-11-a-________-is-responsible-for-evaluating-and-recommending-proposed-long-term-investments">Question 11) A ________ is responsible for evaluating and recommending proposed long-term investments.</a></li>
+<li class="toc-l2"><a href="#question-11-a-________-is-responsible-for-evaluating-and-recommending-proposed-long-term-investments_1">Question 11) A ________ is responsible for evaluating and recommending proposed long-term investments.</a></li>
+<li class="toc-l2"><a href="#question-12-which-of-the-following-is-an-area-of-career-opportunities-in-managerial-finance">Question 12) Which of the following is an area of career opportunities in managerial finance?</a></li>
+<li class="toc-l2"><a href="#question-12-which-of-the-following-is-an-area-of-career-opportunities-in-managerial-finance_1">Question 12) Which of the following is an area of career opportunities in managerial finance?</a></li>
+<li class="toc-l2"><a href="#question-15-in-partnerships-owners-have-unlimited-liability-and-may-have-to-cover-debts-of-other-less-financially-sound-partners">Question 15) In partnerships, owners have unlimited liability and may have to cover debts of other less financially sound partners.</a></li>
+<li class="toc-l2"><a href="#question-15-in-partnerships-owners-have-unlimited-liability-and-may-have-to-cover-debts-of-other-less-financially-sound-partners_1">Question 15) In partnerships, owners have unlimited liability and may have to cover debts of other less financially sound partners.</a></li>
+<li class="toc-l2"><a href="#question-17-a-treasurer-is-responsible-for-the-firms-accounting-activities-such-as-corporate-accounting-tax-management-financial-accounting-and-cost-accounting">Question 17) A treasurer is responsible for the firm's accounting activities, such as corporate accounting, tax management, financial accounting, and cost accounting.</a></li>
+<li class="toc-l2"><a href="#question-18-under-which-of-the-following-legal-forms-of-organization-is-ownership-readily-transferable">Question 18) Under which of the following legal forms of organization is ownership readily transferable?</a></li>
+<li class="toc-l2"><a href="#question-18-under-which-of-the-following-legal-forms-of-organization-is-ownership-readily-transferable_1">Question 18) Under which of the following legal forms of organization is ownership readily transferable?</a></li>
+<li class="toc-l2"><a href="#question-19-a-major-weakness-of-a-partnership-is">Question 19) A major weakness of a partnership is</a></li>
+<li class="toc-l2"><a href="#question-19-a-major-weakness-of-a-partnership-is_1">Question 19) A major weakness of a partnership is</a></li>
+<li class="toc-l2"><a href="#question-20-which-of-the-following-is-a-strength-of-a-corporation">Question 20) Which of the following is a strength of a corporation?</a></li>
+<li class="toc-l2"><a href="#question-20-which-of-the-following-is-a-strength-of-a-corporation_1">Question 20) Which of the following is a strength of a corporation?</a></li>
+<li class="toc-l2"><a href="#question-21-which-of-the-following-legal-forms-of-organizations-is-characterized-by-unlimited-liability">Question 21) Which of the following legal forms of organizations is characterized by unlimited liability?</a></li>
+<li class="toc-l2"><a href="#question-21-which-of-the-following-legal-forms-of-organizations-is-characterized-by-unlimited-liability_1">Question 21) Which of the following legal forms of organizations is characterized by unlimited liability?</a></li>
+<li class="toc-l2"><a href="#question-22-which-of-the-following-is-true-of-sole-proprietorships-and-corporations">Question 22) Which of the following is true of sole proprietorships and corporations?</a></li>
+<li class="toc-l2"><a href="#question-22-which-of-the-following-is-true-of-sole-proprietorships-and-corporations_1">Question 22) Which of the following is true of sole proprietorships and corporations?</a></li>
+<li class="toc-l2"><a href="#question-24-the-wealth-of-corporate-owners-is-measured-by-the-share-price-of-the-stock">Question 24) The wealth of corporate owners is measured by the share price of the stock.</a></li>
+<li class="toc-l2"><a href="#question-24-the-wealth-of-corporate-owners-is-measured-by-the-share-price-of-the-stock_1">Question 24) The wealth of corporate owners is measured by the share price of the stock.</a></li>
+<li class="toc-l2"><a href="#question-26-the-profit-maximization-goal-ignores-the-timing-of-returns-does-not-directly-consider-cash-flows-and-ignores-risk">Question 26) The profit maximization goal ignores the timing of returns, does not directly consider cash flows and ignores risk.</a></li>
+<li class="toc-l2"><a href="#question-26-the-profit-maximization-goal-ignores-the-timing-of-returns-does-not-directly-consider-cash-flows-and-ignores-risk_1">Question 26) The profit maximization goal ignores the timing of returns, does not directly consider cash flows and ignores risk.</a></li>
+<li class="toc-l2"><a href="#question-28-the-wealth-of-the-owners-of-a-corporation-is-represented-by-________">Question 28) The wealth of the owners of a corporation is represented by ________.</a></li>
+<li class="toc-l2"><a href="#question-28-the-wealth-of-the-owners-of-a-corporation-is-represented-by-_________1">Question 28) The wealth of the owners of a corporation is represented by ________.</a></li>
+<li class="toc-l2"><a href="#question-30-stockholders-expect-to-earn-higher-rates-of-return-on-investments-with-lower-risk-and-lower-rates-of-return-on-investments-with-higher-risk">Question 30) Stockholders expect to earn higher rates of return on investments with lower risk and lower rates of return on investments with higher risk.</a></li>
+<li class="toc-l2"><a href="#question-32-the-amount-earned-during-the-accounting-period-on-each-outstanding-share-of-common-stock-is-called-________">Question 32) The amount earned during the accounting period on each outstanding share of common stock is called ________.</a></li>
+<li class="toc-l2"><a href="#question-32-the-amount-earned-during-the-accounting-period-on-each-outstanding-share-of-common-stock-is-called-_________1">Question 32) The amount earned during the accounting period on each outstanding share of common stock is called ________.</a></li>
+<li class="toc-l2"><a href="#question-33-profit-maximization-as-the-goal-of-the-firm-is-not-ideal-because________">Question 33) Profit maximization as the goal of the firm is not ideal because________.</a></li>
+<li class="toc-l2"><a href="#question-33-profit-maximization-as-the-goal-of-the-firm-is-not-ideal-because_________1">Question 33) Profit maximization as the goal of the firm is not ideal because________.</a></li>
+<li class="toc-l2"><a href="#question-34-the-key-variables-in-the-owner-wealth-maximization-process-are-________">Question 34) The key variables in the owner wealth maximization process are ________.</a></li>
+<li class="toc-l2"><a href="#question-34-the-key-variables-in-the-owner-wealth-maximization-process-are-_________1">Question 34) The key variables in the owner wealth maximization process are ________.</a></li>
+<li class="toc-l2"><a href="#question-35-which-of-the-following-is-true-of-a-cash-flow">Question 35) Which of the following is true of a cash flow?</a></li>
+<li class="toc-l2"><a href="#question-35-which-of-the-following-is-true-of-a-cash-flow_1">Question 35) Which of the following is true of a cash flow?</a></li>
+<li class="toc-l2"><a href="#question-36-marginal-cost-benefit-analysis-states-that-financial-decisions-should-be-made-and-actions-should-be-taken-only-when-the-added-benefits-exceed-the-added-costs">Question 36) Marginal cost-benefit analysis states that financial decisions should be made and actions should be taken only when the added benefits exceed the added costs.</a></li>
+<li class="toc-l2"><a href="#question-38-the-accrual-method-recognizes-revenue-at-the-point-of-sale-and-recognizes-expenses-when-incurred">Question 38) The accrual method recognizes revenue at the point of sale and recognizes expenses when incurred.</a></li>
+<li class="toc-l2"><a href="#question-38-the-accrual-method-recognizes-revenue-at-the-point-of-sale-and-recognizes-expenses-when-incurred_1">Question 38) The accrual method recognizes revenue at the point of sale and recognizes expenses when incurred.</a></li>
+<li class="toc-l2"><a href="#question-41-which-of-the-following-is-true-of-accrual-basis-accounting">Question 41) Which of the following is true of accrual basis accounting?</a></li>
+<li class="toc-l2"><a href="#question-41-which-of-the-following-is-true-of-accrual-basis-accounting_1">Question 41) Which of the following is true of accrual basis accounting?</a></li>
+<li class="toc-l2"><a href="#question-43-a-corporate-treasurer-typically-handles-both-the-cost-accounting-and-financial-accounting">Question 43) A corporate treasurer typically handles both the cost accounting and financial accounting.</a></li>
+<li class="toc-l2"><a href="#question-43-a-corporate-treasurer-typically-handles-both-the-cost-accounting-and-financial-accounting_1">Question 43) A corporate treasurer typically handles both the cost accounting and financial accounting.</a></li>
+<li class="toc-l2"><a href="#question-44-which-of-the-following-is-true-of-cash-basis-accounting">Question 44) Which of the following is true of cash basis accounting?</a></li>
+<li class="toc-l2"><a href="#question-44-which-of-the-following-is-true-of-cash-basis-accounting_1">Question 44) Which of the following is true of cash basis accounting?</a></li>
+<li class="toc-l2"><a href="#question-45-which-of-the-following-is-the-responsibility-of-a-finance-manager">Question 45) Which of the following is the responsibility of a finance manager?</a></li>
+<li class="toc-l2"><a href="#question-45-which-of-the-following-is-the-responsibility-of-a-finance-manager_1">Question 45) Which of the following is the responsibility of a finance manager?</a></li>
+<li class="toc-l2"><a href="#question-46-the-primary-economic-principle-used-in-managerial-finance-is-________">Question 46) The primary economic principle used in managerial finance is ________.</a></li>
+<li class="toc-l2"><a href="#question-46-the-primary-economic-principle-used-in-managerial-finance-is-_________1">Question 46) The primary economic principle used in managerial finance is ________.</a></li></ul></details>
+  <h1 id="tutorial-o-n-e"><strong>Tutorial O n e</strong></h1>
+<p><strong>Dr./</strong> Abdelrahman Omar <strong>TA./</strong> Aimee Hany </p>
+<h2 id="contact-information-of-ta"><strong><em><u>Contact Information of TA</u></em></strong></h2>
+<p>• Email: <u>aimee.hany@ecu.edu.eg</u> • Office: Building A - Room 214 • Office Hours: Monday from 10:30 till 1:30 </p>
+<!-- Start of picture text -->
+<p>•<br><!-- End of picture text --></p>
+<p><strong>Question 1) Financial managers perform different tasks developing a financial plan or budget, extending credit to customers, evaluating proposed large expenditures, and raising money to fund a firm's operations.</strong> </p>
+<p>a) True b) False </p>
+<p><strong>Question 1) Financial managers perform different tasks developing a financial plan or budget, extending credit to customers, evaluating proposed large expenditures, and raising money to fund a firm's operations.</strong> </p>
+<p><mark>a) True</mark> b) False </p>
+<p><strong>Question 2) A controller administers a firm's credit policy by analyzing or managing the evaluation of credit applications, extending credit, and monitoring and collecting accounts receivable.</strong> </p>
+<p>a) True </p>
+<p>b) False </p>
+<p><strong>Question 2) A controller administers a firm's credit policy by analyzing or managing the evaluation of credit applications, extending credit, and monitoring and collecting accounts receivable.</strong> </p>
+<p>a) True b) False </p>
+<p><strong>Question 3) ________ is concerned with design and delivery of advice and financial products to individuals, businesses, and governments.</strong> </p>
+<p>a) Managerial finance b) Auditing services c) Financial services d) Cost accounting </p>
+<p><strong>Question 3) ________ is concerned with design and delivery of advice and financial products to individuals, businesses, and governments.</strong> </p>
+<p>a) Managerial finance b) Auditing services c) Financial services d) Cost accounting </p>
+<h2 id="question-4-a-financial-analyst-is-responsible-for-maintaining-and-controlling-a-firms-daily-cash-balances"><strong>Question 4) A financial analyst is responsible for maintaining and controlling a firm's daily cash balances.</strong></h2>
+<p>a) True b) False </p>
+<p><strong>Question 4) A financial analyst is responsible for maintaining and controlling a firm's daily cash balances.</strong> </p>
+<!-- Start of picture text -->
+<p>a) True<br>b) False<br><!-- End of picture text --></p>
+<h2 id="question-5-a-capital-expenditures-analystmanager-is-responsible-for-the-evaluation-and-recommendation-of-proposed-asset-investments"><strong>Question 5) A capital expenditures analyst/manager is responsible for the evaluation and recommendation of proposed asset investments.</strong></h2>
+<p>a) True b) False </p>
+<h2 id="question-5-a-capital-expenditures-analystmanager-is-responsible-for-the-evaluation-and-recommendation-of-proposed-asset-investments_1"><strong>Question 5) A capital expenditures analyst/manager is responsible for the evaluation and recommendation of proposed asset investments.</strong></h2>
+<p>a)True b) False </p>
+<!-- Start of picture text -->
+<p>a)<br>d)<br><!-- End of picture text --></p>
+<h2 id="question-6-managerial-finance-________"><strong>Question 6) Managerial finance ________.</strong></h2>
+<p>a) involves tasks such as budgeting, financial forecasting, cash management, and funds procurement </p>
+<p>b) involves the design and delivery of advice and financial products </p>
+<p>c) recognizes funds on an accrual basis d) devotes the majority of its attention to the collection and presentation of financial data </p>
+<!-- Start of picture text -->
+<p>d)<br><!-- End of picture text --></p>
+<h2 id="question-6-managerial-finance-_________1"><strong>Question 6) Managerial finance ________.</strong></h2>
+<p>a)involves tasks such as budgeting, financial forecasting, cash management, and funds procurement </p>
+<p>b) involves the design and delivery of advice and financial products </p>
+<ul>
+<li>c) recognizes funds on an accrual basis d) devotes the majority of its attention to the collection and presentation of financial data </li>
+</ul>
+<h2 id="question-7-in-large-companies-ceos-are-legally-responsible-for-coordinating-the-assets-and-liabilities-of-the-employees-pension-fund"><strong>Question 7) In large companies, CEOs are legally responsible for coordinating the assets and liabilities of the employees' pension fund.</strong></h2>
+<p>a) True </p>
+<h3 id="b-false">b) False</h3>
+<p><strong>Question 7) In large companies, CEOs are legally responsible for coordinating the assets and liabilities of the employees' pension fund.</strong> </p>
+<p>a) True </p>
+<h3 id="b-false_1"><mark>b) False</mark></h3>
+<h2 id="question-8-managerial-finance-is-concerned-with-design-and-delivery-of-advice-and-financial-products-to-individuals-businesses-and-governments"><strong>Question 8) Managerial finance is concerned with design and delivery of advice and financial products to individuals, businesses, and governments.</strong></h2>
+<p>a) True b) False </p>
+<h2 id="question-8-managerial-finance-is-concerned-with-design-and-delivery-of-advice-and-financial-products-to-individuals-businesses-and-governments_1"><strong>Question 8) Managerial finance is concerned with design and delivery of advice and financial products to individuals, businesses, and governments.</strong></h2>
+<p>a) True <mark>b) False</mark> </p>
+<h2 id="question-9-a-controller-typically-handles-the-accounting-activities-such-as-tax-management-data-processing-financial-accounting-and-cost-accounting"><strong>Question 9) A controller typically handles the accounting activities, such as tax management, data processing, financial accounting, and cost accounting.</strong></h2>
+<p>a) True </p>
+<h3 id="b-false_2">b) False</h3>
+<p><strong>Question 9) A controller typically handles the accounting activities, such as tax management, data processing, financial accounting, and cost accounting.</strong> </p>
+<p>a) True </p>
+<p>b) False </p>
+<h2 id="question-10-which-of-the-following-is-an-area-of-career-opportunities-in-financial-services"><strong>Question 10) Which of the following is an area of career opportunities in financial services?</strong></h2>
+<p>a) supply chain management b) personal financial planning c) auditing of financial statements d) production planning </p>
+<h2 id="question-10-which-of-the-following-is-an-area-of-career-opportunities-in-financial-services_1"><strong>Question 10) Which of the following is an area of career opportunities in financial services?</strong></h2>
+<p>a) supply chain management <mark>b) personal financial planning</mark> </p>
+<p>c) auditing of financial statements d) production planning </p>
+<h2 id="question-11-a-________-is-responsible-for-evaluating-and-recommending-proposed-long-term-investments"><strong>Question 11) A ________ is responsible for evaluating and recommending proposed long-term investments.</strong></h2>
+<p>a) financial analyst b) credit manager c) pension fund manager d) capital expenditures manager </p>
+<h2 id="question-11-a-________-is-responsible-for-evaluating-and-recommending-proposed-long-term-investments_1"><strong>Question 11) A ________ is responsible for evaluating and recommending proposed long-term investments.</strong></h2>
+<p>a) financial analyst b) credit manager c) pension fund manager <mark>d) capital expenditures manager</mark> </p>
+<h2 id="question-12-which-of-the-following-is-an-area-of-career-opportunities-in-managerial-finance"><strong>Question 12) Which of the following is an area of career opportunities in managerial finance?</strong></h2>
+<p>a) investment </p>
+<p>b) real estate and insurance </p>
+<ul>
+<li>c) capital expenditures management d) personal financial planning </li>
+</ul>
+<h2 id="question-12-which-of-the-following-is-an-area-of-career-opportunities-in-managerial-finance_1"><strong>Question 12) Which of the following is an area of career opportunities in managerial finance?</strong></h2>
+<p>a) investment b) real estate and insurance </p>
+<p><mark>c) capital expenditures management</mark> d) personal financial planning </p>
+<p><strong>Question 14) Which of the following is a duty of a financial manager in a business firm?</strong> </p>
+<p>a) developing marketing plans b) controlling the stock price c) raising financial resources d) auditing financial records </p>
+<p><strong>Question 14) Which of the following is a duty of a financial manager in a business firm?</strong> </p>
+<p>a) developing marketing plans b) controlling the stock price <mark>c) raising financial resources</mark> d) auditing financial records </p>
+<h2 id="question-15-in-partnerships-owners-have-unlimited-liability-and-may-have-to-cover-debts-of-other-less-financially-sound-partners"><strong>Question 15) In partnerships, owners have unlimited liability and may have to cover debts of other less financially sound partners.</strong></h2>
+<p>a) True b) False </p>
+<h2 id="question-15-in-partnerships-owners-have-unlimited-liability-and-may-have-to-cover-debts-of-other-less-financially-sound-partners_1"><strong>Question 15) In partnerships, owners have unlimited liability and may have to cover debts of other less financially sound partners.</strong></h2>
+<p><mark>a) True</mark> b) False </p>
+<p><strong>Question 16) A sole proprietor has unlimited liability; his or her total investment in the business, but not his or her personal assets, can be taken to satisfy creditors.</strong> </p>
+<p>a) True b) False </p>
+<p><strong>Question 16) A sole proprietor has unlimited liability; his or her total investment in the business, but not his or her personal assets, can be taken to satisfy creditors.</strong> </p>
+<p>a) True <mark>b) False</mark> </p>
+<h2 id="question-17-a-treasurer-is-responsible-for-the-firms-accounting-activities-such-as-corporate-accounting-tax-management-financial-accounting-and-cost-accounting"><strong>Question 17) A treasurer is responsible for the firm's accounting activities, such as corporate accounting, tax management, financial accounting, and cost accounting.</strong></h2>
+<p>a) True b) False </p>
+<p><strong>Question 17) A treasurer is responsible for the firm's accounting activities, such as corporate accounting, tax management, financial accounting, and cost accounting.</strong> a) True <mark>b) False</mark> </p>
+<h2 id="question-18-under-which-of-the-following-legal-forms-of-organization-is-ownership-readily-transferable"><strong>Question 18) Under which of the following legal forms of organization is ownership readily transferable?</strong></h2>
+<p>a) sole proprietorships </p>
+<p>b) partnerships </p>
+<p>c) limited partnerships d) corporations </p>
+<h2 id="question-18-under-which-of-the-following-legal-forms-of-organization-is-ownership-readily-transferable_1"><strong>Question 18) Under which of the following legal forms of organization is ownership readily transferable?</strong></h2>
+<p>a) sole proprietorships b) partnerships </p>
+<p>c) limited partnerships <mark>d) corporations</mark> </p>
+<h2 id="question-19-a-major-weakness-of-a-partnership-is"><strong>Question 19) A major weakness of a partnership is</strong></h2>
+<p><strong>________.</strong> </p>
+<p>a) the difficulty in maintaining owners' control b) the difficulty in liquidating or transferring ownership c) the double taxation of income d) its high organizational costs </p>
+<h2 id="question-19-a-major-weakness-of-a-partnership-is_1"><strong>Question 19) A major weakness of a partnership is</strong></h2>
+<p><strong>________.</strong> </p>
+<p>a) the difficulty in maintaining owners' control <mark>b) the difficulty in liquidating or transferring ownership</mark> c) the double taxation of income d) its high organizational costs </p>
+<h2 id="question-20-which-of-the-following-is-a-strength-of-a-corporation"><strong>Question 20) Which of the following is a strength of a corporation?</strong></h2>
+<ul>
+<li>
+<p>a) low taxes </p>
+</li>
+<li>
+<p>b) limited liability </p>
+</li>
+<li>
+<p>c) low organization costs d) less government regulation </p>
+</li>
+</ul>
+<h2 id="question-20-which-of-the-following-is-a-strength-of-a-corporation_1"><strong>Question 20) Which of the following is a strength of a corporation?</strong></h2>
+<p>a) low taxes <mark>b) limited liability</mark> </p>
+<p>c) low organization costs d) less government regulation </p>
+<h2 id="question-21-which-of-the-following-legal-forms-of-organizations-is-characterized-by-unlimited-liability"><strong>Question 21) Which of the following legal forms of organizations is characterized by unlimited liability?</strong></h2>
+<p>a)sole proprietorship b) limited partnership c) corporation d) C-corporation </p>
+<h2 id="question-21-which-of-the-following-legal-forms-of-organizations-is-characterized-by-unlimited-liability_1"><strong>Question 21) Which of the following legal forms of organizations is characterized by unlimited liability?</strong></h2>
+<p>a) <mark>sole proprietorship</mark> b) limited partnership c) corporation d) C-corporation </p>
+<h2 id="question-22-which-of-the-following-is-true-of-sole-proprietorships-and-corporations"><strong>Question 22) Which of the following is true of sole proprietorships and corporations?</strong></h2>
+<p>a) It is difficult to transfer ownership of corporations compared to that of sole proprietorships. </p>
+<p>B) Income from both forms of organizations are taxed only at the corporate level. </p>
+<p>C) Both sole proprietorships and corporations are equally scrutinized and regulated by government bodies. D) In sole proprietorships, owners have unlimited liability; whereas, in corporations, owners have limited liability. </p>
+<h2 id="question-22-which-of-the-following-is-true-of-sole-proprietorships-and-corporations_1"><strong>Question 22) Which of the following is true of sole proprietorships and corporations?</strong></h2>
+<p>a) It is difficult to transfer ownership of corporations compared to that of sole proprietorships. </p>
+<p>B) Income from both forms of organizations are taxed only at the corporate level. </p>
+<p>C) Both sole proprietorships and corporations are equally scrutinized and regulated by government bodies. <mark>D) In sole proprietorships, owners have unlimited liability; whereas, in corporations, owners have limited liability.</mark> </p>
+<p><strong>Question 23) When considering a firm's financial decision alternative, financial managers should accept only those actions that are expected to increase the firm's profitability.</strong> </p>
+<p>a) True B) False </p>
+<p><strong>Question 23) When considering a firm's financial decision alternative, financial managers should accept only those actions that are expected to increase the firm's profitability.</strong> a) True <mark>B) False</mark> </p>
+<h2 id="question-24-the-wealth-of-corporate-owners-is-measured-by-the-share-price-of-the-stock"><strong>Question 24) The wealth of corporate owners is measured by the share price of the stock.</strong></h2>
+<p>a) True B) False </p>
+<h2 id="question-24-the-wealth-of-corporate-owners-is-measured-by-the-share-price-of-the-stock_1"><strong>Question 24) The wealth of corporate owners is measured by the share price of the stock.</strong></h2>
+<p>a) <mark>True</mark> B) False </p>
+<p><strong>Question 25) Risk, the magnitude and timing of cash flows are the key determinants of share price, which represent the wealth of the owners in the firm.</strong> </p>
+<p>a) True B) False </p>
+<p><strong>Question 25) Risk, the magnitude and timing of cash flows are the key determinants of share price, which represent the wealth of the owners in the firm.</strong> </p>
+<p>a) <mark>True</mark> B) False </p>
+<h2 id="question-26-the-profit-maximization-goal-ignores-the-timing-of-returns-does-not-directly-consider-cash-flows-and-ignores-risk"><strong>Question 26) The profit maximization goal ignores the timing of returns, does not directly consider cash flows and ignores risk.</strong></h2>
+<p>a) True B) False </p>
+<h2 id="question-26-the-profit-maximization-goal-ignores-the-timing-of-returns-does-not-directly-consider-cash-flows-and-ignores-risk_1"><strong>Question 26) The profit maximization goal ignores the timing of returns, does not directly consider cash flows and ignores risk.</strong></h2>
+<p>a) <mark>True</mark> B) False </p>
+<p><strong>Question 27) The primary goal of a financial manager is ________.</strong> </p>
+<p>a) minimizing risk B) maximizing profit C) maximizing wealth D) minimizing return </p>
+<p><strong>Question 27) The primary goal of a financial manager is ________.</strong> </p>
+<p>a) minimizing risk B) maximizing profit <mark>C) maximizing wealth</mark> D) minimizing return </p>
+<h2 id="question-28-the-wealth-of-the-owners-of-a-corporation-is-represented-by-________"><strong>Question 28) The wealth of the owners of a corporation is represented by ________.</strong></h2>
+<ul>
+<li>
+<p>a) profits </p>
+</li>
+<li>
+<p>b) earnings per share </p>
+</li>
+</ul>
+<p>c) share value d) cash flow </p>
+<h2 id="question-28-the-wealth-of-the-owners-of-a-corporation-is-represented-by-_________1"><strong>Question 28) The wealth of the owners of a corporation is represented by ________.</strong></h2>
+<p>a) profits </p>
+<p>b) earnings per share <mark>c) share value</mark> d) cash flow </p>
+<p><strong>Question 29) When considering a firm's financial decision alternative, financial managers should accept only those actions that are expected to maximize shareholder value.</strong> </p>
+<p>a) True b) False </p>
+<p><strong>Question 29) When considering a firm's financial decision alternative, financial managers should accept only those actions that are expected to maximize shareholder value.</strong> </p>
+<p>a) <mark>True</mark> b) False </p>
+<h2 id="question-30-stockholders-expect-to-earn-higher-rates-of-return-on-investments-with-lower-risk-and-lower-rates-of-return-on-investments-with-higher-risk"><strong>Question 30) Stockholders expect to earn higher rates of return on investments with lower risk and lower rates of return on investments with higher risk.</strong></h2>
+<p>a) True b) False </p>
+<p><strong>Question 30) Stockholders expect to earn higher rates of return on investments with lower risk and lower rates of return on investments with higher risk.</strong> </p>
+<p>a) True <mark>b) False</mark> </p>
+<p><strong>Question 31) Wealth maximization as the goal of a firm implies enhancing the wealth of ________.</strong> </p>
+<p>a) the auditors </p>
+<p>b) the creditors </p>
+<p>c) the federal reserve d) the firm's stockholders </p>
+<p><strong>Question 31) Wealth maximization as the goal of a firm implies enhancing the wealth of ________.</strong> </p>
+<p>a) the auditors b) the creditors c) the federal reserve </p>
+<p><mark>d) the firm's stockholders</mark> </p>
+<h2 id="question-32-the-amount-earned-during-the-accounting-period-on-each-outstanding-share-of-common-stock-is-called-________"><strong>Question 32) The amount earned during the accounting period on each outstanding share of common stock is called ________.</strong></h2>
+<ul>
+<li>
+<p>a) dividend per share </p>
+</li>
+<li>
+<p>b) earnings per share </p>
+</li>
+<li>
+<p>c) net profits after taxes d) book value per share </p>
+</li>
+</ul>
+<h2 id="question-32-the-amount-earned-during-the-accounting-period-on-each-outstanding-share-of-common-stock-is-called-_________1"><strong>Question 32) The amount earned during the accounting period on each outstanding share of common stock is called ________.</strong></h2>
+<ul>
+<li>
+<p>a) dividend per share b) earnings per share </p>
+</li>
+<li>
+<p>c) net profits after taxes d) book value per share </p>
+</li>
+</ul>
+<h2 id="question-33-profit-maximization-as-the-goal-of-the-firm-is-not-ideal-because________"><strong>Question 33) Profit maximization as the goal of the firm is not ideal because________.</strong></h2>
+<ul>
+<li>a) profits are only accounting measures b) cash flows are more representative of financial strength c) profit maximization does not consider risk </li>
+</ul>
+<p>d) profits today are less desirable than profits earned in future years </p>
+<h2 id="question-33-profit-maximization-as-the-goal-of-the-firm-is-not-ideal-because_________1"><strong>Question 33) Profit maximization as the goal of the firm is not ideal because________.</strong></h2>
+<p>a) profits are only accounting measures b) cash flows are more representative of financial strength <mark>c) profit maximization does not consider risk</mark> </p>
+<p>d) profits today are less desirable than profits earned in future years </p>
+<h2 id="question-34-the-key-variables-in-the-owner-wealth-maximization-process-are-________"><strong>Question 34) The key variables in the owner wealth maximization process are ________.</strong></h2>
+<p>a) market risk premium and risk b) cash flows and risk </p>
+<ul>
+<li>c) risk-free rate and share price d) total assets and risk </li>
+</ul>
+<h2 id="question-34-the-key-variables-in-the-owner-wealth-maximization-process-are-_________1"><strong>Question 34) The key variables in the owner wealth maximization process are ________.</strong></h2>
+<p>a) market risk premium and risk <mark>b) cash flows and risk</mark> </p>
+<ul>
+<li>c) risk-free rate and share price d) total assets and risk </li>
+</ul>
+<h2 id="question-35-which-of-the-following-is-true-of-a-cash-flow"><strong>Question 35) Which of the following is true of a cash flow?</strong></h2>
+<p>a) Profits do not necessarily result in cash flows available to the stockholders. </p>
+<p>b) It is guaranteed that the board of directors will increase dividends when net cash flows increase. </p>
+<p>c) A firm's income statement will never show a positive profit when its cash outflows exceed its cash inflows. d) An increase in revenue will always result in an increase in cash flow. </p>
+<h2 id="question-35-which-of-the-following-is-true-of-a-cash-flow_1"><strong>Question 35) Which of the following is true of a cash flow?</strong></h2>
+<p>a) <mark>Profits do not necessarily result in cash flows available to the stockholders.</mark> b) It is guaranteed that the board of directors will increase dividends when net cash flows increase. c) A firm's income statement will never show a positive profit when its cash outflows exceed its cash inflows. d) An increase in revenue will always result in an increase in cash flow. </p>
+<h2 id="question-36-marginal-cost-benefit-analysis-states-that-financial-decisions-should-be-made-and-actions-should-be-taken-only-when-the-added-benefits-exceed-the-added-costs"><strong>Question 36) Marginal cost-benefit analysis states that financial decisions should be made and actions should be taken only when the added benefits exceed the added costs.</strong></h2>
+<p>a) True b) False </p>
+<p><strong>Question 36) Marginal cost-benefit analysis states that financial decisions should be made and actions should be taken only when the added benefits exceed the added costs.</strong> </p>
+<p>a) <mark>True</mark> b) False </p>
+<p><strong>Question 37) The treasurer typically manages a firm's cash, investing surplus funds when available and securing outside financing when needed.</strong> </p>
+<p>a)True b)False </p>
+<p><strong>Question 37) The treasurer typically manages a firm's cash, investing surplus funds when available and securing outside financing when needed.</strong> </p>
+<p><mark>a) True</mark> b) False </p>
+<h2 id="question-38-the-accrual-method-recognizes-revenue-at-the-point-of-sale-and-recognizes-expenses-when-incurred"><strong>Question 38) The accrual method recognizes revenue at the point of sale and recognizes expenses when incurred.</strong></h2>
+<p>a)True b)False </p>
+<h2 id="question-38-the-accrual-method-recognizes-revenue-at-the-point-of-sale-and-recognizes-expenses-when-incurred_1"><strong>Question 38) The accrual method recognizes revenue at the point of sale and recognizes expenses when incurred.</strong></h2>
+<p><mark>a) True</mark> b) False </p>
+<p><strong>Question 39) A treasurer is commonly responsible for handling ________.</strong> </p>
+<p>a) tax management </p>
+<p>b) corporate accounting </p>
+<p>c) investing surplus funds </p>
+<p>d) cost accounting </p>
+<p><strong>Question 39) A treasurer is commonly responsible for handling ________.</strong> </p>
+<p>a) tax management b) corporate accounting </p>
+<p><mark>c) investing surplus funds</mark> </p>
+<p>d) cost accounting </p>
+<p><strong>Question 40) A ________ is responsible for the firm's accounting activities, such as corporate accounting, tax management, financial accounting, and cost accounting.</strong> </p>
+<p>a) treasurer </p>
+<p>B) controller </p>
+<ul>
+<li>C) foreign exchange manager </li>
+</ul>
+<p>D) pension fund manager </p>
+<p><strong>Question 40) A ________ is responsible for the firm's accounting activities, such as corporate accounting, tax management, financial accounting, and cost accounting.</strong> a) treasurer </p>
+<p><mark>B) controller</mark> </p>
+<ul>
+<li>C) foreign exchange manager </li>
+</ul>
+<p>D) pension fund manager </p>
+<h2 id="question-41-which-of-the-following-is-true-of-accrual-basis-accounting"><strong>Question 41) Which of the following is true of accrual basis accounting?</strong></h2>
+<p>a) Expenses are recognized either when they are incurred or cash is paid. b) Revenue is recognized when a customer pays cash. c) Expenses are recognized when they are incurred. d) Revenue is recognized when a customer pays cash or shows interest to purchase the product or service. </p>
+<h2 id="question-41-which-of-the-following-is-true-of-accrual-basis-accounting_1"><strong>Question 41) Which of the following is true of accrual basis accounting?</strong></h2>
+<p>a) Expenses are recognized either when they are incurred or cash is paid. b) Revenue is recognized when a customer pays cash. <mark>c) Expenses are recognized when they are incurred.</mark> d) Revenue is recognized when a customer pays cash or shows interest to purchase the product or service. </p>
+<p><strong>Question 42) A corporate controller is an officer responsible for a firm's financial activities such as financial planning and fund raising, making capital expenditure decisions, and managing cash, credit, the pension fund, and foreign exchange.</strong> </p>
+<p>a) True. b)False </p>
+<p><strong>Question 42) A corporate controller is an officer responsible for a firm's financial activities such as financial planning and fund raising, making capital expenditure decisions, and managing cash, credit, the pension fund, and foreign exchange.</strong> </p>
+<p>a) True. <mark>b)False</mark> </p>
+<h2 id="question-43-a-corporate-treasurer-typically-handles-both-the-cost-accounting-and-financial-accounting"><strong>Question 43) A corporate treasurer typically handles both the cost accounting and financial accounting.</strong></h2>
+<p>a) True. b)False </p>
+<h2 id="question-43-a-corporate-treasurer-typically-handles-both-the-cost-accounting-and-financial-accounting_1"><strong>Question 43) A corporate treasurer typically handles both the cost accounting and financial accounting.</strong></h2>
+<p>a) True. <mark>b)False</mark> </p>
+<h2 id="question-44-which-of-the-following-is-true-of-cash-basis-accounting"><strong>Question 44) Which of the following is true of cash basis accounting?</strong></h2>
+<p>a) All credit sales will be recorded as revenue. </p>
+<ul>
+<li>
+<p>b) Revenue is recognized when a customer pays cash. </p>
+</li>
+<li>
+<p>c) Expenses are recognized when they are incurred. d) Accounts receivable and accounts payable can never be zero. </p>
+</li>
+</ul>
+<h2 id="question-44-which-of-the-following-is-true-of-cash-basis-accounting_1"><strong>Question 44) Which of the following is true of cash basis accounting?</strong></h2>
+<p>a) All credit sales will be recorded as revenue. <mark>b) Revenue is recognized when a customer pays cash.</mark> </p>
+<ul>
+<li>c) Expenses are recognized when they are incurred. d) Accounts receivable and accounts payable can never be zero. </li>
+</ul>
+<h2 id="question-45-which-of-the-following-is-the-responsibility-of-a-finance-manager"><strong>Question 45) Which of the following is the responsibility of a finance manager?</strong></h2>
+<p>a) processing purchase orders and invoices b) ensuring accounts payable are paid on time c) preparing the monthly income statement d) analyzing the capital needs of the firm </p>
+<h2 id="question-45-which-of-the-following-is-the-responsibility-of-a-finance-manager_1"><strong>Question 45) Which of the following is the responsibility of a finance manager?</strong></h2>
+<p>a) processing purchase orders and invoices b) ensuring accounts payable are paid on time c) preparing the monthly income statement <mark>d) analyzing the capital needs of the firm</mark> </p>
+<h2 id="question-46-the-primary-economic-principle-used-in-managerial-finance-is-________"><strong>Question 46) The primary economic principle used in managerial finance is ________.</strong></h2>
+<p>a) purchase power parity </p>
+<ul>
+<li>
+<p>b) asset pricing theory </p>
+</li>
+<li>
+<p>c) Porter's theory of five forces d) marginal cost-benefit analysis </p>
+</li>
+</ul>
+<h2 id="question-46-the-primary-economic-principle-used-in-managerial-finance-is-_________1"><strong>Question 46) The primary economic principle used in managerial finance is ________.</strong></h2>
+<p>a) purchase power parity b) asset pricing theory c) Porter's theory of five forces <mark>d) marginal cost-benefit analysis</mark> </p>
+<p><strong>Question 47) Johnson, Inc. has just ended the calendar year making a sale in the amount of $10,000 of merchandise purchased during the year at a total cost of $7,000. Although the firm paid in full for the merchandise during the year, it is yet to collect at year end from the customer. The net profit and cash flow from this sale for the year are ________.</strong> </p>
+<p>a) $3,000 and $10,000, respectively b) $3,000 and -$7,000, respectively c) $7,000 and -$3,000, respectively d) $3,000 and $7,000, respectively </p>
+<p><strong>Question 47) Johnson, Inc. has just ended the calendar year making a sale in the amount of $10,000 of merchandise purchased during the year at a total cost of $7,000. Although the firm paid in full for the merchandise during the year, it is yet to collect at year end from the customer. The net profit and cash flow from this sale for the year are ________.</strong> </p>
+<p>a) $3,000 and $10,000, respectively <mark>b) $3,000 and -$7,000, respectively</mark> c) $7,000 and -$3,000, respectively d) $3,000 and $7,000, respectively </p>
+<p><strong>Question 48) A firm has just ended its calendar year making a sale in the amount of $150,000 of merchandise purchased during the year at a total cost of $112,500. Although the firm paid in full for the merchandise during the year, it is yet to collect at year end from the customer. The net profit and cash flow from this sale for the year are ________.</strong> </p>
+<ul>
+<li>a) $0 and $150,000, respectively B) $37,500 and -$150,000, respectively C) $37,500 and -$112,500, respectively D) $150,000 and $112,500, respectively </li>
+</ul>
+<p><strong>Question 48) A firm has just ended its calendar year making a sale in the amount of $150,000 of merchandise purchased during the year at a total cost of $112,500. Although the firm paid in full for the merchandise during the year, it is yet to collect at year end from the customer. The net profit and cash flow from this sale for the year are ________.</strong> </p>
+<p>a) $0 and $150,000, respectively B) $37,500 and -$150,000, respectively <mark>C) $37,500 and -$112,500, respectively</mark> D) $150,000 and $112,500, respectively </p>
+<h2 id="question-49-by-concentrating-on-cash-flows-within-a-firm-the-financial-manager-should-be-able-to-________"><strong>Question 49) By concentrating on cash flows within a firm, the financial manager should be able to ________.</strong></h2>
+<ul>
+<li>a) prepare tax returns b) control the share price </li>
+</ul>
+<p>c) avoid insolvency d) maintain public relations </p>
+<h2 id="question-49-by-concentrating-on-cash-flows-within-a-firm-the-financial-manager-should-be-able-to-_________1"><strong>Question 49) By concentrating on cash flows within a firm, the financial manager should be able to ________.</strong></h2>
+<p>a) prepare tax returns </p>
+<ul>
+<li>b) control the share price </li>
+</ul>
+<p><mark>c) avoid insolvency</mark> d) maintain public relations </p>
+<p><strong>Question 50) Marginal analysis states that financial decisions should be made and actions should be taken only when ________.</strong> </p>
+<ul>
+<li>a) marginal revenue equals marginal cost B) benefits equal costs C) added benefits exceed added costs D) added benefits are greater than zero </li>
+</ul>
+<p><strong>Question 50) Marginal analysis states that financial decisions should be made and actions should be taken only when ________.</strong> </p>
+<p>a) marginal revenue equals marginal cost B) benefits equal costs <mark>C) added benefits exceed added costs</mark> D) added benefits are greater than zero </p>
+<p><strong>Question 51) A firm has just ended its calendar year making a sale in the amount of $200,000 of merchandise purchased during the year at a total cost of $150,500. Although the firm paid in full for the merchandise during the year, it is yet to collect at year end from the customer. The possible problem this firm may face is ________.</strong> </p>
+<ul>
+<li>
+<p>a) high taxes </p>
+</li>
+<li>
+<p>b) lack of cash flow </p>
+</li>
+<li>
+<p>c) inability to receive credit d) high leverage </p>
+</li>
+</ul>
+<p><strong>Question 51) A firm has just ended its calendar year making a sale in the amount of $200,000 of merchandise purchased during the year at a total cost of $150,500. Although the firm paid in full for the merchandise during the year, it is yet to collect at year end from the customer. The possible problem this firm may face is ________.</strong> </p>
+<ul>
+<li>a) high taxes </li>
+</ul>
+<p><mark>b) lack of cash flow</mark> </p>
+<ul>
+<li>c) inability to receive credit d) high leverage </li>
+</ul>
+<h2 id="question-52-a-financial-managers-primary-activities-include-making-investment-and-financing-decisions"><strong>Question 52) A financial manager's primary activities include making investment and financing decisions.</strong></h2>
+<p>a) True b) False </p>
+<h2 id="question-52-a-financial-managers-primary-activities-include-making-investment-and-financing-decisions_1"><strong>Question 52) A financial manager's primary activities include making investment and financing decisions.</strong></h2>
+<p><mark>a) True</mark> b) False </p>
+<p><strong>Question 53) Investment decisions generally refer to the items that appear on the________.</strong> </p>
+<ul>
+<li>
+<p>a) left-hand side of the balance sheet, and financing decisions relate to the items on the right-hand side B) right-hand side of the balance sheet, and financing decisions relate to the items on the left-hand side </p>
+</li>
+<li>
+<p>C) right-hand side of the balance sheet, and financing decisions relate to the items on the income statement </p>
+</li>
+<li>
+<p>D) left-hand side of the balance sheet, and financing decisions relate to the items on the income statement </p>
+</li>
+</ul>
+<p><strong>Question 53) Investment decisions generally refer to the items that appear on the________.</strong> </p>
+<ul>
+<li>
+<p><mark>a) left-hand side of the balance sheet, and financing decisions relate to</mark> the items on the right-hand side B) right-hand side of the balance sheet, and financing decisions relate to the items on the left-hand side </p>
+</li>
+<li>
+<p>C) right-hand side of the balance sheet, and financing decisions relate to the items on the income statement </p>
+</li>
+<li>
+<p>D) left-hand side of the balance sheet, and financing decisions relate to the items on the income statement </p>
+</li>
+</ul>
+<h2 id="question-54-which-of-the-following-is-one-of-the-key-activities-of-a-financial-manager"><strong>Question 54) Which of the following is one of the key activities of a financial manager?</strong></h2>
+<ul>
+<li>a) making financing decisions </li>
+</ul>
+<p>b) managing cost accounting </p>
+<ul>
+<li>c) managing financial accounting d) making legal policy decisions </li>
+</ul>
+<h2 id="question-54-which-of-the-following-is-one-of-the-key-activities-of-a-financial-manager_1"><strong>Question 54) Which of the following is one of the key activities of a financial manager?</strong></h2>
+<p><mark>a) making financing decisions</mark> </p>
+<ul>
+<li>
+<p>b) managing cost accounting </p>
+</li>
+<li>
+<p>c) managing financial accounting d) making legal policy decisions </p>
+</li>
+</ul>
+<p><strong>Question 55) The primary activity of a financial manager is ________.</strong> </p>
+<ul>
+<li>
+<p>a) analyzing accrued earnings b) making an investment decision </p>
+</li>
+<li>
+<p>c) preparing organization charts d) auditing financial statements </p>
+</li>
+</ul>
+<p><strong>Question 55) The primary activity of a financial manager is ________.</strong> </p>
+<p>a) analyzing accrued earnings b) making an investment decision </p>
+<p>c) preparing organization charts d) auditing financial statements </p>
+<h2 id="question-56-which-of-the-following-activities-of-a-finance-manager-determines-the-types-of-assets-the-firm-holds"><strong>Question 56) Which of the following activities of a finance manager determines the types of assets the firm holds?</strong></h2>
+<ul>
+<li>
+<p>a) budget allocation </p>
+</li>
+<li>
+<p>b) investment decisions </p>
+</li>
+<li>
+<p>c) financing decisions d) analyzing and planning cash flows </p>
+</li>
+</ul>
+<h2 id="question-56-which-of-the-following-activities-of-a-finance-manager-determines-the-types-of-assets-the-firm-holds_1"><strong>Question 56) Which of the following activities of a finance manager determines the types of assets the firm holds?</strong></h2>
+<ul>
+<li>
+<p>a) budget allocation b) investment decisions </p>
+</li>
+<li>
+<p>c) financing decisions d) analyzing and planning cash flows </p>
+</li>
+</ul>
+<p><strong>Question 57) Making financing decisions includes ________.</strong> </p>
+<ul>
+<li>a) determining the appropriate mix of short-term and long-term financing </li>
+</ul>
+<p>b) deciding on which individual securities to select for investment c) analyzing quarterly budget and performance reports d) improving the productivity of manufacturing products </p>
+<p><strong>Question 57) Making financing decisions includes ________.</strong> </p>
+<p><mark>a) determining the appropriate mix of short-term and long-term</mark> financing </p>
+<ul>
+<li>b) deciding on which individual securities to select for investment c) analyzing quarterly budget and performance reports d) improving the productivity of manufacturing products </li>
+</ul>
+<p><strong>Question 58) Which of the following activities of a finance manager determines how the firm raises money to pay for the assets in which it invests?</strong> </p>
+<p>a) financial analysis and planning b) investment decisions </p>
+<p>c) financing decisions d) analyzing and planning cash flows </p>
+<p><strong>Question 58) Which of the following activities of a finance manager determines how the firm raises money to pay for the assets in which it invests?</strong> </p>
+<p>a) financial analysis and planning b) investment decisions <mark>c) financing decisions</mark> </p>
+<p>d) analyzing and planning cash flows </p>
+<h2 id="question-59-a-financial-managers-investment-decisions-determine-________"><strong>Question 59) A financial manager's investment decisions determine ________.</strong></h2>
+<p>a) both the mix and the type of assets found on the firm's balance sheet b) both the mix and the type of liabilities found on the firm's balance sheet </p>
+<ul>
+<li>
+<p>c) both the mix and the type of assets and liabilities found on the firm's balance sheet </p>
+</li>
+<li>
+<p>d) both the mix and the type of short-term and long-term financing </p>
+</li>
+</ul>
+<h2 id="question-59-a-financial-managers-investment-decisions-determine-_________1"><strong>Question 59) A financial manager's investment decisions determine ________.</strong></h2>
+<p><mark>a) both the mix and the type of assets found on the firm's balance sheet</mark> b) both the mix and the type of liabilities found on the firm's balance sheet </p>
+<p>c) both the mix and the type of assets and liabilities found on the firm's balance sheet d) both the mix and the type of short-term and long-term financing </p>
+<h2 id="question-60-a-financial-managers-financing-decisions-determine-________"><strong>Question 60) A financial manager's financing decisions determine ________.</strong></h2>
+<p>a) both the mix and the type of assets found on the firm's balance sheet b) the most appropriate mix of short-term and long-term financing c) both the mix and the type of assets and liabilities found on the firm's balance sheet </p>
+<ul>
+<li>d) the proportion of the firm's earnings to be paid as dividend </li>
+</ul>
+<p><strong>Question 60) A financial manager's financing decisions determine ________.</strong> </p>
+<p>a) both the mix and the type of assets found on the firm's balance sheet <mark>b) the most appropriate mix of short-term and long-term financing</mark> c) both the mix and the type of assets and liabilities found on the firm's balance sheet </p>
+<p>d) the proportion of the firm's earnings to be paid as dividend </p>
+<p><strong>THANK YOU</strong> </p>
+  <nav class="pager"><a class="pager-prev" href="lecture-9.html"><small>Previous</small>Lecture 9 · International Finance</a><a class="pager-next" href="tutorial-2.html"><small>Next</small>Tutorial 2</a></nav>
+</article>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

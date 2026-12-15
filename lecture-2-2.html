@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecture 2 · Part 2 · FIN211 Study Hub</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📘</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+
+<script>
+(function(){try{var t=localStorage.getItem('theme');
+if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
+</head>
+<body class="">
+<div class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Open menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a class="topbar-brand" href="index.html">FIN211 <span>Study Hub</span></a>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+</div>
+<div class="backdrop" id="backdrop"></div>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">F</span>
+      <span class="brand-text"><strong>FIN211</strong><small>Corporate Finance</small></span>
+    </a>
+    <div class="filter-box">
+      <input id="navFilter" type="search" placeholder="Filter topics…" autocomplete="off">
+    </div>
+    <nav class="nav-root">
+      <div class="nav-group" data-group><h3>Start here</h3><div class="nav">
+<a class="nav-link" href="formulas.html">Formulas</a>
+<a class="nav-link" href="definitions.html">Definitions</a>
+</div></div>
+<div class="nav-group" data-group><h3>Lectures</h3><div class="nav">
+<a class="nav-link" href="handout-1.html">Handout · Introduction</a>
+<a class="nav-link" href="lecture-2-1.html">Lecture 2 · Part 1</a>
+<a class="nav-link active" href="lecture-2-2.html">Lecture 2 · Part 2</a>
+<a class="nav-link" href="lecture-2-problems.html">Lecture 2 · Problems</a>
+<a class="nav-link" href="lecture-3.html">Lecture 3 · Ratio Analysis</a>
+<a class="nav-link" href="lecture-4.html">Lecture 4 · Cash Flow</a>
+<a class="nav-link" href="lecture-5-6.html">Lecture 5 & 6 · Stock Valuation</a>
+<a class="nav-link" href="lecture-7.html">Lecture 7 · Bonds & TVM</a>
+<a class="nav-link" href="lecture-8.html">Lecture 8 · Capital Budgeting</a>
+<a class="nav-link" href="lecture-9.html">Lecture 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Tutorials</h3><div class="nav">
+<a class="nav-link" href="tutorial-1.html">Tutorial 1</a>
+<a class="nav-link" href="tutorial-2.html">Tutorial 2</a>
+<a class="nav-link" href="tutorial-3.html">Tutorial 3</a>
+<a class="nav-link" href="tutorial-4.html">Tutorial 4</a>
+<a class="nav-link" href="tutorial-5.html">Tutorial 5</a>
+<a class="nav-link" href="tutorial-6.html">Tutorial 6</a>
+<a class="nav-link" href="tutorial-7.html">Tutorial 7 · Bonds</a>
+<a class="nav-link" href="tutorial-8.html">Tutorial 8 · Capital Budgeting</a>
+<a class="nav-link" href="tutorial-9.html">Tutorial 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Practice & Answers</h3><div class="nav">
+<a class="nav-link" href="question-1a-answers.html">Question 1A · Answers</a>
+<a class="nav-link" href="quiz-1b-answers.html">Quiz 1B · Answers</a>
+<a class="nav-link" href="revision-questions.html">Revision Questions</a>
+<a class="nav-link" href="formula-sheet.html">Formula Sheet</a>
+</div></div>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" id="themeBtnSide">
+        <span class="dot"></span> Theme
+      </button>
+      <p>Study materials compiled from ECU course files.</p>
+    </div>
+  </aside>
+  <main>
+    <div class="content-toolbar">
+  <nav class="crumbs"><a href="index.html">Hub</a><span>/</span><span>Lecture 2 · Part 2</span></nav>
+</div>
+    
+<article class="content">
+  <header class="page-head">
+    <h1>Lecture 2 · Part 2</h1>
+    <p class="page-meta">Source: Lecture 2- 2.md · 1,315 words · ~7 min read</p>
+  </header>
+  
+  <p>Lecture 2 Part 2 </p>
+<h2 id="financial-statement-analysis"><strong>Financial Statement Analysis</strong></h2>
+<p>2 <u>59</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>43</strong> </p>
+<h5 id="the-financial-detective"><strong>The Financial Detective</strong></h5>
+<p>Financial statements provide evidence; analysis converts evidence into decisions. </p>
+<!-- Start of picture text -->
+<p>Financial statements provide evidence; analysis converts evidence into decisions.<br>INCOME STATEMENT BALANCE SHEET CASH FLOW STATEMENT<br>Is the firm profitable? Is the firm financially strong? Is the firm generating cash?<br>FINANCIAL STATEMENT<br>ANALYSIS<br>INVESTOR BANK CFO<br>Invest? Lend? What must we fix?<br>DATA  →  ANALYSIS  →  INTERPRETATION  →  DECISION<br><!-- End of picture text --></p>
+<p>FIN211 • Financial Statement Analysis </p>
+<h5 id="same-profit-same-financial-health"><strong>Same Profit. Same Financial Health?</strong></h5>
+<p>Mini-case: analyze before you define financial statement analysis. </p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><strong>Indicator</strong></th>
+<th><strong>Company A</strong></th>
+<th><strong>Company B</strong></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>Decision 1</strong></td>
+</tr>
+<tr>
+<td><strong>Sales</strong></td>
+<td>EGP 100m</td>
+<td>EGP 100m</td>
+<td>Which company would you lend money<br>to?</td>
+</tr>
+<tr>
+<td><strong>Net Income</strong></td>
+<td>EGP 10m</td>
+<td>EGP 10m</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Operating Cash Flow</strong></td>
+<td>EGP 15m</td>
+<td>− EGP 3m</td>
+<td><strong>Decision 2</strong></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td>Which company would you invest in?</td>
+</tr>
+<tr>
+<td><strong>Current Ratio</strong></td>
+<td>2.1</td>
+<td>0.8</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Debt Ratio</strong></td>
+<td>35%</td>
+<td>72%</td>
+<td><strong>Professor Prompt</strong></td>
+</tr>
+<tr>
+<td><strong>ROE</strong></td>
+<td>14%</td>
+<td>28%</td>
+<td>Which ratios support your answer—and what<br>additional information would you request?</td>
+</tr>
+</tbody>
+</table></div>
+<p>FIN211 • Financial Statement Analysis </p>
+<h5 id="five-questions-every-financial-analyst-must-ask"><strong>Five Questions Every Financial Analyst Must Ask</strong></h5>
+<!-- Start of picture text -->
+<p>Use this map throughout the chapter; highlight the relevant branch as each ratio family is introduced.<br>Is it efficient?<br>Can it pay? ACTIVITY Can it survive its debt?<br>LIQUIDITY SOLVENCY / LEVERAGE<br>FINANCIAL<br>HEALTH<br>Can it generate profit? How does the market value it?<br>PROFITABILITY MARKET RATIOS<br>ANALYSIS → FINANCIAL DECISION<br><!-- End of picture text --></p>
+<p>FIN211 • Financial Statement Analysis </p>
+<h5 id="what-will-you-be-able-to-decide"><strong>What Will You Be Able to Decide?</strong></h5>
+<p>Learning objectives organized as analyst questions—not as a memorization list. </p>
+<p><strong>Purpose &amp; limitations LO1</strong> What can financial statements tell us—and what can’t they tell us? </p>
+<h6 id="the-analysts-logic"><strong>THE ANALYST’S LOGIC</strong></h6>
+<p><strong>Horizontal &amp; vertical analysis LO2</strong> What is changing inside the company? </p>
+<p><strong>Financial ratios LO3</strong> How healthy is the company? </p>
+<p><strong>Interpretation LO4</strong> Why did the ratios change? </p>
+<p><strong>DATA</strong> ↓ <strong>ANALYSIS</strong> </p>
+<p>↓ <strong>INTERPRETATION</strong> ↓ <strong>DECISION</strong> </p>
+<p><strong>LO5</strong> </p>
+<p><strong>Financial decision</strong> What should the investor, creditor, or CFO do? </p>
+<p><em>“Accounting tells us what happened. Financial analysis asks why, whether it is sustainable, and what decision we should make.”</em> </p>
+<p>FIN211 • Financial Statement Analysis </p>
+<p><strong>Chapter 2 — AI in Finance</strong> </p>
+<p>AI-supported ratio analysis </p>
+<p><strong>Trend analysis Peer benchmarking Narrative generation</strong> Explain the drivers of a 3–5 year ratio Compare a company with selected Turn ratio movements into a concise trend. peers using consistent definitions. analyst-style memo. </p>
+<h6 id="instructor-guided-ai-prompt"><strong>Instructor-guided AI prompt</strong></h6>
+<p>Give AI the ratio table and ask: “What are three plausible operational causes of the deterioration, and what evidence would confirm each cause?” </p>
+<p>Professional rule: AI supports analysis; it does not replace financial judgment, source verification, or ethical responsibility. </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>40</strong> </p>
+<h6 id="financial-analysis-dashboard"><strong>Financial Analysis Dashboard</strong></h6>
+<p>Move from statements to a decision </p>
+<!-- Start of picture text -->
+<p>Liquidity Profitability<br>Can the firm meet short-term  Does it create earnings from<br>obligations? Financial Health sales/assets/equity?<br>Solvency Efficiency<br>Can it survive and service debt long  How effectively are assets and working<br>term? capital used?<br><!-- End of picture text --></p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>41</strong> </p>
+<p><strong>Chapter 2 — Financial Statement Analysis</strong> </p>
+<p>Learning objectives and applied AI </p>
+<h6 id="by-the-end-of-this-chapter-students-should-be-able-to"><strong>By the end of this chapter, students should be able to:</strong></h6>
+<p><strong>1</strong> </p>
+<p>Explain the purpose and limitations of financial statement analysis. </p>
+<blockquote>
+<p><strong>2</strong> Prepare and interpret vertical (common-size) and horizontal (trend) analysis. </p>
+<p><strong>3</strong> Calculate and interpret liquidity, solvency, profitability, efficiency, and market ratios. </p>
+</blockquote>
+<p><strong>4</strong> </p>
+<p>Link ratio movements to operating and financing decisions. </p>
+<p><strong>5</strong> </p>
+<p>Form a balanced investment or credit conclusion using multiple indicators. </p>
+<h6 id="ai-application"><strong>AI APPLICATION</strong></h6>
+<p>AI can benchmark ratios, identify trends, generate peer comparisons, and surface anomalies—but students must verify peer definitions and accounting comparability. </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>42</strong> </p>
+<!-- Start of picture text -->
+<p>1 Explain the purpose and limitations of financial statement analysis.<br><!-- End of picture text --></p>
+<h6 id="financial-statement-analysis_1"><strong>Financial Statement Analysis</strong></h6>
+<ul>
+<li>Financial statement analysis is the process of analyzing the company’s financial statement for the purpose of decision-making. </li>
+</ul>
+<!-- Start of picture text -->
+<p>Purpose<br><!-- End of picture text --></p>
+<ul>
+<li>The purpose is to assess the financial condition of the firm being analyzed. It helps in assessing the firm’s financial performance the same way the outside investor would assess it. </li>
+</ul>
+<p>10 </p>
+<p><u>60</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>44</strong> </p>
+<p><strong>1</strong> </p>
+<h6 id="explain-the-purpose-and-limitations-of-financial-statement-analysis"><strong>Explain the purpose and limitations of financial statement analysis.</strong></h6>
+<!-- Start of picture text -->
+<p>Financial<br>Statements<br><!-- End of picture text --></p>
+<p><strong>Profit or Loss &amp; Statement of Other Financial Comprehensive Position Income</strong> </p>
+<p><strong>Statement of shareholders Cash Flows equity</strong> </p>
+<p>11 <u>61</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>45</strong> </p>
+<p><strong>Explain the purpose and limitations of financial statement analysis.</strong> </p>
+<p><strong>1</strong> </p>
+<p>12 </p>
+<p><u>62</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>46</strong> </p>
+<p><strong>Prepare and interpret vertical (common-size) and horizontal (trend) analysis.</strong> </p>
+<!-- Start of picture text -->
+<p>2<br><!-- End of picture text --></p>
+<h6 id="_1"></h6>
+<p>It’s a type of analysis that expresses each line item as a percentage of total, total revenues for income statement and total assets for the balance sheet. </p>
+<ul>
+<li>
+<p>➢ Evaluates company’s internal structure </p>
+</li>
+<li>
+<p>➢ Compares company’s performance to competitors or benchmarks </p>
+</li>
+</ul>
+<p>𝐶𝑜𝑚𝑝𝑎𝑟𝑖𝑠𝑜𝑛 𝐴𝑚𝑜𝑢𝑛𝑡 X 100 𝐵𝑎𝑠𝑒 𝐴𝑚𝑜𝑢𝑛𝑡 </p>
+<p>Common Size Percentage = </p>
+<p>13 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>Prepare and interpret vertical (common-size) and horizontal (trend) analysis.</strong> </p>
+<p><strong>2</strong> </p>
+<ul>
+<li>
+<p>COGS  2021% = 𝐶𝑂𝐺𝑆 </p>
+</li>
+<li>
+<p>𝑇𝑜𝑡𝑎𝑙 𝑅𝑒𝑣𝑒𝑛𝑢𝑒𝑠<sup>X 100</sup> </p>
+</li>
+<li>
+<p>98,432 </p>
+</li>
+<li>
+<p>• COGS= 218,739<sup>X 100</sup> </p>
+</li>
+<li>
+<p>COGS= <strong>45%</strong> </p>
+</li>
+</ul>
+<p>14 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>2</strong> </p>
+<h6 id="prepare-and-interpret-vertical-common-size-and-horizontal-trend-analysis"><strong>Prepare and interpret vertical (common-size) and horizontal (trend) analysis.</strong></h6>
+<ul>
+<li>
+<p>Equity to Total Assets 2022 𝑇𝑜𝑡𝑎𝑙 𝐸𝑞𝑢𝑖𝑡𝑦 </p>
+</li>
+<li>
+<p>= 𝑇𝑜𝑡𝑎𝑙 𝐴𝑠𝑠𝑒𝑡𝑠<sup>X 100</sup> </p>
+</li>
+<li>
+<p>Equity to TA 2022= 344,373 365,389<sup>X 100</sup> </p>
+</li>
+<li>
+<p>Equity to TA= <strong>94.2%</strong> </p>
+</li>
+</ul>
+<p>15 </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>Prepare and interpret vertical (common-size) and horizontal (trend) analysis.</strong> </p>
+<p><strong>2</strong> </p>
+<h3 id="example"><strong>Example</strong></h3>
+<p>16 <u>66</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>50</strong> </p>
+<!-- Start of picture text -->
+<p>2<br><!-- End of picture text --></p>
+<h6 id="prepare-and-interpret-vertical-common-size-and-horizontal-trend-analysis_1"><strong>Prepare and interpret vertical (common-size) and horizontal (trend) analysis.</strong></h6>
+<p>This type of analysis compares the changes in a specific line item from one year to another. </p>
+<p>𝐷𝑜𝑙𝑙𝑎𝑟 𝐶ℎ𝑎𝑛𝑔𝑒 • Percent Change = 𝐵𝑎𝑠𝑒 𝑌𝑒𝑎𝑟 𝐴𝑚𝑜𝑢𝑛𝑡<sup>X 100</sup> Where: 𝐷𝑜𝑙𝑙𝑎𝑟 𝐶ℎ𝑎𝑛𝑔𝑒= 𝑌𝑒𝑎𝑟 𝑜𝑓 𝐴𝑛𝑎𝑙𝑦𝑠𝑖𝑠 𝐴𝑚𝑜𝑢𝑛𝑡 −𝐵𝑎𝑠𝑒 𝑌𝑒𝑎𝑟 𝐴𝑚𝑜𝑢𝑛𝑡 </p>
+<!-- Start of picture text -->
+<p>𝑁𝑒𝑤−𝑜𝑙𝑑<br>OR  X 100<br>𝑜𝑙𝑑<br><!-- End of picture text --></p>
+<!-- Start of picture text -->
+<p>Trend Analysis<br><!-- End of picture text --></p>
+<p>17 </p>
+<p><u>67</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>51</strong> </p>
+<p><strong>Prepare and interpret vertical (common-size) and horizontal (trend) analysis.</strong> </p>
+<p><strong>2</strong> </p>
+<p>𝐶𝑎𝑠ℎ 𝐶ℎ𝑎𝑛𝑔𝑒 𝐶𝑎𝑠ℎ 2022 −𝐶𝑎𝑠ℎ 2021 = 𝐶𝑎𝑠ℎ 2021 </p>
+<ul>
+<li>
+<p>261,248−224,399 </p>
+</li>
+<li>
+<p>= X 100 </p>
+</li>
+<li>
+<p>224,399 </p>
+</li>
+</ul>
+<p>= 𝟏𝟔. 𝟒% </p>
+<p>18 </p>
+<p><u>68</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>52</strong> </p>
+<p><strong>Prepare and interpret vertical (common-size) and horizontal (trend) analysis.</strong> </p>
+<p><strong>2</strong> </p>
+<h5 id="example_1"><strong>Example</strong></h5>
+<ul>
+<li>
+<p><strong>Overall, gross profit and net income were up substantially. Gross profit increased</strong> </p>
+</li>
+<li>
+<p><strong>17.1%, and net income, 26.5%. Quality’s profit trend appears favorable.</strong> </p>
+</li>
+</ul>
+<p>19 <u>69</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>53</strong> </p>
+<p><strong>2</strong> </p>
+<p><strong>Prepare and interpret vertical (common-size) and horizontal (trend) analysis.</strong> </p>
+<h1 id="example_2"><strong>Example</strong></h1>
+<p>Consider an investor who wishes to determine Company ABC’s performance over the past year before investing. Assume that ABC reported a net income of $15 million in the base year, and total earnings of $65 million were retained. The company reported a net income of $25 million and retained total earnings of $67 million in the current year. </p>
+<p>20 <u>70</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>54</strong> </p>
+<p><strong>2</strong> </p>
+<h6 id="prepare-and-interpret-vertical-common-size-and-horizontal-trend-analysis_2"><strong>Prepare and interpret vertical (common-size) and horizontal (trend) analysis.</strong></h6>
+<h4 id="answer"><strong>Answer</strong></h4>
+<!-- Start of picture text -->
+<p>25−15 67−65<br>• 𝑁𝑒𝑡 𝐼𝑛𝑐𝑜𝑚𝑒 𝐶ℎ𝑎𝑛𝑔𝑒= • 𝑅𝐸 𝐶ℎ𝑎𝑛𝑔𝑒=<br>15 65<br>10 2<br>• = • =<br>15 65<br>• 66.6% • = 3.07%<br><!-- End of picture text --></p>
+<p>21 <u>71</u> </p>
+<p>ECU  |  Corporate Finance FIN211  |  Dr. Abdelrahman Omar </p>
+<p><strong>55</strong> </p>
+  <nav class="pager"><a class="pager-prev" href="lecture-2-1.html"><small>Previous</small>Lecture 2 · Part 1</a><a class="pager-next" href="lecture-2-problems.html"><small>Next</small>Lecture 2 · Problems</a></nav>
+</article>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

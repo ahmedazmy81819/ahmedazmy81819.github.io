@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorial 6 · FIN211 Study Hub</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📘</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+
+<script>
+(function(){try{var t=localStorage.getItem('theme');
+if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
+</head>
+<body class="">
+<div class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Open menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <a class="topbar-brand" href="index.html">FIN211 <span>Study Hub</span></a>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+</div>
+<div class="backdrop" id="backdrop"></div>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">F</span>
+      <span class="brand-text"><strong>FIN211</strong><small>Corporate Finance</small></span>
+    </a>
+    <div class="filter-box">
+      <input id="navFilter" type="search" placeholder="Filter topics…" autocomplete="off">
+    </div>
+    <nav class="nav-root">
+      <div class="nav-group" data-group><h3>Start here</h3><div class="nav">
+<a class="nav-link" href="formulas.html">Formulas</a>
+<a class="nav-link" href="definitions.html">Definitions</a>
+</div></div>
+<div class="nav-group" data-group><h3>Lectures</h3><div class="nav">
+<a class="nav-link" href="handout-1.html">Handout · Introduction</a>
+<a class="nav-link" href="lecture-2-1.html">Lecture 2 · Part 1</a>
+<a class="nav-link" href="lecture-2-2.html">Lecture 2 · Part 2</a>
+<a class="nav-link" href="lecture-2-problems.html">Lecture 2 · Problems</a>
+<a class="nav-link" href="lecture-3.html">Lecture 3 · Ratio Analysis</a>
+<a class="nav-link" href="lecture-4.html">Lecture 4 · Cash Flow</a>
+<a class="nav-link" href="lecture-5-6.html">Lecture 5 & 6 · Stock Valuation</a>
+<a class="nav-link" href="lecture-7.html">Lecture 7 · Bonds & TVM</a>
+<a class="nav-link" href="lecture-8.html">Lecture 8 · Capital Budgeting</a>
+<a class="nav-link" href="lecture-9.html">Lecture 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Tutorials</h3><div class="nav">
+<a class="nav-link" href="tutorial-1.html">Tutorial 1</a>
+<a class="nav-link" href="tutorial-2.html">Tutorial 2</a>
+<a class="nav-link" href="tutorial-3.html">Tutorial 3</a>
+<a class="nav-link" href="tutorial-4.html">Tutorial 4</a>
+<a class="nav-link" href="tutorial-5.html">Tutorial 5</a>
+<a class="nav-link active" href="tutorial-6.html">Tutorial 6</a>
+<a class="nav-link" href="tutorial-7.html">Tutorial 7 · Bonds</a>
+<a class="nav-link" href="tutorial-8.html">Tutorial 8 · Capital Budgeting</a>
+<a class="nav-link" href="tutorial-9.html">Tutorial 9 · International Finance</a>
+</div></div>
+<div class="nav-group" data-group><h3>Practice & Answers</h3><div class="nav">
+<a class="nav-link" href="question-1a-answers.html">Question 1A · Answers</a>
+<a class="nav-link" href="quiz-1b-answers.html">Quiz 1B · Answers</a>
+<a class="nav-link" href="revision-questions.html">Revision Questions</a>
+<a class="nav-link" href="formula-sheet.html">Formula Sheet</a>
+</div></div>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" id="themeBtnSide">
+        <span class="dot"></span> Theme
+      </button>
+      <p>Study materials compiled from ECU course files.</p>
+    </div>
+  </aside>
+  <main>
+    <div class="content-toolbar">
+  <nav class="crumbs"><a href="index.html">Hub</a><span>/</span><span>Tutorial 6</span></nav>
+</div>
+    
+<article class="content">
+  <header class="page-head">
+    <h1>Tutorial 6</h1>
+    <p class="page-meta">Source: Tutorial 6.md · 633 words · ~3 min read</p>
+  </header>
+  
+  <p><strong><u>Tutorial 6</u></strong></p>
+<p><strong>Question One – Suppose you have the following returns for Stock A in three possible states of nature.</strong></p>
+<p><strong>Calculate:</strong></p>
+<ol>
+<li><strong>Expected Return (ER).</strong></li>
+<li><strong>Variance (σ²).</strong></li>
+<li><strong>Standard Deviation (σ).</strong></li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>State of Nature</strong></td>
+<td><strong>Probability (Pi)</strong></td>
+<td><strong>Stock A (Ri)</strong></td>
+</tr>
+<tr>
+<td><strong>Pessimistic (Recession)</strong></td>
+<td><strong>0.2</strong></td>
+<td><strong>0.03</strong></td>
+</tr>
+<tr>
+<td><strong>Neutral (Normal)</strong></td>
+<td><strong>?</strong></td>
+<td><strong>0.10</strong></td>
+</tr>
+<tr>
+<td><strong>Optimistic (Boom)</strong></td>
+<td><strong>0.3</strong></td>
+<td><strong>0.16</strong></td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>1</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Solution:</strong></p>
+<p><strong>1. Expected Return (ER)</strong></p>
+<p>Formula:</p>
+<p>E(R) = Σ Pi × Ri</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>State of Nature</strong></td>
+<td><strong>Probability (Pi)</strong></td>
+<td><strong>Stock A (Ri)</strong></td>
+<td><strong>Pi × Ri</strong></td>
+</tr>
+<tr>
+<td>Pessimistic (Recession)</td>
+<td>0.2</td>
+<td>0.03</td>
+<td>0.006</td>
+</tr>
+<tr>
+<td>Neutral (Normal)</td>
+<td>0.5</td>
+<td>0.10</td>
+<td>0.050</td>
+</tr>
+<tr>
+<td>Optimistic (Boom)</td>
+<td>0.3</td>
+<td>0.16</td>
+<td>0.048</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>1</strong></td>
+<td></td>
+<td><strong>0.104</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>ER = 0.006 + 0.050 + 0.048</p>
+<p><strong>ER = 0.104 = 10.4%</strong></p>
+<p><strong>2. Variance (σ²)</strong></p>
+<p>Formula:</p>
+<p>σ² = Σ Pi (Ri − E(R))²</p>
+<p>E(R) = 0.104</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>State of Nature</strong></td>
+<td><strong>Pi</strong></td>
+<td><strong>(Ri − ER)²</strong></td>
+<td><strong>Pi × (Ri − ER)²</strong></td>
+</tr>
+<tr>
+<td>Pessimistic</td>
+<td>0.2</td>
+<td>(0.03 − 0.104)² = 0.005476</td>
+<td>0.0010952</td>
+</tr>
+<tr>
+<td>Neutral</td>
+<td>0.5</td>
+<td>(0.10 − 0.104)² = 0.000016</td>
+<td>0.000008</td>
+</tr>
+<tr>
+<td>Optimistic</td>
+<td>0.3</td>
+<td>(0.16 − 0.104)² = 0.003136</td>
+<td>0.0009408</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>1</strong></td>
+<td></td>
+<td><strong>0.002044</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>σ² = 0.0010952 + 0.000008 + 0.0009408</p>
+<p><strong>Variance = 0.002044</strong></p>
+<p><strong>3. Standard Deviation (σ)</strong></p>
+<p>Formula:</p>
+<p>σ = √Variance</p>
+<p>σ = √0.002044</p>
+<p>σ = 0.045</p>
+<p><strong>Question Two – Expected Return of Portfolio</strong></p>
+<p>Suppose an investor has invested in four different investments as shown below.</p>
+<p>Calculate the Expected Return of the Portfolio (E(Rp)).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Investment</strong></td>
+<td><strong>Investment Amount</strong></td>
+<td><strong>Weights (Wi)</strong></td>
+<td><strong>Expected Returns</strong></td>
+</tr>
+<tr>
+<td>IREX</td>
+<td>2,000</td>
+<td>0.1</td>
+<td>12%</td>
+</tr>
+<tr>
+<td>AIND</td>
+<td>4,000</td>
+<td>0.2</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>EFID</td>
+<td>6,000</td>
+<td>0.3</td>
+<td>9%</td>
+</tr>
+<tr>
+<td>EKHO</td>
+<td>8,000</td>
+<td>0.4</td>
+<td>11%</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>20,000</strong></td>
+<td><strong>1</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Solution</strong></p>
+<p><strong>1. Calculate the Weights (Wi)</strong></p>
+<p>Formula:</p>
+<p>Wi = Investment Amount / Total Investment</p>
+<p>IREX = 2,000 / 20,000 = 0.1</p>
+<p>AIND = 4,000 / 20,000 = 0.2</p>
+<p>EFID = 6,000 / 20,000 = 0.3</p>
+<p>EKHO = 8,000 / 20,000 = 0.4</p>
+<p>Total Weights = 0.1 + 0.2 + 0.3 + 0.4 = 1</p>
+<p><strong>2. Calculate Expected Return of Portfolio</strong></p>
+<p>Formula:</p>
+<p>E(Rp) = Σ Wi × E(Ri)</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Investment</strong></td>
+<td><strong>Weights (Wi)</strong></td>
+<td><strong>Expected Returns</strong></td>
+<td><strong>Wi × E(Ri)</strong></td>
+</tr>
+<tr>
+<td>IREX</td>
+<td>0.1</td>
+<td>12%</td>
+<td>1.2%</td>
+</tr>
+<tr>
+<td>AIND</td>
+<td>0.2</td>
+<td>15%</td>
+<td>3%</td>
+</tr>
+<tr>
+<td>EFID</td>
+<td>0.3</td>
+<td>9%</td>
+<td>2.7%</td>
+</tr>
+<tr>
+<td>EKHO</td>
+<td>0.4</td>
+<td>11%</td>
+<td>4.4%</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>1</strong></td>
+<td></td>
+<td><strong>11.3%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>E(Rp) = (0.1 × 12%) + (0.2 × 15%) + (0.3 × 9%) + (0.4 × 11%)</p>
+<p>E(Rp) = 1.2% + 3% + 2.7% + 4.4%</p>
+<p><strong>E(Rp) = 11.3%</strong></p>
+<p><strong>Final Answer</strong></p>
+<p>Expected Return of Portfolio = <strong>11.3%</strong></p>
+<p><strong>Question Three – Portfolio Standard Deviation (Risk)</strong></p>
+<p>Suppose an investor has a portfolio consisting of two companies. The following information is given:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Investment</strong></td>
+<td><strong>Weights (Wi)</strong></td>
+<td><strong>Standard Deviation (σ)</strong></td>
+</tr>
+<tr>
+<td>Nile Foods</td>
+<td>0.6</td>
+<td>0.18</td>
+</tr>
+<tr>
+<td>Delta Drinks</td>
+<td>0.4</td>
+<td>0.25</td>
+</tr>
+</tbody>
+</table></div>
+<p>Correlation Coefficient (ρ) = 0.3</p>
+<p><strong>Required: Calculate the Portfolio Standard Deviation (σp).</strong></p>
+<p><strong>Solution</strong></p>
+<p><strong>1. Portfolio Variance</strong></p>
+<p>Formula:</p>
+<p>σp² = W1²σ1² + W2²σ2² + 2W1W2σ1σ2ρ</p>
+<p><u>Substitute:</u></p>
+<p>σp² = (0.6)²(0.18)² + (0.4)²(0.25)² + 2(0.6)(0.4)(0.18)(0.25)(0.3)</p>
+<p><strong>Step 1:</strong></p>
+<p>(0.6)² × (0.18)² = 0.011664</p>
+<p><strong>Step 2:</strong></p>
+<p>(0.4)² × (0.25)² = 0.01</p>
+<p><strong>Step 3:</strong></p>
+<p>2 × 0.6 × 0.4 × 0.18 × 0.25 × 0.3 = 0.00648</p>
+<p><strong>Therefore:</strong></p>
+<p>σp² = 0.011664 + 0.01 + 0.00324</p>
+<p><strong>Portfolio Variance = 0.024904</strong></p>
+<p><strong>2. Portfolio Standard Deviation</strong></p>
+<p>Formula:</p>
+<p>σp = √σp²</p>
+<p>σp = √0.024904</p>
+<p><strong>σp = 0.15781 = 15.78%</strong></p>
+<p><strong>Final Answer</strong></p>
+<p>Portfolio Standard Deviation = <strong>15.78%</strong></p>
+<p><strong>Question Four – (CAPM)</strong></p>
+<p>Assume you have the following data:</p>
+<ul>
+<li>Risk-free rate (RF) = 5%</li>
+<li>Expected Market Return (RM) = 12%</li>
+<li>Beta (β) = 1.2</li>
+</ul>
+<p><strong>Required: What is the Cost of Equity?</strong></p>
+<p><strong>Solution:</strong></p>
+<p>Formula:</p>
+<p>Re = RF + β (RM − RF)</p>
+<p>Substitute:</p>
+<p>Re = 5% + 1.2 (12% − 5%)</p>
+<p>Step 1:</p>
+<p>12% − 5% = 7%</p>
+<p>Step 2:</p>
+<p>1.2 × 7% = 8.4%</p>
+<p>Step 3:</p>
+<p>Re = 5% + 8.4%</p>
+<p><strong>Re = 13.4%</strong></p>
+<p>Final Answer:</p>
+<p><strong>Cost of Equity = 13.4%</strong></p>
+  <nav class="pager"><a class="pager-prev" href="tutorial-5.html"><small>Previous</small>Tutorial 5</a><a class="pager-next" href="tutorial-7.html"><small>Next</small>Tutorial 7 · Bonds</a></nav>
+</article>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+
+</body>
+</html>
