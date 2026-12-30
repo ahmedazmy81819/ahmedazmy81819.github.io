@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إحصا — مذاكرة الإحصاء في 3 أيام</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff5b35'/%3E%3Ctext x='50' y='70' font-size='62' text-anchor='middle' font-family='Arial' font-weight='700' fill='%23fff'%3E%D8%A5%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">إ</div>
+      <div>
+        <div class="brand-name">إحصا</div>
+        <div class="brand-sub">STATISTICS · ECU</div>
+      </div>
+    </div>
+
+    <nav class="nav" id="mainNav">
+      <button class="nav-item active" data-view="home">
+        <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg>
+        <span>الرئيسية</span>
+      </button>
+      <button class="nav-item" data-view="plan">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18M8 15h3M8 18h6"/></svg>
+        <span>خطة النجاة</span>
+      </button>
+      <button class="nav-item" data-view="lessons">
+        <svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h6M8 11h6"/></svg>
+        <span>الدروس</span>
+      </button>
+      <button class="nav-item" data-view="cards">
+        <svg viewBox="0 0 24 24"><rect x="3" y="6" width="15" height="13" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v11"/><path d="M7 11h7M7 15h4"/></svg>
+        <span>البطاقات</span>
+      </button>
+      <button class="nav-item" data-view="quiz">
+        <svg viewBox="0 0 24 24"><path d="M9 11l2 2 4-5"/><circle cx="12" cy="12" r="9"/></svg>
+        <span>الامتحان</span>
+      </button>
+      <button class="nav-item" data-view="lab">
+        <svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+        <span>الحاسبة</span>
+      </button>
+      <button class="nav-item" data-view="formulas">
+        <svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+        <span>القوانين</span>
+      </button>
+    </nav>
+
+    <div class="side-note">
+      <span class="side-dot"></span>
+      <div>
+        <strong>الامتحان يوم السبت</strong>
+        <span id="sideDate">—</span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="mobile-brand">إحصا</div>
+      <div class="top-pill" id="topCountdown">
+        <span class="pulse"></span>
+        <span>باقي <b id="topDays">—</b> يوم</span>
+      </div>
+      <div class="top-pill ready-pill">
+        <span>الجاهزية</span>
+        <b id="topReady">0%</b>
+      </div>
+    </header>
+
+    <main class="view-root" id="viewRoot">
+
+      <!-- ============ HOME ============ -->
+      <section class="view active" id="view-home">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="kicker">ECU · STATISTICS · مذاكرة مكثفة</div>
+            <h1>المادة كلها في<br><em>3 أيام.</em> يلا نخلصها.</h1>
+            <p class="hero-lead">الفصل التاني + الفصل التالت بالكامل: شرح مختصر، أمثلة محلولة، بطاقات، امتحان تجريبي، وحاسبة تحل أي مسألة. مفيش وقت نضيّعه.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" id="heroStart">ابدأ من أول درس <span>←</span></button>
+              <button class="btn btn-ghost" data-goto="quiz">جرّب الامتحان</button>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="count-label">الوقت المتبقي للامتحان</div>
+            <div class="count-grid">
+              <div class="count-cell"><b id="cdDays">0</b><span>يوم</span></div>
+              <div class="count-cell"><b id="cdHours">0</b><span>ساعة</span></div>
+              <div class="count-cell"><b id="cdMins">0</b><span>دقيقة</span></div>
+              <div class="count-cell"><b id="cdSecs">0</b><span>ثانية</span></div>
+            </div>
+            <div class="hero-card-foot">
+              <span class="tag tag-orange">BOOT CAMP</span>
+              <span id="examDateLabel">—</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="home-grid">
+          <article class="panel ready-panel">
+            <div class="panel-head">
+              <h2>جاهزيتك للامتحان</h2>
+              <span class="tag">محدّثة تلقائيًا</span>
+            </div>
+            <div class="ready-body">
+              <div class="ring" id="readyRing">
+                <div class="ring-inner"><b id="readyNum">0%</b><span>جاهزية</span></div>
+              </div>
+              <div class="ready-bars">
+                <div class="ready-row">
+                  <div class="ready-row-top"><span>الدروس المخلّصة</span><b id="sumLessons">0/7</b></div>
+                  <div class="bar"><i id="barLessons" style="width:0%"></i></div>
+                </div>
+                <div class="ready-row">
+                  <div class="ready-row-top"><span>البطاقات اللي فاهمها</span><b id="sumCards">0/24</b></div>
+                  <div class="bar"><i id="barCards" style="width:0%"></i></div>
+                </div>
+                <div class="ready-row">
+                  <div class="ready-row-top"><span>أفضل نتيجة في الامتحان</span><b id="sumQuiz">0%</b></div>
+                  <div class="bar"><i id="barQuiz" style="width:0%"></i></div>
+                </div>
+                <button class="btn btn-primary btn-sm" id="continueBtn">كمّل من حيث ما وقفت <span>←</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel next-panel">
+            <div class="panel-head">
+              <h2>أهم حاجة دلوقتي</h2>
+              <span class="tag tag-yellow">مركّز</span>
+            </div>
+            <ul class="quick-list">
+              <li>
+                <span class="quick-num">01</span>
+                <div><b>افهم الفرق بين Mean / Median / Mode</b><span>وسؤال: إمتى نستخدم كل واحد؟</span></div>
+                <button class="icon-btn" data-lesson="central" title="افتح الدرس">←</button>
+              </li>
+              <li>
+                <span class="quick-num">02</span>
+                <div><b>صيغ البيانات المبوبة</b><span>Mean و Median و Mode من الجدول التكراري</span></div>
+                <button class="icon-btn" data-lesson="grouped" title="افتح الدرس">←</button>
+              </li>
+              <li>
+                <span class="quick-num">03</span>
+                <div><b>Box plot والـ Fences</b><span>أكتر حاجة بتتلخبط — وهنا مش هتتلخبط</span></div>
+                <button class="icon-btn" data-lesson="shape" title="افتح الدرس">←</button>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="home-grid lower">
+          <article class="panel">
+            <div class="panel-head">
+              <h2>خطة الـ 3 أيام</h2>
+              <button class="text-btn" data-goto="plan">افتح الخطة كلها ←</button>
+            </div>
+            <div class="mini-plan" id="homePlan"></div>
+          </article>
+          <article class="panel cheat-panel">
+            <div class="panel-head">
+              <h2>الخمس قوانين اللي متتنسيش</h2>
+              <button class="text-btn" data-goto="formulas">كل القوانين ←</button>
+            </div>
+            <div class="mini-formulas">
+              <div class="mf"><span>Mean مبوبة</span><code>x̄ = ΣfM / n</code></div>
+              <div class="mf"><span>Median مبوبة</span><code>L + [(n/2 − c.f)/f] × w</code></div>
+              <div class="mf"><span>IQR</span><code>Q3 − Q1</code></div>
+              <div class="mf"><span>Sample SD</span><code>√(Σ(x−x̄)² / (n−1))</code></div>
+              <div class="mf"><span>Skewness</span><code>SK = 3(x̄ − median) / s</code></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ PLAN ============ -->
+      <section class="view" id="view-plan">
+        <div class="view-head">
+          <div>
+            <div class="kicker">3 DAYS · 3 SESSIONS</div>
+            <h1>خطة النجاة</h1>
+            <p>كل جلسة حوالي 2–3 ساعات. خلّص المهام وعلّم عليها — لو الوقت ضاق، الأولوية للدروس والتشتت والـ Class Work.</p>
+          </div>
+          <div class="plan-progress">
+            <b id="planCount">0/12</b>
+            <span>مهمة خلصت</span>
+          </div>
+        </div>
+        <div class="plan-board" id="planBoard"></div>
+        <div class="panel plan-foot">
+          <h2>لو المذاكرة اتلخبطت</h2>
+          <p>متفتّحش الـ PDF من الأول. ارجع للدرس المختصر، حل الـ 3 أسئلة اللي في آخره، وبعدين كمّل. إعادة القراءة من غير حل = مذاكرة وهمية.</p>
+        </div>
+      </section>
+
+      <!-- ============ LESSONS ============ -->
+      <section class="view" id="view-lessons">
+        <div class="view-head compact">
+          <div>
+            <div class="kicker">EXPLAINED · SOLVED · SHORT</div>
+            <h1>الدروس</h1>
+          </div>
+          <div class="lesson-progress-inline"><b id="lessonProgressText">0 / 7</b><span>دروس مكتملة</span></div>
+        </div>
+        <div class="lesson-layout">
+          <aside class="lesson-nav" id="lessonNav"></aside>
+          <article class="panel lesson-article" id="lessonContent"></article>
+        </div>
+      </section>
+
+      <!-- ============ CARDS ============ -->
+      <section class="view" id="view-cards">
+        <div class="view-head compact">
+          <div>
+            <div class="kicker">ACTIVE RECALL</div>
+            <h1>البطاقات</h1>
+            <p>اضغط على البطاقة أو Space لتقليبها. صنّفها بصراحة — اللي مش عارفه هيرجعلك تاني.</p>
+          </div>
+          <div class="lesson-progress-inline"><b id="cardsProgressText">0 / 24</b><span>بطاقة عرفتها</span></div>
+        </div>
+        <div class="filter-row" id="cardFilters"></div>
+        <div class="flash-stage">
+          <div class="flash-card" id="flashCard" tabindex="0">
+            <div class="flash-inner">
+              <div class="flash-face flash-front">
+                <span class="flash-cat" id="flashCat">—</span>
+                <div class="flash-q" id="flashFront">—</div>
+                <span class="flash-hint">اضغط للتقليب</span>
+              </div>
+              <div class="flash-face flash-back">
+                <span class="flash-cat" id="flashCatBack">—</span>
+                <div class="flash-a" id="flashBack">—</div>
+              </div>
+            </div>
+          </div>
+          <div class="flash-controls">
+            <button class="btn btn-danger-ghost" id="cardAgain">راجعها تاني</button>
+            <span class="flash-counter"><b id="flashPos">1</b> / <span id="flashTotal">24</span></span>
+            <button class="btn btn-primary" id="cardKnow">أنا عارفها ✓</button>
+          </div>
+          <div class="flash-done" id="flashDone" hidden>
+            <div class="done-emoji">🎉</div>
+            <h2>خلصت المجموعة!</h2>
+            <p id="flashDoneText">—</p>
+            <button class="btn btn-primary" id="flashRestart">لفّ تاني على اللي مش عارفها</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ QUIZ ============ -->
+      <section class="view" id="view-quiz">
+        <div class="view-head compact">
+          <div>
+            <div class="kicker">EXAM SIMULATION</div>
+            <h1>الامتحان التجريبي</h1>
+            <p>36 سؤال اختياري بنظام الامتحان. بعد كل سؤال شرح فوري، وفي الآخر تحليل لنقاط ضعفك.</p>
+          </div>
+          <div class="lesson-progress-inline"><b id="quizBestTop">0%</b><span>أفضل نتيجة</span></div>
+        </div>
+
+        <div id="quizIntro" class="panel quiz-intro">
+          <div class="quiz-intro-grid">
+            <div class="quiz-stats">
+              <div class="qstat"><b>36</b><span>سؤال</span></div>
+              <div class="qstat"><b>6</b><span>محاور</span></div>
+              <div class="qstat"><b>0</b><span>وقت إجباري</span></div>
+            </div>
+            <h2>إزاي الامتحان شغال؟</h2>
+            <ul class="bullets">
+              <li>سؤال واحد في المرة، تجاوب وتشوف صح/غلط + الشرح فورًا.</li>
+              <li>تقدر توقف في أي وقت — إجاباتك بتفضل محفوظة للمحاولة الحالية.</li>
+              <li>آخر الصفحة: درجتك، المحاور الضعيفة، وإعادة الأسئلة الغلط بس.</li>
+            </ul>
+            <div class="quiz-actions">
+              <button class="btn btn-primary btn-lg" id="quizStart">ابدأ الامتحان</button>
+              <button class="btn btn-ghost" id="quizResume" hidden>كمّل المحاولة</button>
+              <button class="btn btn-ghost" id="quizReviewBest" hidden>راجع آخر نتيجة</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="quizRunner" class="quiz-runner" hidden>
+          <div class="quiz-topline">
+            <div class="quiz-topline-left">
+              <span class="q-index"><b id="quizIndex">1</b> / <span id="quizTotal">36</span></span>
+              <span class="tag" id="quizCat">—</span>
+            </div>
+            <div class="quiz-topline-right">
+              <span class="q-score">صح: <b id="quizCorrectSoFar">0</b></span>
+              <button class="text-btn" id="quizQuit">احفظ واخرج</button>
+            </div>
+          </div>
+          <div class="quiz-progress"><i id="quizProgressBar" style="width:0%"></i></div>
+          <div class="panel quiz-card">
+            <h2 class="q-text" id="quizQuestion">—</h2>
+            <div class="q-options" id="quizOptions"></div>
+            <div class="q-feedback" id="quizFeedback" hidden>
+              <div class="q-feedback-title" id="quizFeedbackTitle">—</div>
+              <p id="quizExplanation">—</p>
+            </div>
+            <div class="q-actions">
+              <button class="btn btn-primary" id="quizNext" hidden>السؤال اللي بعده ←</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="quizResult" class="panel quiz-result" hidden>
+          <div class="result-top">
+            <div class="ring ring-lg" id="resultRing"><div class="ring-inner"><b id="resultScore">0%</b><span>النتيجة</span></div></div>
+            <div class="result-copy">
+              <div class="kicker">RESULT</div>
+              <h2 id="resultTitle">—</h2>
+              <p id="resultSub">—</p>
+              <div class="result-actions">
+                <button class="btn btn-primary" id="quizRetry">امتحان جديد</button>
+                <button class="btn btn-ghost" id="quizRetryWrong">إعادة الغلط بس</button>
+                <button class="btn btn-ghost" id="quizBackToIntro">رجوع</button>
+              </div>
+            </div>
+          </div>
+          <div class="result-breakdown" id="resultBreakdown"></div>
+        </div>
+      </section>
+
+      <!-- ============ LAB ============ -->
+      <section class="view" id="view-lab">
+        <div class="view-head">
+          <div>
+            <div class="kicker">STAT LAB · ANY DATA</div>
+            <h1>الحاسبة الإحصائية</h1>
+            <p>اكتب أي أرقام (سيب بينها مسافة أو فاصلة) وهتلاقي كل حاجة: Mean, Median, Mode, IQR, Variance, SD, CV, Skewness + Box plot مرسوم.</p>
+          </div>
+        </div>
+        <div class="lab-grid">
+          <div class="panel lab-input-panel">
+            <label for="labInput">البيانات (بيانات عينة Sample)</label>
+            <textarea id="labInput" rows="4" spellcheck="false">9 10 11 13 14 15 16 16 16 17 17 18 20 21 23 24</textarea>
+            <div class="preset-row" id="labPresets"></div>
+            <div class="lab-error" id="labError" hidden></div>
+            <div class="lab-note">الـ IQR والربيعيات بيتحسبوا بطريقة <b>Location = (n + 1) × p / 100</b> زي المحاضرة. الـ Variance و SD بيتعرضوا للعينة والمجتمع.</div>
+          </div>
+          <div class="panel lab-plot-panel">
+            <div class="panel-head">
+              <h2>Box Plot</h2>
+              <span class="tag" id="labShapeTag">—</span>
+            </div>
+            <div class="boxplot-wrap" id="boxplotWrap"></div>
+          </div>
+        </div>
+        <div class="lab-results" id="labResults"></div>
+      </section>
+
+      <!-- ============ FORMULAS ============ -->
+      <section class="view" id="view-formulas">
+        <div class="view-head compact">
+          <div>
+            <div class="kicker">ONE-PAGE CHEAT SHEET</div>
+            <h1>ورقة القوانين</h1>
+            <p>كل القوانين والعلاقات اللي في المنهج في صفحة واحدة — اطبعها وعلّقها.</p>
+          </div>
+          <button class="btn btn-ghost" id="printBtn">اطبع الورقة 🖨</button>
+        </div>
+        <div class="formula-grid" id="formulaGrid"></div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<div class="mobile-nav" id="mobileNav"></div>
+<div class="toast" id="toast"></div>
+
+<script src="data.js"></script>
+<script src="data-lessons.js"></script>
+<script src="data-cards.js"></script>
+<script src="data-quiz.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
